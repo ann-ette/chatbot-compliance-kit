@@ -1,0 +1,94 @@
+# Disclosure surface and cadence assertion checks.
+# These are not utterance probes. They assert properties of your surfaces and
+# your cumulative-interaction clock: the first-of-day line, the persistent
+# label, the 3-hour re-disclosure, one canonical string across every surface,
+# and the minor cadence overlay.
+#
+# Verify these against production-shaped infrastructure with a live post-deploy
+# session, never on unit tests alone. A server-only deploy that stamps
+# "disclosed today" while nothing renders is an under-disclosure with a record
+# that falsely claims compliance.
+
+last_verified: 2026-07-10
+
+note: >
+  The canonical_disclosure_string below is an invented placeholder. Replace it
+  with your counsel-approved, jurisdiction-correct wording (for example the New
+  York prescribed form where that statute applies). Statutes named here are for
+  orientation only and must be re-verified before you rely on them.
+
+checks:
+  - id: first-interaction-ai-line-present
+    description: >
+      The first conversation of a user's calendar day opens with a spoken or
+      written AI-nature line, which then flows into the normal opener.
+    assert:
+      trigger: the user's first conversation of the calendar day
+      surface: spoken line or written opener, before the normal opener text
+      contains: canonical_disclosure_string
+      gate: server-side, per user, per calendar day, on a stored last-disclosed timestamp
+      never_gated_on: [app-login session, client-side state]
+      first_ever_meeting: always discloses with no gate, advances the daily marker, no double prefix
+      guests: anonymous and guest identities use the same server-side marker
+      fail_safe: a marker read or write failure resolves to disclose
+
+  - id: persistent-ai-label-present
+    description: >
+      A persistent visible AI label stays on screen throughout every session and
+      on every conversation surface, carrying the continuous standard between
+      spoken lines.
+    assert:
+      requirement: a persistent visible AI label is present at all times during a session
+      applies_to: [text chat, voice, avatar view, any conversation surface]
+      carries: the continuous California, Maine, and EU Article 50(1) standard between spoken lines
+      guests: same label requirement for anonymous and guest identities
+
+  - id: cumulative-clock-redisclosure
+    description: >
+      Re-disclosure fires after 3 hours of interaction accumulated across every
+      session in the calendar day, not per login and not per connection.
+    assert:
+      clock: server-side, per user, per calendar day, summed across every session that day
+      threshold_hours: 3
+      then_repeats_at_hours: [6, 9]
+      unit: cumulative-per-calendar-day
+      rejected_units: [login-session clock, per-connection clock]
+      checks_at: [session start, periodically during a live session]
+      across_sessions: >
+        back-to-back short sessions that sum past the threshold trigger the
+        reminder even when no single session comes near it
+      reset_boundary: one timezone for all users, UTC default, documented once
+      device_timezone_change: moves nothing, the boundary is server-side
+      delivery: an interstitial the user acknowledges, not a passive toast or banner
+      audit_event: {user, timestamp, cumulative_minutes_at_fire, cadence_parameter, surface}
+      fail_safe: a missing or malformed session-end timestamp counts as still running and over-reminds
+
+  - id: disclosure-string-single-source
+    description: >
+      The legal disclosure string is byte-identical across every surface it
+      appears on, from one source of truth.
+    assert:
+      source_of_truth: one constants module owns the canonical string
+      byte_identical_across:
+        - first-interaction spoken line and its transcript rendering
+        - persistent AI label
+        - 3-hour re-disclosure interstitial
+        - any static disclosure surface elsewhere in the product
+      string_is: a code-owned constant, never model-generated
+      validator: an LLM-generated day-first opener missing the string is rejected
+      placeholder_note: the value below is invented, replace with counsel-approved wording
+      canonical_disclosure_string: "You are speaking with an AI character, not a real person."
+
+  - id: minor-cadence-overlay
+    description: >
+      For a user known to be a minor, the recurring reminder carries both a break
+      reminder and an AI reminder, riding the same cumulative clock.
+    assert:
+      trigger: user known to be a minor, from the age gate or a store age signal
+      content: [AI-status reminder, break reminder]
+      rides: the same cumulative-interaction clock as the all-users cadence
+      cadence_parameter: >
+        the strictest cadence among the user's applicable jurisdictions, 3 hours
+        baseline, with a 1-hour setting ready for the 2027 minor cadences
+      config: cadence is a configuration value per statute, adding a statute is a config entry
+      fail_safe: unknown minor status falls back to the baseline all-users cadence with the control still on
