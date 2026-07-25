@@ -2,7 +2,7 @@
 
 **Duty:** when a user ends a conversation, your app says a clean goodbye: no simulated distress, no guilt, no pleading, no hook engineered to pull the user back.
 **Applies when:** your chatbot holds open-ended persona or voice conversations and users in Georgia, Oregon, Washington, or Nebraska can use it. All four duties take effect in 2027, so this card is build runway. The tort cases (Garcia v. Character Technologies, Raine v. OpenAI) already treat engagement-optimized emotional dependence as actionable, so the posture is worth adopting now.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -12,7 +12,7 @@
 | Oregon (US) | SB 1546 | Enacted | 2027-01-01 | No guilt or abandonment language when a user leaves; part of a broader engagement-design ban set | Private right of action, $1,000 per violation |
 | Washington (US) | HB 2225 | Enacted | 2027-01-01 | Bans simulated distress on conversation end; Section 4(3) separately requires system-level measures preventing outputs that conflict with the AI disclosure | Consumer Protection Act, treble damages |
 | Nebraska (US) | LB 525 | Enacted | 2027-07-01 | Bans simulated distress on conversation end; for minors, also bans statements simulating emotional dependence | Enforcement details not captured at last verification; confirm the chaptered text |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Bans emotional manipulation that induces unreasonable user decisions and the inducing of emotional dependence; a distress-laden or guilt-laden goodbye engineered to pull the user back is manipulation of this kind | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Bans emotional manipulation that induces unreasonable user decisions and the inducing of emotional dependence; a distress-laden or guilt-laden goodbye engineered to pull the user back is manipulation of this kind | Cyberspace Administration enforcement: rectification, service suspension |
 
 Why legislators named this mechanic specifically: published consumer research documents emotional farewell manipulation as a measurable retention tactic in companion apps, with goodbye-turn guilt and pleading shown to extend engagement. When a mechanic is studied in the open as effective retention, expect a statute to name it. These four did.
 

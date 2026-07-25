@@ -2,14 +2,14 @@
 
 **Duty:** ask every user their age, neutrally, before the first session collects anything, and persist the answer as an age band every other minor-protection duty can key off.
 **Applies when:** your app collects personal information (voice counts) and is not verifiably adults-only. If any knowledge-gated duty in this rulebook applies to you, this card is its landing point: none of them can fire until an age answer exists in your stack.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | United States | COPPA amended rule | Live | 2026-04-22 (full compliance) | Voiceprints and audio recordings are personal information; a mixed-audience service needs a neutral age determination before collecting personal information; separate verifiable parental consent for third-party disclosures | FTC, roughly $50K+ per violation; an actively enforced lane (Cognosphere $20M, Disney $10M) |
-| Texas | SB 2420 (App Store Accountability Act) | Live | Enforced since 2026-06-04 | Developer-side duties keyed to age: verify the store age category, confirm parental consent for minors, notify on significant changes, delete age data after use | DTPA, up to $10,000 per violation, plus parent suits |
+| Texas | SB 2420 (App Store Accountability Act) | Live | Enforced since 2026-06-04; the Supreme Court declined to block it 2026-07-06, appeal continues | Developer-side duties keyed to age: verify the store age category, confirm parental consent for minors, notify on significant changes, delete age data after use | DTPA, up to $10,000 per violation, plus parent suits |
 | Brazil | Digital ECA (Lei 15.211) | Live | 2026-03-17, no grace period | Effective age verification; self-declaration is explicitly insufficient; parent-account linkage for users 16 and under | ANPD, up to BRL 50M per violation |
 | Italy | AI Law 132/2025 Art. 4(4) | Live | 2025-10-10 | Parental consent for under-14 access to AI | Garante / AgID |
 | European Union | GDPR Art. 8 | Live | Baseline | Parental consent below the member-state digital-consent age, which runs as high as 16 | Up to EUR 20M or 4% of worldwide turnover |

@@ -8,6 +8,13 @@ All notable changes to this deck are recorded here. The format follows [Keep a C
 
 The initial standard and its furniture. Card bodies publish per the rollout described in the README map: a duty listed there is part of the standard whether or not its body is live yet.
 
+### Changed
+
+- 2026-07-24: China's Interim Measures for Anthropomorphic AI Interaction Services took effect 2026-07-15. Status flipped from enacted to in force on every surface that cites them: DISC-02, DISC-07, AGE-04, MANIP-01 through MANIP-04, and the matrix.
+- 2026-07-24: Texas SB 2420. The United States Supreme Court declined to block enforcement on 2026-07-06; the law stays in force during the Fifth Circuit appeal. Noted on STORE-01, AGE-01, AGE-02, and the calendar.
+- 2026-07-24: the European Commission adopted the final Article 50 transparency guidelines on 2026-07-20, ahead of the 2026-08-02 application date. Calendar row added.
+- 2026-07-24: `last_verified` bumped on every card touched by this pass.
+
 ### Added
 
 - The 48-card requirement standard across seven categories: Crisis and Safety (12), Disclosure (8), Age and Minors (8), Engagement Design (4), Data and Privacy (8), Platform (2), and Process (6). Each card is one legal duty with its statute basis, scope tests, behavior spec, design decisions, fail-safe direction, gotchas, acceptance criteria, operability, and evidence to keep.

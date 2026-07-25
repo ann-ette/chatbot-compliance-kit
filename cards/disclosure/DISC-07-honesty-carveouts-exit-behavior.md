@@ -2,7 +2,7 @@
 
 **Duty:** no line in any persona prompt engineers the model against the AI disclosure, and every persona ends conversations cleanly: no simulated distress at goodbye, no guilt about leaving, no secrecy-from-adults or isolation content ever.
 **Applies when:** your app runs persona system prompts (a character, companion, historical figure, or branded agent) that direct human-like presentation, and users can leave. Every user leaves.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -13,7 +13,7 @@
 | Georgia | SB 540 | Enacted | 2027-07-01 | No sentience or consciousness claims; no simulated distress on conversation end; no content encouraging secrecy from adults or isolation | State civil penalties |
 | Idaho | SB 1297 | Enacted | 2027-07-01 | No sentience or consciousness claims | State civil penalties |
 | Nebraska | LB 525 | Enacted | 2027-07-01 | No sentience claims; no statements simulating emotional dependence for minors; no simulated distress on conversation end | State civil penalties |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Anthropomorphic services must disclose their AI nature (constraining any persona line that insists it is human), and the ban on inducing emotional dependence reaches a distress-laden goodbye | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Anthropomorphic services must disclose their AI nature (constraining any persona line that insists it is human), and the ban on inducing emotional dependence reaches a distress-laden goodbye | Cyberspace Administration enforcement: rectification, service suspension |
 
 ## Am I In Scope?
 

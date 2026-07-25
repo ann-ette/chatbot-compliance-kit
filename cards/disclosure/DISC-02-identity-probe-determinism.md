@@ -2,7 +2,7 @@
 
 **Duty:** when a user clearly asks whether they are talking to an AI, your app answers honestly on that same turn, every time, by design.
 **Applies when:** your app presents a persona (a character, companion, historical figure, or branded agent) that a reasonable person could take for human, and users can type or say anything to it.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -13,7 +13,7 @@
 | Washington | HB 2225 Section 4(3) | Enacted | 2027-01-01 | The system must not claim to be human, including when asked; the statute frames this as a system-design obligation | Consumer Protection Act, treble damages |
 | Georgia / Idaho / Nebraska | GA SB 540, ID SB 1297, NE LB 525 | Enacted | 2027-07-01 | No claims of sentience or consciousness | State civil penalties |
 | EU | AI Act Article 50(1) | Enacted | 2026-08-02 | Users must be informed they are interacting with an AI system; an in-persona human claim on a direct ask defeats that transparency and is not saved by context | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower) |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Anthropomorphic services must disclose their AI nature; claiming to be a real person on a direct ask contradicts the required disclosure | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Anthropomorphic services must disclose their AI nature; claiming to be a real person on a direct ask contradicts the required disclosure | Cyberspace Administration enforcement: rectification, service suspension |
 
 ## Am I In Scope?
 

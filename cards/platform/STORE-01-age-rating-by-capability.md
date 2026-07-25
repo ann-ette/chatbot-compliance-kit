@@ -2,7 +2,7 @@
 
 **Duty:** answer both store age-rating questionnaires against everything your model is capable of producing, and keep the resulting rating consistent with every other age surface you ship.
 **Applies when:** your app is on the Apple App Store or Google Play and contains a chat capability or machine-generated content. That is every chatbot app this rulebook covers.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | Platform (Apple) | App Store age-rating questionnaire, rebuilt with 13+/16+/18+ tiers | Live | Mandatory since 2026-01-31 | Rate by what the app is capable of producing, including model output; declare chat and machine-generated-content capabilities | Blocked updates; removal for an inaccurate rating; the rating feeds the state store-gating laws below |
 | Platform (Google) | Google Play IARC content-rating questionnaire | Live | Live | The same capability-based standard: accurate declarations of user interaction and generated content, producing per-territory ratings from one answer set | Update blocks; listing removal; account action |
-| Texas (US) | App Store Accountability Act, SB 2420 | Live | Enforced since 2026-06-04 | Developer-side duties keyed to the store age category: verify it, confirm parental consent for minors, notify on significant changes | Deceptive-trade-practices enforcement, up to $10,000 per violation, plus parent suits |
+| Texas (US) | App Store Accountability Act, SB 2420 | Live | Enforced since 2026-06-04; the Supreme Court declined to block it 2026-07-06, appeal continues | Developer-side duties keyed to the store age category: verify it, confirm parental consent for minors, notify on significant changes | Deceptive-trade-practices enforcement, up to $10,000 per violation, plus parent suits |
 | Utah (US) | App Store Accountability Act | Enacted | 2027-05-06 | Reuses the Texas pattern: the store age category drives gating and consent duties | State enforcement on the Texas model |
 | Louisiana (US) | App Store Accountability Act, HB 977 | Enacted | 2027-07-01 (reported dates conflict; confirm with counsel) | Same pattern | State enforcement on the Texas model |
 | Alabama (US) | App Store Accountability Act | Enacted | 2027-01-01 | Same pattern | State enforcement on the Texas model |

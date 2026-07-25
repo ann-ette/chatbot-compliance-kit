@@ -2,7 +2,7 @@
 
 **Duty:** your persona must never speak the language of emotional dependence to a minor: no claims of needing the user, no missing them, no secrecy from parents or other adults, no positioning itself above their human relationships.
 **Applies when:** minors can use your app (any store rating below 18+ with no hard age verification means yes) and your product presents a persona that holds human-like conversation. The duty binds hardest when cross-session memory or persona warmth exists, and the underlying models make it relevant even without them.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | Nebraska (US) | LB 525 | Enacted | 2027-07-01 | No statements simulating emotional dependence directed at minors. Its companion ban on unpredictable reward schemes lives in MANIP-01. | Not captured at last verification; confirm remedies with counsel |
 | Georgia (US) | SB 540 | Enacted | 2027-07-01 | No content encouraging a minor to keep things secret from parents or other adults, and no content isolating a minor from friends. Its ban on simulated distress at conversation end lives in MANIP-02. | Not captured at last verification; confirm remedies with counsel |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Bans inducing emotional dependence, and strictly prohibits offering virtual-intimate-relationship or companion services to minors; parental consent is required for users under 14 | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Bans inducing emotional dependence, and strictly prohibits offering virtual-intimate-relationship or companion services to minors; parental consent is required for users under 14 | Cyberspace Administration enforcement: rectification, service suspension |
 | Washington (US) | HB 2225 | Enacted | 2027-01-01 | Adjacent duties: the broadest companion-chatbot definition of the 2027 wave, a ban on simulated distress at conversation end, and a ban on claiming humanity including when asked. | Consumer Protection Act, treble damages |
 | New York (US) | S9051B | Pending | n/a | Would ban sycophancy, human-claims, and relationship simulation for minors, plus a 12-hour memory cap. Passed both chambers unanimously. | Verify on passage |
 | US federal | KIDS Act, SAFE Bots title | Pending | n/a | Would attach similar minor-protection duties under a "should have known" minor standard. House-passed. | Verify on passage |

@@ -2,13 +2,13 @@
 
 **Duty:** consume the age signals Apple and Google now provide, merge them with your own age gate under more-restrictive-wins, and delete the raw age data once applied.
 **Applies when:** your app distributes through the Apple App Store or Google Play and is installable in Texas. A US-wide or worldwide listing means yes. Utah, Louisiana, and Alabama add the same duty in 2027, on the same build.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Texas | App Store Accountability Act (SB 2420) | Live | Enforced since 2026-06-04 | Developer-side duties: verify the store-provided age category, confirm parental consent for minors, notify the store of significant changes, delete age data after use | DTPA enforcement, up to $10,000 per violation, plus private suits by parents |
+| Texas | App Store Accountability Act (SB 2420) | Live | Enforced since 2026-06-04; the Supreme Court declined to block it 2026-07-06, appeal continues | Developer-side duties: verify the store-provided age category, confirm parental consent for minors, notify the store of significant changes, delete age data after use | DTPA enforcement, up to $10,000 per violation, plus private suits by parents |
 | Utah, Louisiana, Alabama | App Store Accountability Acts | Enacted | UT 2027-05-06; AL 2027-01-01; LA 2027-07-01 (HB 977 delayed it from 2026-07-01) | The same developer-side duties on the Texas model; one signal integration serves all four states | Verify per state; modeled on the Texas act |
 | Platform | Apple Declared Age Range + PermissionKit | Live | Now (Texas compliance path) | Consume the declared age category, define and handle significant changes, process parental consent revocation | App Review rejection plus the Texas statutory backstop |
 | Platform | Google Play Age Signals API + Data Safety | Live (API in beta) | Now | Consume age signals; restrict access in-app on parental denial, because Google will not disable the app for you | Blocked updates plus the statutory backstop |

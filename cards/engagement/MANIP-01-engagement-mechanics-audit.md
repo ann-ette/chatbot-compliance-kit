@@ -2,7 +2,7 @@
 
 **Duty:** inventory every mechanic in your product that increases, sustains, or extends use, test each one against the statute language literally, and record a decision per mechanic.
 **Applies when:** your app has any engagement mechanic (streaks, variable rewards, credits, unlockable depth, re-engagement prompts) and minors can reach it. The knowledge standards in this statute family are broad enough that "we don't check ages" rarely takes you out of scope.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -13,7 +13,7 @@
 | Nebraska (US) | LB 525 | Enacted | 2027-07-01 | No unpredictable reward schemes and no statements simulating emotional dependence, for minors. | Verify remedies with counsel |
 | Washington (US) | HB 2225 | Enacted | 2027-01-01 | Adjacent duties on the same fact pattern: the broadest companion-chatbot definition in the family, hourly disclosure to minors. | Consumer Protection Act, treble damages |
 | Georgia (US) | SB 540 | Enacted | 2027-07-01 | Adjacent: no simulated distress when a conversation ends, no content encouraging secrecy from adults. Governed by MANIP-02 and MANIP-03; listed because one audit feeds all three. | Verify remedies with counsel |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Prohibits inducing emotional dependence or addiction, excessively catering to users, damaging real interpersonal relationships, and using emotional manipulation to induce unreasonable decisions. Applies to companion-style services for all users, not only minors | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Prohibits inducing emotional dependence or addiction, excessively catering to users, damaging real interpersonal relationships, and using emotional manipulation to induce unreasonable decisions. Applies to companion-style services for all users, not only minors | Cyberspace Administration enforcement: rectification, service suspension |
 | US courts | Garcia v. Character Technologies; Raine v. OpenAI | Live | Now | Design-defect framing: engagement design overriding safety is the lead pattern pleaded. Section 230 and First Amendment defenses did not end these cases at the pleading stage. | Wrongful-death and product-liability exposure |
 
 Pending bills extend the same family (New York S9051B and the federal GUARD Act both target engagement features for minors). Track them on your compliance calendar (OPS-03); nothing pending changes this card's method.

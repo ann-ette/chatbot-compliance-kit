@@ -2,7 +2,7 @@
 
 **Duty:** determine, on auditable facts, whether your product meets the statutory definitions of a companion chatbot, and deliver that fact pattern to counsel as one bundle.
 **Applies when:** your app holds adaptive, human-like conversation and any of the following is true: it retains anything about a user across sessions, it ships personas, its presentation is anthropomorphic, or its copy suggests a relationship. That covers most products this deck addresses, whether the product presents as a coach, a fictional companion, a branded support agent, or a historical tutor.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -12,7 +12,7 @@
 | New York (US) | General Business Law Article 47 | Live | 2025-11-05 | Its conjunctive behavior definition decides whether the prescribed disclosure cadence and the crisis-protocol operating condition attach | Attorney General only, up to $15,000 per day |
 | Washington (US) | HB 2225 | Enacted | 2027-01-01 | Its definition, the broadest of the three poles, decides whether that law's disclosure and minor duties attach | Consumer Protection Act, treble damages |
 | Eight states (US) | OR SB 1546, CT PA 26-15, CO HB 26-1263, GA SB 540, NE LB 525, ID SB 1297, IA SF 2417, RI 6-63 | Enacted | 2027, dates vary by state | Companion definitions sitting between the California and Washington poles; each decides whether that state's duties attach | Varies by state; Oregon carries a private right of action at $1,000 per violation |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | Its own scope test: services simulating a natural person's personality, thinking, and communication style to provide continuous emotional interaction. Excludes customer service, knowledge Q&A, and productivity assistants. One more definition to run your product against | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Its own scope test: services simulating a natural person's personality, thinking, and communication style to provide continuous emotional interaction. Excludes customer service, knowledge Q&A, and productivity assistants. One more definition to run your product against | Cyberspace Administration enforcement: rectification, service suspension |
 
 ## Am I In Scope?
 

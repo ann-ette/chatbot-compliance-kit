@@ -4,7 +4,7 @@ Every date that binds a chatbot in scope of this deck, in one place. This is the
 
 An effective date is a deadline your build plan inherits whether you wrote it down or not. Nothing fires on the day a duty goes live; the exposure accrues per violation, discovered later during a store review, a demand letter, or diligence. The point of the calendar is to not be surprised.
 
-**Statute layer last verified:** 2026-07-11. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter.
+**Statute layer last verified:** 2026-07-24. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter.
 
 ## How Dates Are Classed
 
@@ -41,7 +41,9 @@ Chronological. Status vocabulary: Live, Enacted (future effective date), Pending
 | 2026-06-04 | Texas | SB 2420 (App Store Accountability Act) | Enforcement began | AGE-02, STORE-01 |
 | 2026-07-01 | Tennessee | SB 1580 | Effective (no mental-health-professional representation) | CRISIS-10 |
 | 2026-07-01 | Connecticut | CTDPA amendments (SB 1295) | Effective (minor design-feature ban) | MANIP-01, AGE-04 |
+| 2026-07-06 | United States | Texas SB 2420 (App Store Accountability Act) | Supreme Court declined to block enforcement; the law stays in force during the Fifth Circuit appeal | AGE-02, STORE-01 |
 | 2026-07-15 | China | Interim Measures for Anthropomorphic AI Interaction Services | Effective (companion-specific: minor bans, emotional-dependence and self-harm content bans, safety-assessment filing) | DISC-02, DISC-07, AGE-04, AGE-07, MANIP-01, MANIP-02, MANIP-03, MANIP-04, CRISIS-01, CRISIS-03, OPS-04 |
+| 2026-07-20 | European Union | AI Act Article 50 | European Commission adopted the final transparency guidelines ahead of the 2026-08-02 application date | DISC-02 |
 | 2026-08-01 | Connecticut | SB 1295 | Minor-profiling impact assessments begin | DATA-08, MANIP-01 |
 | 2026-08-02 | EU | AI Act Article 50 | Begins to apply | DISC-01, DISC-04, DISC-05, DISC-06, OPS-06 |
 | 2026-12-02 | EU | AI Act Article 50(2) | Marking transition window closes (see below) | DISC-05 |

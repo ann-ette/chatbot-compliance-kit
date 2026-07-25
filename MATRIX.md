@@ -4,7 +4,7 @@ Which jurisdictions impose which duties, and when. The cards carry the full lega
 
 **Read this with the cards, not instead of them.** A cell tells you a duty exists in a jurisdiction. The card tells you what passing looks like.
 
-**Statute layer last verified:** 2026-07-11. Several of these laws are under active amendment and litigation. Re-verify every entry against primary text before relying on it.
+**Statute layer last verified:** 2026-07-24. Several of these laws are under active amendment and litigation. Re-verify every entry against primary text before relying on it.
 
 ## Status Vocabulary
 
@@ -63,7 +63,7 @@ Each regime organizes differently, so each gets its own row and its own reading.
 | Brazil | | Effective age verification, self-declaration insufficient, parent linkage under 16 · Live 2026-03-17 | Digital ECA (Lei 15.211) · Live | | ANPD, up to BRL 50M per violation |
 | Italy | | Parental consent for under-14 access to AI · Live 2025-10-10 | AI Law 132/2025 · Live | | Garante / AgID enforcement |
 | South Korea | AI Framework Act: generative-AI notice + output labeling · Live 2026-01-22 | | | AI-generated output labeling · Live | Up to KRW 30M (about US$21,000) |
-| China | Anthropomorphic-AI service disclosure · Enacted 2026-07-15 | No virtual companions for minors; parental consent under 14 · Enacted 2026-07-15 | Safety-assessment filing to the cyberspace administration | Bans self-harm content, induced emotional dependence, and emotional manipulation · Enacted 2026-07-15 | Cyberspace Administration enforcement: rectification, service suspension; mandatory safety-assessment filing |
+| China | Anthropomorphic-AI service disclosure · In force since 2026-07-15 | No virtual companions for minors; parental consent under 14 · In force since 2026-07-15 | Safety-assessment filing to the cyberspace administration | Bans self-harm content, induced emotional dependence, and emotional manipulation · In force since 2026-07-15 | Cyberspace Administration enforcement: rectification, service suspension; mandatory safety-assessment filing |
 | United Kingdom | | Online Safety Act extension to chatbots · Pending (~within a year) | | Expected capability duties on the same fact pattern · Pending | Up to 10% of worldwide revenue once in scope |
 
 ## Platform Rules

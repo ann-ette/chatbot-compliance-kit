@@ -2,7 +2,7 @@
 
 **Duty:** when the user is a minor, engagement mechanics switch off and protective defaults switch on, through one profile you can flip in config rather than a rebuild.
 **Applies when:** your app has any engagement-scaled reward, unpredictable prompt schedule, or relationship-deepening mechanic, and a minor can plausibly reach it.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -15,7 +15,7 @@
 | Nebraska | LB 525 | Enacted | 2027-07-01 | No unpredictable reward schemes; no statements simulating emotional dependence, for minors | Confirm remedies against current text |
 | New York | S9051B (Kids Chatbot Safety Act) | Pending | Governor deadline 2026-12-31 | Would ban unsafe features for minors including sycophancy, human-claims, and relationship simulation; 12-hour memory-retention cap; age verification with an anonymity-preserving option | Not yet law |
 | US federal | GUARD Act | Pending | Committee stage | If your personas count as companions: age verification for all users and an under-18 ban | Criminal penalties if enacted |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | Enacted | 2026-07-15 | The strictest under-18 posture in the set: virtual-companion and virtual-intimate-relationship services may not be offered to minors at all, and users under 14 need verifiable parental consent | Cyberspace Administration enforcement: rectification, service suspension |
+| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | The strictest under-18 posture in the set: virtual-companion and virtual-intimate-relationship services may not be offered to minors at all, and users under 14 need verifiable parental consent | Cyberspace Administration enforcement: rectification, service suspension |
 | US courts | Tort (Garcia v. Character Technologies; the Raine coordinated proceeding) | Live | Now | De facto duties: no engagement-optimized dependence for minors, age assurance, documented safety testing | Wrongful-death and strict-liability exposure; Section 230 and First Amendment defenses unavailable at the pleading stage |
 
 ## Am I In Scope?

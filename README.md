@@ -1,8 +1,8 @@
-# chatbot-rulebook
+# chatbot-compliance-kit
 
 A builder's map from the chatbot statutes to the code. One legal duty per card: what it requires, what passing looks like, the ambiguities resolved with a defensible default, the traps that are not in the statute, and the tests that prove you built it.
 
-> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-07-11.
+> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-07-24.
 
 ## What This Is
 
@@ -10,7 +10,7 @@ A new chatbot law tells you the obligation and stops there: maintain a crisis pr
 
 Each card is one duty in one file, with a stable ID (`CRISIS-05`) that a ticket, a pull request, a test, and a sibling card can all point at. The shape is deliberate: nobody adopts a long document, teams adopt things they can check off. When a state amends its statute, one file changes and gets a fresh date.
 
-The value is in the layer no statute states: the disclosure cadence that satisfies four overlapping laws at once, where determinism has to live in a streaming voice pipeline, which way "unknown age" fails for content versus for crisis escalation, why a crisis card hides its text button in a call-only region. Those answers came from resolving them in a shipped product, not from reading the statutes.
+The value is in the layer no statute states: the disclosure cadence that satisfies four overlapping laws at once, where determinism has to live once the model is already streaming its reply, which way "unknown age" fails for content versus for crisis escalation, why a crisis card hides its text button in a call-only region. Those answers came from resolving them in a shipped product, not from reading the statutes.
 
 ## Who It's For
 
@@ -146,7 +146,7 @@ The complete standard: 48 duties, one file each, grouped by category.
 ## Repository Layout
 
 ```
-chatbot-rulebook/
+chatbot-compliance-kit/
   README.md              this file
   MATRIX.md              jurisdiction by duty, US five-ask + international axes
   CALENDAR.md            every effective date, with the monthly watch
