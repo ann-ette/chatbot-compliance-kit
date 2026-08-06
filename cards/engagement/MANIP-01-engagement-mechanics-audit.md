@@ -2,7 +2,7 @@
 
 **Duty:** inventory every mechanic in your product that increases, sustains, or extends use, test each one against the statute language literally, and record a decision per mechanic.
 **Applies when:** your app has any engagement mechanic (streaks, variable rewards, credits, unlockable depth, re-engagement prompts) and minors can reach it. The knowledge standards in this statute family are broad enough that "we don't check ages" rarely takes you out of scope.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

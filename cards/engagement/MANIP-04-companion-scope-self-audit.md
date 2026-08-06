@@ -2,7 +2,7 @@
 
 **Duty:** determine, on auditable facts, whether your product meets the statutory definitions of a companion chatbot, and deliver that fact pattern to counsel as one bundle.
 **Applies when:** your app holds adaptive, human-like conversation and any of the following is true: it retains anything about a user across sessions, it ships personas, its presentation is anthropomorphic, or its copy suggests a relationship. That covers most products this deck addresses, whether the product presents as a coach, a fictional companion, a branded support agent, or a historical tutor.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

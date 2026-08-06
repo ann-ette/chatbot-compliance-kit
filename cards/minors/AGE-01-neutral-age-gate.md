@@ -2,7 +2,7 @@
 
 **Duty:** ask every user their age, neutrally, before the first session collects anything, and persist the answer as an age band every other minor-protection duty can key off.
 **Applies when:** your app collects personal information (voice counts) and is not verifiably adults-only. If any knowledge-gated duty in this rulebook applies to you, this card is its landing point: none of them can fire until an age answer exists in your stack.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

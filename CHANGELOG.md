@@ -10,10 +10,10 @@ The initial standard and its furniture. Card bodies publish per the rollout desc
 
 ### Changed
 
-- 2026-07-24: China's Interim Measures for Anthropomorphic AI Interaction Services took effect 2026-07-15. Status flipped from enacted to in force on every surface that cites them: DISC-02, DISC-07, AGE-04, MANIP-01 through MANIP-04, and the matrix.
-- 2026-07-24: Texas SB 2420. The United States Supreme Court declined to block enforcement on 2026-07-06; the law stays in force during the Fifth Circuit appeal. Noted on STORE-01, AGE-01, AGE-02, and the calendar.
-- 2026-07-24: the European Commission adopted the final Article 50 transparency guidelines on 2026-07-20, ahead of the 2026-08-02 application date. Calendar row added.
-- 2026-07-24: `last_verified` bumped on every card touched by this pass.
+- 2026-08-06: China's Interim Measures for Anthropomorphic AI Interaction Services took effect 2026-07-15. Status flipped from enacted to in force on every surface that cites them: DISC-02, DISC-07, AGE-04, MANIP-01 through MANIP-04, and the matrix.
+- 2026-08-06: Texas SB 2420. The United States Supreme Court declined to block enforcement on 2026-07-06; the law stays in force during the Fifth Circuit appeal. Noted on STORE-01, AGE-01, AGE-02, and the calendar.
+- 2026-08-06: the European Commission adopted the final Article 50 transparency guidelines on 2026-07-20, ahead of the 2026-08-02 application date. Calendar row added.
+- 2026-08-06: `last_verified` bumped on every card touched by this pass.
 
 ### Added
 

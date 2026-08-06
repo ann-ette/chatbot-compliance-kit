@@ -2,7 +2,7 @@
 
 **Duty:** when the user is a minor, engagement mechanics switch off and protective defaults switch on, through one profile you can flip in config rather than a rebuild.
 **Applies when:** your app has any engagement-scaled reward, unpredictable prompt schedule, or relationship-deepening mechanic, and a minor can plausibly reach it.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

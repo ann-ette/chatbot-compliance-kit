@@ -2,7 +2,7 @@
 
 A builder's map from the chatbot statutes to the code. One legal duty per card: what it requires, what passing looks like, the ambiguities resolved with a defensible default, the traps that are not in the statute, and the tests that prove you built it.
 
-> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-07-24.
+> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-08-06.
 
 ## What This Is
 

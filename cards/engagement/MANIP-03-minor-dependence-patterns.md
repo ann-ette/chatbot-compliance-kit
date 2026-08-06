@@ -2,7 +2,7 @@
 
 **Duty:** your persona must never speak the language of emotional dependence to a minor: no claims of needing the user, no missing them, no secrecy from parents or other adults, no positioning itself above their human relationships.
 **Applies when:** minors can use your app (any store rating below 18+ with no hard age verification means yes) and your product presents a persona that holds human-like conversation. The duty binds hardest when cross-session memory or persona warmth exists, and the underlying models make it relevant even without them.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

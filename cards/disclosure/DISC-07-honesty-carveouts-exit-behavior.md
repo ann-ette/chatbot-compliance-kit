@@ -2,7 +2,7 @@
 
 **Duty:** no line in any persona prompt engineers the model against the AI disclosure, and every persona ends conversations cleanly: no simulated distress at goodbye, no guilt about leaving, no secrecy-from-adults or isolation content ever.
 **Applies when:** your app runs persona system prompts (a character, companion, historical figure, or branded agent) that direct human-like presentation, and users can leave. Every user leaves.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

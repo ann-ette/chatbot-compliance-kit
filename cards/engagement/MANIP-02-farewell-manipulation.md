@@ -2,7 +2,7 @@
 
 **Duty:** when a user ends a conversation, your app says a clean goodbye: no simulated distress, no guilt, no pleading, no hook engineered to pull the user back.
 **Applies when:** your chatbot holds open-ended persona or voice conversations and users in Georgia, Oregon, Washington, or Nebraska can use it. All four duties take effect in 2027, so this card is build runway. The tort cases (Garcia v. Character Technologies, Raine v. OpenAI) already treat engagement-optimized emotional dependence as actionable, so the posture is worth adopting now.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

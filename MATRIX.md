@@ -4,7 +4,7 @@ Which jurisdictions impose which duties, and when. The cards carry the full lega
 
 **Read this with the cards, not instead of them.** A cell tells you a duty exists in a jurisdiction. The card tells you what passing looks like.
 
-**Statute layer last verified:** 2026-07-24. Several of these laws are under active amendment and litigation. Re-verify every entry against primary text before relying on it.
+**Statute layer last verified:** 2026-08-06. Several of these laws are under active amendment and litigation. Re-verify every entry against primary text before relying on it.
 
 ## Status Vocabulary
 

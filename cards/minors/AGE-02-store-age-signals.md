@@ -2,7 +2,7 @@
 
 **Duty:** consume the age signals Apple and Google now provide, merge them with your own age gate under more-restrictive-wins, and delete the raw age data once applied.
 **Applies when:** your app distributes through the Apple App Store or Google Play and is installable in Texas. A US-wide or worldwide listing means yes. Utah, Louisiana, and Alabama add the same duty in 2027, on the same build.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

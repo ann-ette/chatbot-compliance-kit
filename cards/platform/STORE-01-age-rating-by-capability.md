@@ -2,7 +2,7 @@
 
 **Duty:** answer both store age-rating questionnaires against everything your model is capable of producing, and keep the resulting rating consistent with every other age surface you ship.
 **Applies when:** your app is on the Apple App Store or Google Play and contains a chat capability or machine-generated content. That is every chatbot app this rulebook covers.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

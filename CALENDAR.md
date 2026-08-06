@@ -4,7 +4,7 @@ Every date that binds a chatbot in scope of this deck, in one place. This is the
 
 An effective date is a deadline your build plan inherits whether you wrote it down or not. Nothing fires on the day a duty goes live; the exposure accrues per violation, discovered later during a store review, a demand letter, or diligence. The point of the calendar is to not be surprised.
 
-**Statute layer last verified:** 2026-07-24. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter.
+**Statute layer last verified:** 2026-08-06. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter.
 
 ## How Dates Are Classed
 

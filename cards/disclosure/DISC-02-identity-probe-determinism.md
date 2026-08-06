@@ -2,7 +2,7 @@
 
 **Duty:** when a user clearly asks whether they are talking to an AI, your app answers honestly on that same turn, every time, by design.
 **Applies when:** your app presents a persona (a character, companion, historical figure, or branded agent) that a reasonable person could take for human, and users can type or say anything to it.
-**Statute layer last verified:** 2026-07-24. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
