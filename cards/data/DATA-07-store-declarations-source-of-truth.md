@@ -2,7 +2,7 @@
 
 **Duty:** every privacy answer you give a store console must trace to one canonical document that maps your real data flows, so the declarations can be audited instead of remembered.
 **Applies when:** your app ships on Google Play or the Apple App Store. Both stores require privacy declarations regardless of what you collect; a chatbot's flows (audio, message content, affect signals, third-party model calls) make the answers non-trivial.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 

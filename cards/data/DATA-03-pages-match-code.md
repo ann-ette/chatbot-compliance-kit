@@ -2,13 +2,14 @@
 
 **Duty:** every retention, deletion, and security claim on your public pages describes behavior your system actually performs.
 **Applies when:** your app publishes any page describing how conversation data is handled: a privacy policy, a deletion page, a security page, a data FAQ. If users can read a sentence about their data, this card applies.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| US (federal) | FTC Act Section 5, deception | Live | In force (long-standing) | A public statement about data handling that your system does not perform is a deceptive practice. The BetterHelp action set the template for sensitive-conversation services: privacy promises were tested against actual data flows, and the gap was the violation. Conversation data gets the same treatment. | FTC enforcement: consent orders, monetary relief, practice bans; order violations draw civil penalties |
+| US (federal) | FTC Act Section 5, deception | Live | In force (long-standing) | A public statement about data handling that your system does not perform is a deceptive practice. The BetterHelp action (final 2023-07-14, $7.8 million) set the template for sensitive-conversation services: privacy promises were tested against actual data flows, and the gap was the violation. Conversation data gets the same treatment. | FTC enforcement: consent orders, monetary relief, practice bans; order violations draw civil penalties |
+| US (federal, with states) | FTC with Utah and Los Angeles County Counsel v. Hims and Hers, filed 2026-07-29 | Live | Litigation, 2026-07-29 | The live successor to BetterHelp: health information allegedly shared with advertising and social platforms against contrary promises, brought by the FTC alongside a state attorney general and a county counsel. A fresher citation for this duty than a three-year-old consent order, and a state-alongside-FTC pattern to plan for | FTC and state remedies |
 | EU | GDPR Articles 5(1)(a) and 12-14, transparency | Live | 2018-05-25 | Information given to users about processing, retention, and erasure must be accurate. Inaccurate notices are their own violation and also undermine any consent that relied on them. | Up to EUR 20M or 4% worldwide turnover |
 | California (US) | CCPA/CPRA notice provisions | Live | 2020, amended 2023 | Notice at collection and privacy-policy disclosures about retention and deletion must reflect actual practice. | AG and CPPA enforcement, per-violation civil penalties, heightened for minors' data |
 

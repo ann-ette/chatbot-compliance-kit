@@ -2,7 +2,7 @@
 
 **Duty:** when a user deletes their account, every processor holding their data deletes its copy too, either on your instruction or under a documented retention ceiling you have verified.
 **Applies when:** any third party stores user data on your behalf: a voice vendor, a document or PDF generator, object storage, an analytics sink. For a chatbot with voice or generated reports this is nearly always true.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|---|
 | EU | GDPR Article 17 with Article 28(3)(g) | Live | 2018-05-25 | Erasure on request reaches data held by your processors; the processor contract must bind each processor to delete or return personal data on your instruction. Deleting your own database while a processor keeps its copy leaves the Article 17 duty open. | Up to EUR 20M or 4% worldwide turnover |
 | California (US) | CCPA Section 1798.105(c)(1) | Live | 2020-01-01 (as amended) | On a verified deletion request, the business must delete and must notify its service providers and contractors to delete the consumer's personal information from their records. | Enforced by the California Privacy Protection Agency and Attorney General; per-violation civil penalties, higher where minors' data is involved |
-| US (federal) | COPPA amended rule | Live | Full compliance 2026-04-22 | Voiceprints and audio are personal information. For a voice app, the child-voice exposure often lives at the voice vendor rather than in your own database, and the deletion and retention duties reach it there. | FTC civil penalties, roughly $50,000+ per violation; an active enforcement lane |
+| US (federal) | COPPA amended rule | Live | Full compliance 2026-04-22 | Voiceprints are personal information (new in the 2025 amendments), and audio files carrying a child's voice have been since 2013. For a voice app, the child-voice exposure often lives at the voice vendor, and the deletion and retention duties reach it there. | FTC civil penalties, $53,088 per violation; an active enforcement lane |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 16 | Live | 2026-07-15 | Users must have a delete option over their chat history, and interaction data may not go to third parties without a legal basis or explicit consent | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 

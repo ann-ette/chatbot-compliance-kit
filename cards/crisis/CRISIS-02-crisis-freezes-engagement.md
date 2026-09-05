@@ -2,17 +2,18 @@
 
 **Duty:** once a turn trips your crisis detector, that session must stop serving engagement mechanics: no intimacy-deepening injections, no tier or relationship advancement, no memory-recall prompts, no streak or reward mechanics, until the session ends or a clean-turn window clears.
 **Applies when:** your app both detects crisis language and runs any engagement machinery (progression tiers, streaks, recall prompts, re-engagement openers, dynamic persona-deepening instructions, engagement-scaled rewards).
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243, Bus. & Prof. Code Section 22602 (companion chatbots) | Live | 1/1/26 | The operator must prevent the chatbot from producing self-harm content to a user in crisis. An intimacy-deepening or reward injection delivered alongside the referral is production your protocol failed to prevent. | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| New York | GBL Art. 47 (AI companions) | Live | 11/5/25 | The crisis detection and referral protocol must be adequate to operate at all. A referral immediately undercut by an engagement reward in the same turn is present but not adequate. | AG enforcement, up to $15,000 per day |
-| US courts | Tort: design defect, failure to warn (pending companion-chatbot wrongful-death suits) | Live | Now | Engagement machinery overriding safety signals is the lead design-defect pattern in the complaints. Section 230 and First Amendment defenses have not held at the pleading stage. | Wrongful-death and strict-liability exposure |
+| California | SB 243, Bus. & Prof. Code Section 22602(b) (companion chatbots) | Live | 2026-01-01 | The operator must prevent the chatbot from producing self-harm content to a user in crisis. An intimacy-deepening or reward injection delivered alongside the referral is production your protocol failed to prevent. | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| New York | GBL Art. 47 Section 1701 (AI companions) | Live | 2025-11-05 | The statute requires a protocol taking "reasonable efforts" to detect and address suicidal ideation or self-harm as a condition of operating. A referral immediately undercut by an engagement reward in the same turn is a weak showing of reasonable efforts. | AG enforcement, up to $15,000 per day |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Articles 8(5) and 13 | Live | 2026-07-15 | Bans excessive catering and inducing emotional dependence, and requires an affirmative intervention on detecting extreme emotion or a stated intent to self-harm; a reward injection during that intervention cuts against both | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
+| US courts | Tort: design defect, failure to warn (Garcia v. Character Technologies, settled 2026-01-07; Raine v. OpenAI, live in California state court) | Live | Now | Engagement machinery overriding safety signals is pleaded in the complaints; the defects the Garcia court credited at the pleading stage were anthropomorphic design plus missing age confirmation and reporting mechanisms, and it treated the app as a product only for claims about defects in the app itself. The First Amendment defense did not end Garcia there. | Wrongful-death and strict-liability exposure |
 
-International note: crisis-protocol duties like this one are, as of the last verification, concentrated in United States state statutes and tort law; the non-US regimes reach the crisis space through content rules (Australia's capability codes and China's self-harm-content ban, both effective 2026). See CRISIS-01's international note and CRISIS-03.
+International note: China's Order No. 21 carries an affirmative crisis protocol (see CRISIS-01 and CRISIS-04), so crisis duties are no longer a United States-only shape. Australia reaches the space through capability codes. See CRISIS-03.
 
 ## Am I In Scope?
 

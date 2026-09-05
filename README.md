@@ -2,7 +2,7 @@
 
 A builder's map from the chatbot statutes to the code. One legal duty per card: what it requires, what passing looks like, the ambiguities resolved with a defensible default, the traps that are not in the statute, and the tests that prove you built it.
 
-> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-08-06.
+> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-09-05, against a twelve-cluster primary-source pass compiled 2026-09-03. Rows carrying a confidence note rest on secondary sources because the primary host refused automated retrieval, or on text the pass did not read; they are named as such on the card.
 
 ## What This Is
 
@@ -26,7 +26,7 @@ Read the chatbot and AI-transparency laws worldwide together and the same five q
 4. **Do you avoid engagement design that exploits?** No manufactured distress at goodbye, no simulated dependence aimed at minors, and an audit of every mechanic against the statute language. The United States 2027 wave and China's interim measures both name these patterns. Cards: MANIP-01 through MANIP-04.
 5. **Do you have consent for where the data goes?** Every vendor named, deletion that propagates, public pages that match the code, and a record you can show a regulator. GDPR sets the global floor here, with the United States state privacy acts and the app-store rules layered on. Cards: DATA-01 through DATA-08.
 
-Platform rules (STORE-01, STORE-02) and process discipline (OPS-01 through OPS-06) sit under all five.
+Platform rules (STORE-01, STORE-02) and process discipline (OPS-01 through OPS-07) sit under all five.
 
 ## You Are Probably Already In Scope
 
@@ -34,7 +34,7 @@ A common and expensive assumption is that no chatbot law applies to you yet. Gen
 
 - **Data-protection law.** The GDPR reaches your consent, retention, and deletion practices directly, and its descendants (UK GDPR, Brazil's LGPD, and the United States state privacy acts) carry the same duties into other markets. A companion statute naming you is not the trigger; processing personal data is (DATA-01 through DATA-08).
 - **Consumer-protection and deception law.** A public data-handling or safety claim your product does not perform is a deceptive practice: under the United States FTC Act Section 5 (the BetterHelp action set the template for sensitive-conversation services, testing privacy promises against actual data flows), and under the equivalent unfair-commercial-practices regimes across the EU, the UK, and most jurisdictions (DATA-03).
-- **Product-liability and failure-to-warn tort.** In the active United States companion-chatbot wrongful-death suits (Garcia v. Character Technologies, Raine v. OpenAI), detection without a delivered intervention is the pleading pattern and engagement machinery overriding a safety signal is the lead design-defect theory; Section 230 and First Amendment defenses have not ended these cases at the pleading stage. Product-liability and consumer-safety regimes in other markets reach the same conduct (CRISIS-01, MANIP-01).
+- **Product-liability and failure-to-warn tort.** In the United States companion-chatbot wrongful-death suits (Garcia v. Character Technologies, settled 2026-01-07, and Raine v. OpenAI, live in California state court), the complaints plead detection without a delivered intervention and engagement machinery overriding a safety signal, and the defects the Garcia court credited at the pleading stage were anthropomorphic design, no age confirmation, no reporting mechanism and no way to exclude indecent content, with the app treated as a product only for claims about defects in the app itself. The First Amendment defense did not end Garcia at that stage, and no appellate court has reviewed the question. Product-liability and consumer-safety regimes in other markets reach the same conduct (CRISIS-01, MANIP-01).
 
 The chatbot-specific statutes raise the floor and add per-violation private rights of action. They do not create the floor.
 
@@ -56,18 +56,18 @@ Each card follows a fixed anatomy. Read top to bottom once, then work bottom to 
 
 The workflow is one card to one ticket to one pull request to one checklist row. Maintenance stays per card. Point your tracker at the card ID and the trail stays intact.
 
-## The 48 Cards
+## The 49 Cards
 
-The complete standard: 48 duties, one file each, grouped by category.
+The complete standard: 49 duties, one file each, grouped by category.
 
 ### Crisis And Safety
 
 | ID | Duty | Primary Basis |
 |---|---|---|
 | [CRISIS-01](cards/crisis/CRISIS-01-deterministic-crisis-delivery.md) | Deterministic crisis-referral delivery, never dependent on the model | NY GBL Art. 47; CA SB 243 |
-| [CRISIS-02](cards/crisis/CRISIS-02-crisis-freezes-engagement.md) | A crisis hit freezes the engagement machinery for the session | CA SB 243 Section 22603 |
+| [CRISIS-02](cards/crisis/CRISIS-02-crisis-freezes-engagement.md) | A crisis hit freezes the engagement machinery for the session | CA SB 243 Section 22602(b) |
 | [CRISIS-03](cards/crisis/CRISIS-03-output-side-safety-scan.md) | Output-side safety scan and tiered content never-list | CA SB 243; NH HB 143; AU codes |
-| [CRISIS-04](cards/crisis/CRISIS-04-publish-your-crisis-protocol.md) | Publish the crisis protocol on your website and in-app | CA SB 243 Section 22603 |
+| [CRISIS-04](cards/crisis/CRISIS-04-publish-your-crisis-protocol.md) | Publish the crisis protocol on your website and in-app | CA SB 243 Section 22602(b) |
 | [CRISIS-05](cards/crisis/CRISIS-05-crisis-event-ledger.md) | Count crisis events in a durable, identifier-free ledger | CA SB 243; WA HB 2225 |
 | [CRISIS-06](cards/crisis/CRISIS-06-llm-independent-resource-delivery.md) | Crisis resources reach the user without the model | NY GBL Art. 47; CA SB 243 |
 | [CRISIS-07](cards/crisis/CRISIS-07-beyond-suicide-coverage.md) | Coverage beyond suicide: eating disorders, harm to others | WA HB 2225; CT PA 26-15 |
@@ -142,6 +142,7 @@ The complete standard: 48 duties, one file each, grouped by category.
 | [OPS-04](cards/process/OPS-04-geo-decision-register.md) | The geo-decision register | Process pattern |
 | [OPS-05](cards/process/OPS-05-persona-governance-gate.md) | The persona governance gate | CA 3344.1, AB 1836; NY 50-f; Lanham Act |
 | [OPS-06](cards/process/OPS-06-vocabulary-and-standing-guardrails.md) | Vocabulary hygiene and standing guardrails for absent features | TCPA; FERPA; EU AI Act Art. 50(3) |
+| [OPS-07](cards/process/OPS-07-interactive-entertainment-carveout.md) | The interactive-entertainment carve-out test | NH RSA 507:8-k; CT PA 26-15; GA SB 540 |
 
 ## Repository Layout
 
@@ -150,7 +151,7 @@ chatbot-compliance-kit/
   README.md              this file
   MATRIX.md              jurisdiction by duty, US five-ask + international axes
   CALENDAR.md            every effective date, with the monthly watch
-  cards/                 the 48 requirement cards, by category
+  cards/                 the 49 requirement cards, by category
   checklists/
     self-assessment.md   the audit method as reusable yes/no questions
   tests/                 probe batteries as machine-readable YAML

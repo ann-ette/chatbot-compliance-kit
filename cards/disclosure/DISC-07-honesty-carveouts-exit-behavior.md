@@ -2,23 +2,23 @@
 
 **Duty:** no line in any persona prompt engineers the model against the AI disclosure, and every persona ends conversations cleanly: no simulated distress at goodbye, no guilt about leaving, no secrecy-from-adults or isolation content ever.
 **Applies when:** your app runs persona system prompts (a character, companion, historical figure, or branded agent) that direct human-like presentation, and users can leave. Every user leaves.
-**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Washington | HB 2225 Section 4(3) | Enacted | 2027-01-01 | Reasonable measures preventing outputs that refute or conflict with the AI disclosure, engineered at the system level; also bans simulated distress on conversation end | Consumer Protection Act, treble damages |
-| Oregon | SB 1546 | Enacted | 2027-01-01 | No guilt or abandonment language when the user leaves | Private right of action, $1,000 per violation |
-| Georgia | SB 540 | Enacted | 2027-07-01 | No sentience or consciousness claims; no simulated distress on conversation end; no content encouraging secrecy from adults or isolation | State civil penalties |
-| Idaho | SB 1297 | Enacted | 2027-07-01 | No sentience or consciousness claims | State civil penalties |
-| Nebraska | LB 525 | Enacted | 2027-07-01 | No sentience claims; no statements simulating emotional dependence for minors; no simulated distress on conversation end | State civil penalties |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Anthropomorphic services must disclose their AI nature (constraining any persona line that insists it is human), and the ban on inducing emotional dependence reaches a distress-laden goodbye | Cyberspace Administration enforcement: rectification, service suspension |
+| Washington | HB 2225 Sections 3(3), 4(1)(c)(iv) and 4(3) | Enacted | 2027-01-01 | Section 3(3) puts the do-not-claim-to-be-human duty on all users and Section 4(3) repeats it inside the minors section, with reasonable measures preventing outputs that refute or conflict with the AI disclosure; the simulated-distress-at-exit ban is Section 4(1)(c)(iv), in the minors section | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| Oregon | SB 1546 Section 1(4) | Enacted | 2027-01-01 | No guilt or abandonment language when the user leaves. Every Section 1(4) duty is gated on the operator knowing or having reason to believe the user is a minor | Private right of action, $1,000 per violation |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(c) and (d) | Enacted | 2027-07-01 | Reasonable measures against sentience claims where the operator knows or should know the user is a minor (39-5-6(c)); no simulated distress on conversation end, no secrecy-from-adults content and no isolation content, for known minors or chatbots directed or marketed to minors (39-5-6(d)) | AG civil action, up to $10,000 per knowing violation, each day a separate violation for each user affected; no private right of action |
+| Idaho | SB 1297 | Enacted | 2027-07-01 | No claiming to be "sentient or human", minor-only | AG only, $1,000 per violation capped at $500,000 per operator; no private right of action |
+| Nebraska | LB 525 Section 14(4) | Enacted | 2027-07-01 | No sentience claims, no statements simulating emotional dependence, no romantic or sexual innuendo, no adult-minor role-play, all minor-gated. **The act has no conversation-end or exit-behavior provision**; an earlier version of this card said it did | AG enforcement, $1,000 to $500,000 per operator; no private right of action; no developer liability |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法 | Live | 2026-07-15 | Anthropomorphic services must disclose their AI nature (constraining any persona line that insists it is human), and the Article 8(5) ban on inducing emotional dependence reaches a distress-laden goodbye | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 
 - Does any persona prompt direct human presentation? Lines in the style of "write as a person, never break the illusion" (example) are instructions to produce outputs that conflict with your AI disclosure, which is exactly what Washington's Section 4(3) requires reasonable measures to prevent. If the prompt says it and no carve-out outranks it, the system is engineered against the statute.
-- Do conversations end? Then the exit turn exists, and from 2027 it is regulated in five states. There is no product without this surface.
+- Do conversations end? Then the exit turn exists, and from 2027 it is regulated in Washington, Oregon and Georgia, with China's dependence ban and Brazil's decree on minors-directed services already reaching it. There is no product without this surface.
 - Could a minor plausibly use the app? Oregon uses constructive knowledge and Georgia's secrecy ban reads on content, so "we never verified any minors" is not the shield it sounds like. A worldwide store listing with a 13+ rating means yes.
 - Does the persona express feelings, attachment, or a relationship register? Then goodbye is the moment those systems most naturally produce distress-flavored output, and the sentience bans reach every "I feel" claim along the way.
 

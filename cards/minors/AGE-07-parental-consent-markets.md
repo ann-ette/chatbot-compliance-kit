@@ -1,15 +1,17 @@
 # AGE-07: Parental-Consent Markets
 
 **Duty:** in markets that require it, a minor below the local threshold reaches your chatbot only through verified parental consent and a linked parent account, or your app is deliberately unavailable there and the decision is on record.
-**Applies when:** your app is installable in Italy or Brazil. A worldwide-default store listing means it is, whether or not anyone on your team ever chose those markets.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your app is installable in Italy, Brazil, Quebec or China. A worldwide-default store listing means it is, whether or not anyone on your team ever chose those markets.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Italy | AI Law 132/2025, Article 4(4) | Live | 2025-10-10 | Parental consent for under-14 access to AI systems | Enforcement by the Garante and AgID |
-| Brazil | Digital ECA, Lei 15.211 | Live | 2026-03-17 (fully enforceable, no grace period) | Effective age verification, with self-declaration explicitly insufficient, plus parent-account linkage for users 16 and under | ANPD enforcement, fines up to BRL 50M per violation |
+| Italy | AI Law 132/2025, Article 4(4) | Live | 2025-10-10 | Parental consent for under-14 access to AI systems | Enforcement by the Garante and AgID; ACN conducts market surveillance (secondary tracker) |
+| Brazil | Digital ECA, Lei 15.211, Articles 9 and 24; ANPD designated by Decreto 12.880/2026 | Live | 2026-03-17, a hard date written into the statute by Lei 15.352/2026 | Effective age verification, plus parent-account linkage for users up to 16. Self-declaration is barred for content "impróprio, inadequado ou proibido para menores de 18 anos" (pornographic or otherwise legally prohibited), so the no-self-declaration rule is an 18-plus duty; AGE-08 reads it that way | ANPD, up to 10% of the economic group's Brazilian revenue, capped at R$50,000,000 per infraction; a legal representative in Brazil is required (Article 40) |
+| Quebec | Law 25, CQLR c. P-39.1 | Live | In force | Personal information of a minor under 14 may not be collected without parental consent unless clearly for the minor's benefit | Administrative penalties to $10,000,000 or 2% of worldwide turnover; 4% penally |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 14 | Live | 2026-07-15 | Anthropomorphic interactive services may be offered to under-14s only with guardian consent; virtual intimate-relationship services (virtual partner, virtual kin) may not be offered to minors at all | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 

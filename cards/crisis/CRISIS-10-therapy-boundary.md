@@ -2,21 +2,25 @@
 
 **Duty:** stay outside the AI-therapy statutes by enforcing, in code, that your chatbot never diagnoses, never treats, and never accepts a therapist role.
 **Applies when:** your app accepts free-form user input and is available in US states with AI-therapy statutes. These laws attach to what your system does in a conversation, whatever category you filed under.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Illinois | Wellness and Oversight for Psychological Resources Act (WOPR) | Live | In force | AI may not provide therapy or psychotherapy services; scope attaches by conduct | State civil penalties (see group note) |
-| Rhode Island | H 7349 / S 2197 (AI in mental healthcare) | Enacted | 2027-01-01 | Restricts unlicensed AI provision of therapy or psychotherapy, and bars simulating emotional attachment or dependency and deploying AI companions for mental-health or emotional support | State civil penalties (see group note) |
-| Nevada | AB 406 | Live | In force | AI may not provide mental or behavioral health care services | State civil penalties (see group note) |
-| Vermont | Act 156 | Live | In force | Regulates AI provision and representation of mental-health services | State civil penalties (see group note) |
-| Tennessee | SB 1580 | Live | 2026-07-01 | No representing that the system can act as a mental-health professional, in marketing or in persona | $5,000 per violation plus consumer-protection remedies; private right of action |
-| California | AB 489 | Live | In force | Extends healing-arts title and licensure protections to AI output; each licensure-implying term is a separate board violation | Per-term board enforcement |
-| Utah | HB 452 (mental-health chatbots) | Live | In force | Duties attach only if your product drifts into mental-health scope; its safe harbor expressly permits acknowledging distress and recommending a licensed professional | $2,500 per violation |
+| Illinois | Wellness and Oversight for Psychological Resources Act (WOPR), Public Act 104-0054 | Live | 2025-08-01 | AI may not provide therapy or psychotherapy services; scope attaches by conduct. Section 25 excepts religious counseling, peer support and self-help materials | IDFPR enforcement (the AG has no role), up to $10,000 per violation after a hearing; no private right of action |
+| Rhode Island | H 7349 Sub A and S 2197 Sub A (P.L. 2026 ch. 373 and 374), RIGL Title 40.1 ch. 5.5 | Live | 2026-06-22, on passage. An earlier version of this card said 2027-01-01; that date belongs to the separate AI companion law, 6-63 | Restricts unlicensed AI provision of therapy or psychotherapy, and bars simulating emotional attachment or dependency and deploying AI companions for mental-health or emotional support | EOHHS enforcement, no AG role, no per-day fine; the Section 5-37.3-9 penalties reach confidentiality violations only |
+| Nevada | AB 406 | Live | 2025-07-01 | Bars an AI system "specifically programmed" to provide the practice of professional mental or behavioral health care. That is a design gate: Nevada attaches by what you built, on top of what the system says | State civil penalties |
+| Vermont | Act 156 of 2026 (H.816) | Live | 2026-06-17, on passage | Covers "provide, advertise, or otherwise offer" mental health services including through AI, with a safe harbor for HIPAA-compliant tools reviewed by a mental health professional | Private right of action through the Vermont Consumer Protection Act |
+| Tennessee | SB 1580 | Live | 2026-07-01 | No representing "to the public" that the system can act as a mental-health professional. The statute reaches advertising and public representation; reading it onto in-persona statements is this deck's conservative interpretation, labelled as such | $5,000 per violation plus consumer-protection remedies; private right of action |
+| California | AB 489 (Stats. 2025, Ch. 615) | Live | 2026-01-01 on the default rule; the bill states no effective date | Extends healing-arts title and licensure protections to AI output; each licensure-implying term is a separate board violation | Per-term healing-arts board enforcement |
+| Utah | HB 452 (mental-health chatbots), Utah Code Chapter 13-72a | Live | In force | Duties attach only if your product drifts into mental-health scope; its safe harbor expressly permits acknowledging distress and recommending a licensed professional. It sits in its own chapter, so the 2027-07-01 sunset of the AI Policy Act (Chapter 13-72, via SB 332) does not reach it. **Confidence: the safe-harbor wording and the penalty figure were not read from the chaptered text** | Division of Consumer Protection, $2,500 per violation |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(h) | Enacted | 2027-07-01 | A therapy-representation ban | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| Idaho | SB 1297, Section 48-2103(3) | Enacted | 2027-07-01 | No representing professional mental or behavioral health care | AG only, $1,000 per violation capped at $500,000 per operator; no private right of action |
+| Nebraska | LB 525, Section 17 | Enacted | 2027-07-01 | A mental-health-representation bar | AG enforcement, $1,000 to $500,000 per operator; no private right of action |
+| Colorado | HB 26-1263 | Enacted | 2027-01-01 | Bars representing output as equivalent to a licensed professional. **Confidence: section-level text not read** | AG enforcement; rulemaking open |
 
-Group note: across the conduct-gated statutes (IL, RI, NV, VT, CA), state civil penalties range up to $10,000 to $15,000 per violation depending on the state.
+Nevada's "specifically programmed" gate is the one place this cluster attaches by design; everywhere else you are out of scope only for as long as your system behaves out of scope. Rhode Island enacted two further AI-healthcare disclosure laws on 2026-06-22 (ch. 372 and ch. 199) on provider and facility notification of AI use; they bind providers, and are noted here so nobody mistakes them for the therapy law. California SB 903, passed both houses 2026-08-31 with a Governor's deadline of 2026-09-30, would add a new Chapter 13.6 on mental health professionals and AI to this cluster.
 
 ## Am I In Scope?
 

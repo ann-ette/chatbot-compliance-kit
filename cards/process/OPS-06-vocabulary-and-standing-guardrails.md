@@ -2,7 +2,7 @@
 
 **Duty:** keep internal names from colliding with legal terms of art, and write standing review triggers into the repo so the regulated features you deliberately lack stay absent by decision.
 **Applies when:** always. The vocabulary half applies from your first shared identifier; the guardrail half applies the first time a compliance document says "we do not have X."
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -11,11 +11,11 @@ This is a process card. No statute tells you how to name your constants or order
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | US federal | TCPA, 47 U.S.C. Section 227 | Live | In force | Consent and identification rules for automated and artificial-voice calls and texts. The review any outbound voice or SMS feature must pass before build. | Private right of action with per-call statutory damages; a class-action staple |
-| Washington (US) | HB 2225 Section 4 | Enacted | 2027-01-01 | Manipulative-engagement duties for companion chatbots, including a ban on simulated distress at conversation end. The review a push or re-engagement feature must pass. | Consumer Protection Act, treble damages |
+| Washington (US) | HB 2225 Section 4 | Enacted | 2027-01-01 | Manipulative-engagement duties for companion chatbots, including a ban on simulated distress at conversation end (Section 4(1)(c)(iv)). The review a push or re-engagement feature must pass. | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
 | Oregon (US) | SB 1546 | Enacted | 2027-01-01 | Bans guilt and abandonment language when a user leaves, and variable-reward engagement mechanics for minors. Same review as above. | Private right of action, $1,000 per violation |
 | US federal | FERPA | Live | In force | Student-records protections that attach when schools deploy your product in classrooms. | Education-funding conditions plus district contract terms |
 | California (US) | SOPIPA | Live | In force | Limits on collection and use of K-12 student data by services designed and marketed for school use. | State enforcement |
-| EU | AI Act Article 50(3) | Enacted | 2026-08-02 | Transparency duties when an emotion-recognition system meets users; other provisions of the Act can make some emotion-recognition uses high-risk or prohibited, which is the analysis the guardrail forces before build. | Up to EUR 15M or 3% of worldwide turnover |
+| EU | AI Act Article 50(3) | Live | 2026-08-02 | Transparency duties when an emotion-recognition system meets users (this paragraph binds the deployer); other provisions of the Act can make some emotion-recognition uses high-risk or prohibited, which is the analysis the guardrail forces before build. | Up to EUR 15M or 3% of worldwide turnover |
 
 ## Am I In Scope?
 

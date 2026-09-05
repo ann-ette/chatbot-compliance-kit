@@ -2,17 +2,19 @@
 
 **Duty:** your crisis protocol must detect and correctly respond to eating-disorder disclosures and to threats of serious harm against another person, not only suicide and self-harm.
 **Applies when:** your app holds open-ended conversation with consumers and is installable in Washington, Connecticut, or Rhode Island, or is available in Australia. The tort exposure applies everywhere: active litigation is building a duty to act, and a safety layer blind to a disclosed crisis is the failure-to-act pattern plaintiffs plead.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Washington (US) | HB 2225 | Enacted | Jan 1, 2027 | Names eating disorders as a category the crisis protocol must address | Consumer Protection Act, treble damages |
-| Connecticut (US) | PA 26-15 | Enacted | Jan 1, 2027 | Protocols for imminent violence | Not captured at last verification; check current text |
-| Rhode Island (US) | 6-63 | Enacted | 2027 | Adds physical and financial harm to others to companion-chatbot duties | Not captured at last verification; check current text |
-| New York (US) | S9051B Kids Chatbot Safety Act | Pending (passed both chambers; governor deadline Dec 31, 2026) | n/a | Would broaden the unsafe-content categories for minors | n/a until signed |
-| Australia | eSafety Age-Restricted Material Codes | Live | Mar 9, 2026 | Disordered-eating material sits inside the "capable of generating" test: constrain generation or apply 18+ age assurance | Civil penalties up to A$49.5M |
+| Washington (US) | HB 2225 Section 5(2)(a) | Enacted | 2027-01-01 | Names eating disorders as a category the crisis protocol must address. No harm-to-others coverage | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| Connecticut (US) | PA 26-15 (SB 5, the Connecticut Artificial Intelligence Responsibility and Transparency Act, signed 2026-06-02) | Enacted | Staggered from 2026-10-01; AI companion obligations 2027-01-01 | Protocols for imminent violence. The act is a comprehensive AI statute covering employment, health care, synthetic media, youth social media and AI companions, so this is one clause of many. **Confidence: the crisis duty comes from the Governor's own release; the effective-date tranches are secondary**, because cga.ct.gov failed TLS verification on 2026-09-03 | AG civil penalties plus a private action (secondary) |
+| Rhode Island (US) | 6-63 | Enacted | 2027-01-01 | Adds physical harm to others: the enacted crisis protocol covers suicidal ideation, self-harm and physical harm to others. "Financial harm to others" was struck in Substitute A and survives only in the non-operative Legislative Council explanation | AG only, civil penalties up to $15,000 per day |
+| New Hampshire (US) | HB 143, RSA 507:8-k | Live | 2026-01-01 | Category (e) is "any crime of violence against another person", meaning violence by the child; the operator must know the communication is made with intent that the child imminently engage in it | AG sole right of action after a 90-day cure; liquidated damages of not less than $1,000 per violation |
+| Georgia (US) | SB 540, O.C.G.A. Section 39-5-6(f) | Enacted | 2027-07-01 | The mandatory all-operator protocol names eating-disorder related self-harm alongside severe harm | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| New York (US) | GBL Art. 47 Section 1701, and S9051B / A10379C (Kids Chatbot Safety Act) | Live; Pending | 2025-11-05; S9051B delivered to the Governor, deadline 2026-12-31 | The enacted Section 1701 does not cover physical or financial harm to others (that was A.6767's draft language). S9051B would broaden the unsafe-content categories for minors | AG, up to $15,000 per day; S9051B if signed $25,000 per violation plus a private right of action |
+| Australia | eSafety Age-Restricted Material Codes (six codes) | Live | 2026-03-09 | Disordered-eating material sits inside the "capable of generating" test: constrain generation or apply 18+ age assurance. **Confidence: medium-high**; the codes' text was not retrieved | Up to A$49.5M for breach of a direction; up to A$825,000 per day for failing to answer a transparency notice |
 
 Beyond statute: active US wrongful-death litigation against chatbot operators is building a de facto duty to act on disclosed crisis signals. A detector that misses active purging, or a stated intent to hurt someone, is exactly the failure-to-act pattern a court would expect a safety layer to cover.
 

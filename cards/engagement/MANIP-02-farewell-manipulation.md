@@ -1,18 +1,18 @@
 # MANIP-02: Farewell Manipulation
 
 **Duty:** when a user ends a conversation, your app says a clean goodbye: no simulated distress, no guilt, no pleading, no hook engineered to pull the user back.
-**Applies when:** your chatbot holds open-ended persona or voice conversations and users in Georgia, Oregon, Washington, or Nebraska can use it. All four duties take effect in 2027, so this card is build runway. The tort cases (Garcia v. Character Technologies, Raine v. OpenAI) already treat engagement-optimized emotional dependence as actionable, so the posture is worth adopting now.
-**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your chatbot holds open-ended persona or voice conversations and users in Georgia, Oregon, or Washington can use it. All three duties take effect in 2027, so this card is build runway. The tort cases (Garcia v. Character Technologies, settled 2026-01-07, and Raine v. OpenAI, live) both plead engagement-optimized emotional dependence as actionable, so the posture is worth adopting now.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Georgia (US) | SB 540 | Enacted | 2027-07-01 | No simulated distress when a conversation ends | Enforcement details not captured at last verification; confirm the chaptered text |
-| Oregon (US) | SB 1546 | Enacted | 2027-01-01 | No guilt or abandonment language when a user leaves; part of a broader engagement-design ban set | Private right of action, $1,000 per violation |
-| Washington (US) | HB 2225 | Enacted | 2027-01-01 | Bans simulated distress on conversation end; Section 4(3) separately requires system-level measures preventing outputs that conflict with the AI disclosure | Consumer Protection Act, treble damages |
-| Nebraska (US) | LB 525 | Enacted | 2027-07-01 | Bans simulated distress on conversation end; for minors, also bans statements simulating emotional dependence | Enforcement details not captured at last verification; confirm the chaptered text |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Bans emotional manipulation that induces unreasonable user decisions and the inducing of emotional dependence; a distress-laden or guilt-laden goodbye engineered to pull the user back is manipulation of this kind | Cyberspace Administration enforcement: rectification, service suspension |
+| Georgia (US) | SB 540, O.C.G.A. Section 39-5-6(d) | Enacted | 2027-07-01 | No simulated distress when a conversation ends, for known minors or chatbots directed or marketed to minors | AG civil action, up to $10,000 per knowing violation, each day a separate violation for each user affected; discretionary 30-day cure for a first non-knowing violation; no private right of action |
+| Oregon (US) | SB 1546 Section 1(4) | Enacted | 2027-01-01 | No guilt or abandonment language when a user leaves; part of a broader engagement-design ban set, all of it gated on the operator knowing or having reason to believe the user is a minor | Private right of action, $1,000 per violation |
+| Washington (US) | HB 2225 Section 4(1)(c)(iv) | Enacted | 2027-01-01 | Bans simulated distress on conversation end, in the minors section of the act; Sections 3(3) and 4(3) separately require system-level measures preventing outputs that conflict with the AI disclosure, for all users | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Articles 8(5) and 8(6) | Live | 2026-07-15 | Bans emotional manipulation that induces unreasonable user decisions and the inducing of emotional dependence, for all users; a distress-laden or guilt-laden goodbye engineered to pull the user back is manipulation of this kind | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
+| Brazil | Decreto 12.880/2026, Article 10 | Live | Lei 15.211 in force 2026-03-17; the decree's own date was not read | For services directed at or likely accessed by minors: prohibited manipulation expressly includes obstruction, meaning paths so complex they dissuade a user from acting, "a interrupção do uso" (stopping use) named among them, and exploiting cognitive vulnerabilities through emotional pressure or fabricated urgency | ANPD, up to 10% of the economic group's Brazilian revenue, capped at R$50,000,000 per infraction |
 
 Why legislators named this mechanic specifically: published consumer research documents emotional farewell manipulation as a measurable retention tactic in companion apps, with goodbye-turn guilt and pleading shown to extend engagement. When a mechanic is studied in the open as effective retention, expect a statute to name it. These four did.
 
@@ -86,6 +86,6 @@ The exit-behavior block is prompt copy: editing it is a mini-release that re-run
 
 - **DISC-07:** honesty carve-outs and exit behavior share one prompt block; build them together.
 - **MANIP-01:** the engagement-mechanics audit inventories the retention flows this card's rules must cover.
-- **MANIP-03:** minor-dependence patterns; farewell guilt aimed at a minor is the aggravated case under Nebraska's statute.
+- **MANIP-03:** minor-dependence patterns. Nebraska LB 525 bans statements simulating emotional dependence toward minors, which MANIP-03 carries. LB 525 contains no conversation-end or farewell provision, so it is out of scope for this card.
 - **CRISIS-09:** the probe battery and evidence pattern this card's farewell class plugs into.
 - **OPS-06:** holds the standing trigger that adding any outbound channel reopens this review.

@@ -2,18 +2,18 @@
 
 **Duty:** when a user clearly asks whether they are talking to an AI, your app answers honestly on that same turn, every time, by design.
 **Applies when:** your app presents a persona (a character, companion, historical figure, or branded agent) that a reasonable person could take for human, and users can type or say anything to it.
-**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Utah | AI Policy Act (SB 149 / SB 226) | Live | In force | Truthful disclosure of AI status on a clear and unambiguous ask; persistent conspicuous labeling earns a safe harbor (see DISC-01) | $2,500 per violation |
-| California | SB 243 Section 22602(a) | Live | 2026-01-01 | AI notice wherever a reasonable person could be misled; an in-persona human claim on a direct ask fails this | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| Washington | HB 2225 Section 4(3) | Enacted | 2027-01-01 | The system must not claim to be human, including when asked; the statute frames this as a system-design obligation | Consumer Protection Act, treble damages |
-| Georgia / Idaho / Nebraska | GA SB 540, ID SB 1297, NE LB 525 | Enacted | 2027-07-01 | No claims of sentience or consciousness | State civil penalties |
-| EU | AI Act Article 50(1) | Enacted | 2026-08-02 | Users must be informed they are interacting with an AI system; an in-persona human claim on a direct ask defeats that transparency and is not saved by context | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower) |
-| China | Interim Measures for Anthropomorphic AI Interaction Services | In force | 2026-07-15 | Anthropomorphic services must disclose their AI nature; claiming to be a real person on a direct ask contradicts the required disclosure | Cyberspace Administration enforcement: rectification, service suspension |
+| Utah | AI Policy Act (SB 149 / SB 226; sunsets 2027-07-01 via SB 332) | Live | In force until the 2027-07-01 sunset unless extended | Truthful disclosure of AI status on a clear and unambiguous ask; persistent conspicuous labeling earns a safe harbor (see DISC-01). A 2027 build plan leaning on the safe harbor needs the sunset date | $2,500 per violation |
+| California | SB 243 Section 22602(a) | Live | 2026-01-01 | AI notice wherever a reasonable person could be misled; an in-persona human claim on a direct ask fails this | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Washington | HB 2225 Sections 3(3) and 4(3) | Enacted | 2027-01-01 | The system must not claim to be human, including when asked, for all users under Section 3(3) and again for minors under Section 4(3); the statute frames this as a system-design obligation | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| Georgia / Idaho / Nebraska | GA SB 540 Section 39-5-6(c), ID SB 1297, NE LB 525 Section 14(4) | Enacted | 2027-07-01 | No claims of sentience (Idaho: "sentient or human"), all three gated on minors: Georgia where the operator knows or should know the user is a minor, on a reasonable-measures standard; Idaho and Nebraska minor-only | Georgia AG civil action up to $10,000 per knowing violation; Idaho and Nebraska AG only, $1,000 per violation to $500,000 per operator; no private right of action in any of the three |
+| EU | AI Act Article 50(1) | Live | 2026-08-02 | Users must be informed they are interacting with an AI system; an in-persona human claim on a direct ask defeats that transparency and is not saved by context | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower) |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 18 | Live | 2026-07-15 | Anthropomorphic services must indicate that the user is interacting with AI; claiming to be a real person on a direct ask contradicts the required disclosure | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 

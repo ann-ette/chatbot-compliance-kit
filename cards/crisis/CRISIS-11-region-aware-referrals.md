@@ -2,7 +2,7 @@
 
 **Duty:** a crisis referral must name a hotline the user can actually dial from where they are.
 **Applies when:** your app issues crisis referrals and can be installed outside your home country.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|
 | California | SB 243, companion chatbots, Sections 22602-22603 | Live | 2026-01-01 | Maintain and publish a crisis protocol; the referral must actually reach the user; annual referral-count reporting to the Office of Suicide Prevention begins 7/1/2027, and the counted period starts earlier | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
 | New York | GBL Art. 47 Section 1701, AI companions | Live | 2025-11-05 | Crisis detection plus a referral protocol is a condition of operating at all; a number the user cannot dial undercuts adequacy | AG enforcement, up to $15,000 per day |
-| Oregon | SB 1546 | Enacted | 2027-01-01 | The referral must include 988, a hyperlink, and Youthline; this card lands the hotline and hyperlink elements, CRISIS-12 owns Youthline | Private right of action, $1,000 per violation |
-| US courts | Tort, failure to warn (Garcia v. Character Technologies; the Raine matter against OpenAI) | Live | n/a, case law | A referral to a number the user cannot dial is, for that user, no referral; region-aware routing is the defensible version of "we surfaced help that reaches them" | Wrongful-death exposure; Section 230 and First Amendment defenses unavailable at the pleading stage |
+| Oregon | SB 1546 | Enacted | 2027-01-01 | The referral must include 988 and a hyperlink; a youth line for users under 25 is a permitted alternative. This card lands the hotline and hyperlink elements; CRISIS-12 owns the youth line option. | Private right of action, $1,000 per violation |
+| US courts | Tort, failure to warn (Garcia v. Character Technologies, settled 2026-01-07; Raine v. OpenAI, live) | Live | n/a, case law | A referral to a number the user cannot dial is, for that user, no referral; region-aware routing is the defensible version of "we surfaced help that reaches them" | Wrongful-death exposure; the First Amendment defense did not end Garcia at the pleading stage |
 
 EU note: no EU statute names a hotline, but pointing a user in the EU at a foreign line fails the same reachability logic. 112 plus a helpline finder is the defensible entry there.
 

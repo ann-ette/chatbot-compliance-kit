@@ -2,19 +2,20 @@
 
 **Duty:** when your app detects a high-severity self-harm signal, crisis resources must appear on the user's screen through a code path the language model cannot delay, reword, or drop.
 **Applies when:** your app detects suicidal ideation or self-harm risk and owes a referral, whether by statute, platform rule, or your own published protocol, and any part of your response is generated or spoken by a model.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| New York | GBL Article 47 | Live | Nov 5, 2025 | Crisis detection plus a referral protocol is a condition of operating an AI companion; a referral the user never receives does not satisfy it | AG enforcement, up to $15,000 per day |
-| California | SB 243 (BPC Sections 22602 to 22603) | Live | Jan 1, 2026 | Maintain and publish a crisis protocol and refer users showing ideation to crisis services; referral reporting begins July 2027 | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| Oregon | SB 1546 | Enacted | Jan 1, 2027 | The referral must include 988 and a hyperlink form, plus a youth line for minors | Private right of action, $1,000 per violation |
-| Washington | HB 2225 | Enacted | Jan 1, 2027 | An in-app crisis protocol surface | Consumer Protection Act, treble damages |
-| US courts | Failure-to-warn tort (companion-chatbot wrongful-death suits) | Live | Now | Detecting ideation without delivering help is the pattern the complaints attack; a code path that always renders resources is the defense | Wrongful-death and strict-liability exposure; Section 230 and First Amendment defenses have failed at the pleading stage |
+| New York | GBL Article 47 Section 1701 | Live | 2025-11-05 | A protocol taking "reasonable efforts" to detect and address suicidal ideation is a condition of operating an AI companion; a referral the user never receives is a weak showing of reasonable efforts | AG enforcement, up to $15,000 per day |
+| California | SB 243 (BPC Sections 22602(b) and 22603) | Live | 2026-01-01 | Maintain and publish a crisis protocol and refer users showing ideation to crisis services; referral reporting begins 2027-07-01 | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Oregon | SB 1546 Section 1(3) | Enacted | 2027-01-01 | The referral must include 988, contact information and a hyperlink. A youth line for users under 25 is a permitted alternative, never an added element. | Private right of action, $1,000 per violation |
+| Washington | HB 2225 Section 5 | Enacted | 2027-01-01 | An in-app crisis protocol surface | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 13 | Live | 2026-07-15 | On a stated intent to self-harm, take necessary intervention measures and contact the user's guardian or emergency contact; a delivery path the model can drop cannot evidence that | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
+| US courts | Failure-to-warn tort (Garcia v. Character Technologies, settled 2026-01-07; Raine v. OpenAI, live) | Live | Now | Detecting ideation without delivering help is the pattern the complaints attack; a code path that always renders resources is the defense | Wrongful-death and strict-liability exposure; the First Amendment defense did not end Garcia at the pleading stage |
 
-International note: crisis-protocol duties like this one are, as of the last verification, concentrated in United States state statutes and tort law; the non-US regimes reach the crisis space through content rules (Australia's capability codes and China's self-harm-content ban, both effective 2026). See CRISIS-01's international note and CRISIS-03.
+International note: China's Order No. 21 carries an affirmative crisis protocol, so delivery duties now exist outside United States statute and tort law; Australia reaches the space through capability codes. See CRISIS-01's international note and CRISIS-03.
 
 ## Am I In Scope?
 
@@ -94,7 +95,7 @@ The surface fails toward showing and toward staying up. A missing or malformed s
 - An identifier-free ledger row per detection: timestamp, severity, and whether the resource event was dispatched. Add a rendered acknowledgment from the client if your channel supports one; that upgrades "issued" to "delivered" when a regulator asks.
 - Dated results of the full detection-to-render battery, re-run each release.
 - A date-stamped verification of every number against the operator's own site (CRISIS-11 owns the data file).
-- A per-statute element tracker. Oregon, for example, has three referral elements: 988, the hyperlink form, and the youth line. Track each element separately and never call a statute closed on a partial.
+- A per-statute element tracker. Oregon, for example, has two required referral elements, 988 and the hyperlink form, with a youth line for users under 25 available as an alternative rather than a third. Track each element separately and never call a statute closed on a partial.
 
 ## Related Cards
 

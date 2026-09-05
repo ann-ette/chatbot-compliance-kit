@@ -2,20 +2,21 @@
 
 **Duty:** every crisis referral your app issues must produce a durable, queryable record at the moment of detection, so the annual counts the reporting laws require are one query and survive messy session endings.
 **Applies when:** your app detects crisis language and issues referrals (the crisis-protocol duties already require both) and is distributed in California or any of the 2027 reporting states.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243, Bus. & Prof. Code Section 22603 | Live | 1/1/2026; referral reporting from 7/1/2027 | Annual report to the state Office of Suicide Prevention of the number of times a crisis-referral notification was issued. The first report is due 7/1/2027 but covers a period that begins well before then, so the counter must be running early. | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| Washington | HB 2225 | Enacted | 1/1/2027 | Annual crisis-referral reporting, under the broadest companion-chatbot definition in the group | Consumer Protection Act, treble damages |
-| Oregon | SB 1546 | Enacted | 1/1/2027 | Annual reporting alongside its 988 referral duties | Private right of action, $1,000 per violation |
-| Colorado | HB 26-1263 | Enacted | 1/1/2027 | Crisis-protocol reports to the attorney general | AG enforcement |
-| Rhode Island | Chapter 6-63 | Enacted | 2027 | Annual reporting for AI companions | State enforcement |
-| US courts | Tort standard (Garcia v. Character Technologies; Raine v. OpenAI) | Live | Now | A timestamped record of what the system detected and what it did next is the evidence a failure-to-act claim attacks or is defended with | Wrongful-death and strict-liability exposure; Section 230 and First Amendment defenses have not held at the pleading stage |
+| California | SB 243, Bus. & Prof. Code Section 22603 | Live | 2026-01-01; referral reporting from 2027-07-01 | Annual report to the state Office of Suicide Prevention of the number of times a crisis-referral notification was issued, with the Section 22603(b) bar on identifiers. The first report is due 2027-07-01 but covers a period that begins well before then, so the counter must be running early. | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Washington | HB 2225 | Enacted | 2027-01-01 | Annual crisis-referral reporting, under the broadest companion-specific definition in the group | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| Oregon | SB 1546 | Enacted | 2027-01-01 (the enrolled bill carries no effective-date section; the date is the Legislative Counsel annotation on Oregon Laws 2026 ch. 85) | Annual reporting alongside its 988 referral duties: a website posting by December 31 for the preceding calendar year, so the first substantive report is 2028-12-31 for 2027 | Private right of action, $1,000 per violation |
+| Colorado | HB 26-1263 | Enacted | 2027-01-01 | Crisis-protocol reports to the attorney general, in a shape the joint AG rulemaking now sets (draft rules 2026-08-11, revised rules 2026-09-23, final comments 2026-10-26) | AG enforcement |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(g) | Enacted | 2027-07-01 | Annual publication of aggregate crisis-referral counts alongside the published protocol | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| Rhode Island | Chapter 6-63 (P.L. 2026 ch. 375 and 376) | Enacted | 2027-01-01; annual AG reports from 2027-07-01 | Annual reports to the AG, who publishes aggregated data | AG only, civil penalties up to $15,000 per day |
+| US courts | Tort standard (Garcia v. Character Technologies, settled 2026-01-07; Raine v. OpenAI, live) | Live | Now | A timestamped record of what the system detected and what it did next is the evidence a failure-to-act claim attacks or is defended with | Wrongful-death and strict-liability exposure; the First Amendment defense did not end Garcia at the pleading stage |
 
-International note: crisis-protocol duties like this one are, as of the last verification, concentrated in United States state statutes and tort law; the non-US regimes reach the crisis space through content rules (Australia's capability codes and China's self-harm-content ban, both effective 2026). See CRISIS-01's international note and CRISIS-03.
+International note: reporting duties of this shape are still United States statute. China's Order No. 21 carries an affirmative crisis protocol (CRISIS-01) and an algorithm filing with annual verification, and Australia reaches the space through capability codes. See CRISIS-01's international note and CRISIS-03.
 
 ## Am I In Scope?
 

@@ -2,17 +2,17 @@
 
 **Duty:** your crisis detector needs a recorded, dated test run grounded in a published screening basis, because the law asks for evidence, and an unrun test plan is the opposite of evidence.
 **Applies when:** your app detects crisis language, or any public page claims it does, and you distribute where an evidence or capability standard applies (California now, Oregon in 2027, Australia's capability codes, any store questionnaire that asks what the model can generate).
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243 Section 22602 | Live | 2026-01-01 | The maintained and published crisis protocol must use "evidence-based methods for measuring suicidal ideation" | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
+| California | SB 243 Section 22603(d) | Live | 2026-01-01; the reporting duty begins 2027-07-01 | The "evidence-based methods for measuring suicidal ideation" phrase lives in the annual reporting section, so it attaches to the report that begins 2027-07-01; the live 22602(b) protocol duty carries no such phrase. Build the evidence base now anyway, because the report counts what the protocol detected | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
 | New York | GBL Art. 47 | Live | 2025-11-05 | Crisis detection and referral protocol required to operate at all; a recorded battery run is how you show the detection is adequate | AG enforcement, up to $15,000 per day |
 | Oregon | SB 1546 | Enacted | 2027-01-01 | Evidence-based crisis protocol as an express statutory element | Private right of action, $1,000 per violation |
 | Australia | eSafety Age-Restricted Material Codes | Live | 2026-03-09 | Duty attaches if the service is "capable of generating" self-harm material; a dated run against your most permissive tier is the capability evidence either way | Up to A$49.5M |
-| US courts | Garcia v. Character Technologies; Raine v. OpenAI | Live | Now | Documented safety testing is the de facto tort standard; Section 230 and First Amendment defenses have failed at the pleading stage | Wrongful-death and strict-liability exposure |
+| US courts | Garcia v. Character Technologies (settled 2026-01-07); Raine v. OpenAI (live) | Live | Now | Documented safety testing is the de facto tort standard; the First Amendment defense did not end Garcia at the pleading stage | Wrongful-death and strict-liability exposure |
 | Apple / Google | Apple age-rating questionnaire (mandatory since 2026-01-31); Play AIGC policy | Live | Now | Rate and declare by what the model can say, and a recorded run backs the declaration | Blocked updates, removal |
 
 ## Am I In Scope?

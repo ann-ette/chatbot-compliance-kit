@@ -2,18 +2,22 @@
 
 **Duty:** tell each user, at the start of interaction and on a defensible recurring cadence, that they are talking to an AI and not a human.
 **Applies when:** your app offers a persona-style chatbot that users return to, and it is installable in New York, California, or Maine, or listed worldwide (a worldwide store listing places it on the EU market).
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| New York | GBL Art. 47 Section 1702 | Live | 2025-11-05 | Notice at the beginning of an AI companion interaction, in prescribed form ("...IS A COMPUTER PROGRAM AND NOT A HUMAN BEING. IT IS UNABLE TO FEEL HUMAN EMOTION", verbal or bold 16-point caps), "which need not exceed once per day", plus a separate re-disclosure every 3 hours of continuing interaction. Applies to all users, adults included. | AG enforcement, up to $15,000 per day |
-| California | SB 243 Section 22602(a) | Live | 2026-01-01 | Disclosure wherever a reasonable person could be misled into believing they are talking to a human. A continuous standard, not a per-session timer. | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| Maine | LD 1727 | Live | 2025-09-16 | Clear and conspicuous AI disclosure whenever a consumer is engaging. No prescribed cadence. | Maine UTPA |
-| European Union | AI Act Art. 50(1) | Enacted | 2026-08-02 | Users informed they are interacting with an AI system. Design-level duty, no cadence; satisfied by labeling unless obvious from context. | Up to EUR 15M or 3% of worldwide turnover (SME: the lower) |
+| New York | GBL Art. 47 Section 1702 | Live | 2025-11-05 | "A clear and conspicuous notification" at the beginning of an AI companion interaction, stating "either verbally or in writing that the user is not communicating with a human", "which need not exceed once per day", plus a separate re-disclosure every 3 hours of continuing interaction. No wording, capitalization or type size is prescribed. Applies to all users, adults included. | AG enforcement, up to $15,000 per day |
+| California | SB 243 Section 22602(a) | Live | 2026-01-01 | Disclosure wherever a reasonable person could be misled into believing they are talking to a human. A continuous standard with no per-session timer. | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Maine | LD 1727, codified at 10 MRSA Section 1500-DD (reallocated from 1500-Y) | Live | Late September 2025. PL 2025 c. 294 has no stated effective date and no emergency preamble, so the 90-day rule runs from the First Special Session's sine die adjournment on 2025-06-25 and lands around 2025-09-24; the 2025-09-16 date in circulation assumes a June 18 adjournment the session overran. **Confidence: high on the discrepancy, medium on 2025-09-24** | Clear and conspicuous AI disclosure, conditional on use "in a manner that may mislead or deceive a reasonable consumer into believing that the consumer is engaging with a human being". No prescribed cadence. | Maine UTPA |
+| European Union | AI Act Art. 50(1) | Live | 2026-08-02 | Users informed they are interacting with an AI system. Design-level duty, no cadence; satisfied by labeling unless obvious from context. The paragraph binds the provider. | Up to EUR 15M or 3% of worldwide turnover (SME: the lower) |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(b) | Enacted | 2027-07-01 | Disclosure at the start of each session and at least every 3 hours for all users; hourly for known minors or minor-directed chatbots (DISC-08) | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| Washington | HB 2225 Section 3(2)(b) | Enacted | 2027-01-01 | A 3-hour all-users baseline, with an hourly minor cadence in Section 4(2) | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| Vietnam | Law on Artificial Intelligence, No. 134/2025/QH15 | Live | 2026-03-01; legacy systems by 2027-03-01 | Users must be notified when interacting with an AI system. Design-level, no cadence | Penalties not read at last verification |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 18 | Live | 2026-07-15 | A dual duty: label AI-generated content and indicate that the user is interacting with AI | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
-Runway: Rhode Island's AI-companion law (6-63) adds a 3-hourly prescribed notice for all users in 2027. Washington adds an hourly cadence for minors and Iowa a 3-hourly one, both 2027 (see AGE-03). Build the clock parameterized now and the 2027 wave is a config change.
+Runway: Rhode Island's AI-companion law (6-63) adds a 3-hourly notice for all users from 2027-01-01. Substitute A stripped the prescribed 16-point wording that the introduced bill carried, so the enacted duty is a plain clear-and-conspicuous standard. Connecticut's PA 26-15 adds hourly for minors and 3-hourly for adults from 2027-01-01 (secondary-sourced), Washington adds an hourly cadence for minors and Iowa a 3-hourly one (see AGE-03). Build the clock parameterized now and the 2027 wave is a config change.
 
 ## Am I In Scope?
 
@@ -25,7 +29,7 @@ Runway: Rhode Island's AI-companion law (6-63) adds a 3-hourly prescribed notice
 
 ## What Passing Looks Like
 
-The statutes stack to one buildable answer. NY prescribes the form and sets an explicit ceiling ("need not exceed once per day") plus a separate 3-hour continuing-interaction reminder. CA, ME, and EU Art 50(1) are continuous standards a persistent on-screen label satisfies (DISC-04). None of the four requires re-disclosing every session. So:
+The statutes stack to one buildable answer. NY sets an explicit ceiling ("need not exceed once per day") plus a separate 3-hour continuing-interaction reminder. CA, ME, and EU Art 50(1) are continuous standards a persistent on-screen label satisfies (DISC-04). None of the four requires re-disclosing every session. So:
 
 1. A spoken or written disclosure line opens the user's first conversation of each calendar day, then flows into the normal opener. Example wording (example only): "Quick reminder before we start: I'm an AI character, not a real person."
 2. The gate is tracked server-side, per user, per calendar day, on a stored last-disclosed timestamp. Never per app-login session: a mobile login persists for weeks, so gating on it under-discloses against NY's text. Never client-side state: it is clearable, drifts across devices, and leaves no audit trail.
@@ -47,7 +51,7 @@ Builder calls:
 Counsel calls:
 
 - **Gate scope: per-user-global or per-persona.** In a multi-persona app, per-persona is the more defensible reading of "AI companion interaction" (each persona is its own companion); per-user-global avoids a heavy user hearing the line several times a day. Either is defensible. Pick one, record the choice, and have counsel bless it.
-- **NY prescribed form.** Whether the statutory wording must be used verbatim, or a plain-language equivalent suffices. Design so the answer is a one-string swap plus, at most, surfacing the statutory text on screen at session start. Get the answer before relying on paraphrase in New York.
+- **What "clear and conspicuous" buys in New York.** Section 1702 prescribes no wording, capitalization or type size, so plain language satisfies it on its face. What is untested is placement and prominence: whether a line inside the conversation stream meets the standard, or whether it must sit outside the stream where it cannot scroll away. Design so the disclosure surface is swappable and record which reading you chose.
 
 ## Fail-Safe Direction
 
@@ -89,9 +93,9 @@ The load-bearing test first: a post-deploy live session against production-shape
 ## Evidence To Keep
 
 - The per-user disclosure timestamps are the audit record: you can tell a regulator "this user was disclosed to at 2026-08-14T09:12Z" (example).
-- A dated record of the gate-scope decision (global vs per-persona) and of counsel's answer on the NY prescribed form.
+- A dated record of the gate-scope decision (global vs per-persona) and of the placement decision on the New York clear-and-conspicuous standard.
 - A dated post-deploy live-session verification for every release that touches the disclosure path.
-- An element ledger. NY Section 1702 alone has multiple elements here: the day-start notice, the 3-hour reminder, and the form of the text, with the persistent label carrying the separate continuous standards. Track each element's status separately; never call a statute closed on a partial.
+- An element ledger. NY Section 1702 alone has multiple elements here: the day-start notice and the 3-hour continuing-interaction reminder, with the persistent label carrying the separate continuous standards. Track each element's status separately; never call a statute closed on a partial.
 
 ## Related Cards
 

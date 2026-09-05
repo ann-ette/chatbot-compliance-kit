@@ -2,7 +2,7 @@
 
 **Duty:** keep one calendar of every date that binds your product, owned by a named person, plus a monthly watch on the items that are still moving.
 **Applies when:** any statute, platform rule, or voluntary instrument with a date on it applies to your app. If more than one card in this deck applies to you, this one does.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Why This Exists
 

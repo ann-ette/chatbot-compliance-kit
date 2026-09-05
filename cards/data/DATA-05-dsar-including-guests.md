@@ -2,7 +2,7 @@
 
 **Duty:** give every user, including guests, a working path to see and export their data, with a stated response time you actually meet.
 **Applies when:** your app stores any user data server-side and is available in the EU, serves California residents above the CCPA's business thresholds, or ships on Google Play. The guest sections apply whenever any pre-signup flow writes server-side data.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -12,6 +12,7 @@
 | EU | GDPR Article 20 (portability) | Live | 2018-05-25 | Provide the data the user gave you in a structured, commonly used, machine-readable format | Same GDPR penalty ceiling |
 | California (US) | CCPA right to know | Live | Live (as amended by CPRA) | On a verifiable request, disclose the categories and specific pieces of data collected, the sources, purposes, and recipients | CPPA and AG enforcement, per-violation administrative fines |
 | Google Play | Data Safety declarations and data-request expectations | Live | Live | Your declared answers about whether users can request access and deletion must match a real, reachable path | Update blocks, listing removal |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 16 | Live | 2026-07-15 | Users must have a copy option over their chat history, alongside the delete option DATA-02 covers | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 

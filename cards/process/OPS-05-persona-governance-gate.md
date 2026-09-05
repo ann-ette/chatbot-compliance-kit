@@ -2,17 +2,18 @@
 
 **Duty:** run a standing legal screen before any new persona or character ships, and block the ship until every screen passes.
 **Applies when:** your app ships named personas or characters and the roster can grow after launch. The real-person screens bind hardest when a persona portrays a real person, living or dead; two screens apply to every persona, including fully fictional ones.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California (US) | Civil Code Section 3344.1 (post-mortem right of publicity) | Live | Long-standing | Consent for commercial use of a deceased personality's name, likeness, or voice for 70 years after death | Private civil action for damages and profits |
-| California (US) | AB 1836 (digital replicas of deceased personalities) | Live | 2025-01-01 | Estate consent for digital replicas of a deceased personality, with enumerated exemptions; the exemption analysis is per figure | Statutory minimum of $10,000 per violation |
-| New York (US) | Civil Rights Law Section 50-f | Live | 2021-05-29 | Post-mortem publicity and digital-replica rights for personalities domiciled in New York at death, for deaths on or after 2021-05-29 | Private civil action |
+| California (US) | Civil Code Section 3344.1 (post-mortem right of publicity) | Live | Long-standing | Consent for commercial use of a deceased personality's name, likeness, or voice for 70 years after death | Private civil action for damages and profits, $750 base |
+| California (US) | AB 1836 (Stats. 2024, Ch. 258; digital replicas of deceased personalities) | Live | 2025-01-01 | Estate consent for digital replicas of a deceased personality, with enumerated exemptions; the exemption analysis is per figure | Statutory minimum of $10,000 per violation |
+| New York (US) | Civil Rights Law Section 50-f | Live | 2021-05-29. **Confidence: the effective date was not sourced at the last pass, and the state senate's page carries a 2025-12-19 revision stamp, so the section may have been amended in December 2025; read it directly** | Post-mortem publicity and digital-replica rights for personalities domiciled in New York at death, for a 40-year term; damages the greater of $2,000 or compensatory plus profits | Private civil action |
+| Tennessee (US) | ELVIS Act, Public Chapter 588, amending the Personal Rights Protection Act | Live | 2024-07-01 | Adds voice to the protected attributes, with a 10-year post-mortem right. A cloned or imitated voice is actionable on its own | Private civil action |
 | US (federal) | Lanham Act Section 43(a) (false endorsement) | Live | Long-standing | No use of a name or persona that falsely implies endorsement or affiliation; estates keep trademark registrations and these claims after publicity rights expire | Federal civil action: injunctions, damages |
-| US (federal) | NO FAKES Act | Pending | n/a | Would federalize digital-replica rights; a figure cleared under today's state map may need a fresh answer if it passes | n/a while pending |
+| US (federal) | NO FAKES Act, S.4591 (2026) | Pending | Reported 2026-06-24, Senate Calendar No. 446, 15 cosponsors. S.1367 (2025) never moved past referral; cite the 2026 bill | Would federalize digital-replica rights, with affirmative preemption of state voice and likeness law (carve-outs apply); a figure cleared under today's state map may need a fresh answer if it passes | n/a while pending |
 
 This card is a process pattern as much as a statute response: the point is that a roster verified clear today says nothing about the figure you add next month. The gate is the standing control; a one-time clearance audit covers only the roster you had on audit day.
 

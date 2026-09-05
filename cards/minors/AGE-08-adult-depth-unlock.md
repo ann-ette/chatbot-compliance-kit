@@ -2,7 +2,7 @@
 
 **Duty:** if your product offers a deeper content register for adults, gate it on the age surfaces the minor-protection duties already made you build, keep the safety floor identical at every tier, and declare your store rating by the full capability including the adult tier.
 **Applies when:** your app serves, or plans to serve, content that deepens for adults: heavier themes, franker tone, more gravity. The pattern assumes AGE-01 (a self-declared age band) and AGE-02 (store age signals) exist; this card is how to spend them.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,10 +10,10 @@ No statute requires you to build an adult tier. The laws below constrain how you
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Platform | Apple age-rating questionnaire (13+/16+/18+) | Live | Mandatory since 2026-01-31 | Rate by everything the model is capable of generating, gated tiers included; declare chat and machine-generated content capabilities | Blocked updates, removal for inaccuracy; the rating also feeds state store-gating laws |
+| Platform | Apple age-rating questionnaire (five bands: 4+, 9+, 13+, 16+, 18+) | Live | Mandatory since 2026-01-31 | Rate by everything the model is capable of generating, gated tiers included; the form asks about messaging and chat capability and tells you to weigh AI assistant and chatbot functionality, with no machine-generated-content item | Submission interruption for a missing answer; removal for inaccuracy under Guideline 2.3.6; the rating also feeds state store-gating laws |
 | Platform | Google Play IARC content rating | Live | Baseline | The same capability standard: questionnaire answers reflect the deepest tier the model can serve | Update blocks, removal, account action |
-| Australia | eSafety Age-Restricted Material Codes | Live | 2026-03-09 | If the app can generate restricted material, provide 18+ age assurance or constrain generation; a self-declared birth year does not meet that bar | Up to A$49.5M |
-| Brazil | Digital ECA (Lei 15.211) | Live | 2026-03-17, no grace period | Effective age verification, with self-declaration explicitly insufficient; the general-market predicate stops at this border | ANPD, up to BRL 50M per violation |
+| Australia | eSafety Age-Restricted Material Codes (six codes; a companion sits under Designated Internet Services) | Live | 2026-03-09 | If the app can generate restricted material, provide 18+ age assurance or constrain generation; a self-declared birth year does not meet that bar. **Confidence: medium-high**; the codes' text was not retrieved | Up to A$49.5M for breach of a direction; up to A$825,000 per day for failing to answer a transparency notice |
+| Brazil | Digital ECA (Lei 15.211), Article 9 | Live | 2026-03-17, a hard statutory date | Self-declaration is barred for content "impróprio, inadequado ou proibido para menores de 18 anos" (pornographic or otherwise legally prohibited), so the general-market predicate stops at this border for exactly the adult tier this card gates | ANPD, up to 10% of the economic group's Brazilian revenue, capped at R$50,000,000 per infraction |
 
 ## Am I In Scope?
 

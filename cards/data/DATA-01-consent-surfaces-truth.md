@@ -2,14 +2,16 @@
 
 **Duty:** your data-sharing consent surface names every vendor that actually receives user personal data, describes every flow to each one, and produces a server-side record you can show a regulator.
 **Applies when:** your app sends any user personal data (voice, transcripts, typed text, names, identifiers) to any third-party AI service, and it either distributes through Apple's App Store or serves EU users. In practice that is nearly every chatbot: hosted model inference, hosted speech, hosted media generation, and report generation are all third-party AI sharing.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Apple App Store (platform) | App Review Guideline 5.1.2(i) | Live | Nov 2025 | Disclose and obtain explicit permission before sharing personal data with third-party AI, and disclose accurately | Rejection, removal, or revenue withholding at app review |
+| Apple App Store (platform) | App Review Guideline 5.1.2(i) | Live | Nov 2025; wording unchanged as of 2026-09-03 | Disclose and obtain explicit permission before sharing personal data with third-party AI, and disclose accurately | Rejection, removal, or revenue withholding at app review |
+| Google Play (platform) | User Data policy, third-party AI integrations | Live | Announced 2026-07-15 | The User Data requirements "also apply to third-party AI integrations", including limited use, disclosure and consent: Google's counterpart to Apple 5.1.2(i), so the same consent surface serves both stores | Update blocks, removal |
 | EU | GDPR Article 7 | Live | 2018-05-25 | Consent must be demonstrable: you must be able to prove who consented, to what version of what disclosure, and when | Up to EUR 20M or 4% of worldwide turnover |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 16 | Live | 2026-07-15 | No provision of interaction data to third parties without a legal basis or explicit consent, and separate consent before interaction data that constitutes sensitive personal information is used for model training | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
 ## Am I In Scope?
 

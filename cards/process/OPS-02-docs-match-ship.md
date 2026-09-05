@@ -2,7 +2,7 @@
 
 **Duty:** keep one canonical compliance document that describes the product you actually shipped, accurate in both directions: no claimed control that is missing from the code, and no shipped control that is missing from the record.
 **Applies when:** any other duty in this deck applies to your app. This card has no capability test of its own; it is the record-keeping layer under every other card.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Why This Exists
 

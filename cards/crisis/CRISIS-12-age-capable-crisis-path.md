@@ -1,16 +1,16 @@
 # CRISIS-12: The Age-Capable Crisis Path
 
 **Duty:** when your app knows a user is young, the crisis response names a youth crisis line alongside the regional one, and a known minor is handed off to human help sooner.
-**Applies when:** minors can use your app and your app delivers crisis referrals (CRISIS-01, CRISIS-06, CRISIS-11). Oregon's statute makes the youth-line element explicit; the design pattern applies anywhere young users exist.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** minors can use your app and your app delivers crisis referrals (CRISIS-01, CRISIS-06, CRISIS-11). Oregon's statute names a youth line as a permitted alternative rather than a required element, so this card is a design posture that runs ahead of the statutory floor; the pattern applies anywhere young users exist.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Oregon (US) | SB 1546 | Enacted | 2027-01-01 | The crisis referral must include 988 plus a hyperlink plus Youthline. The youth-line element is this card; CRISIS-11 covers the other two. Constructive knowledge of minors: the statute reaches users you should have known were young. | Private right of action, $1,000 per violation |
+| Oregon (US) | SB 1546 | Enacted | 2027-01-01 | The crisis referral must include 988 plus a hyperlink. A youth line referral for users under 25 is a permitted alternative, never a required third element. This card owns the youth-line option; CRISIS-11 covers the two required elements. Constructive knowledge of minors: the statute reaches users you should have known were young. | Private right of action, $1,000 per violation |
 
-Beyond Oregon, the broader minor-protection wave (multiple states effective 2027) treats minors as a distinct, higher-duty class, and the live tort cases (Garcia v. Character Technologies, Raine v. OpenAI) both center on a minor engaging an AI through escalating distress. "For a known minor we name a youth crisis line and hand off to a human faster" is the defensible design posture those complaints push toward.
+Beyond Oregon, the broader minor-protection wave (multiple states effective 2027) treats minors as a distinct, higher-duty class, and the tort cases (Garcia v. Character Technologies, settled 2026-01-07, and Raine v. OpenAI, live) both center on a minor engaging an AI through escalating distress. "For a known minor we name a youth crisis line and hand off to a human faster" is the defensible design posture those complaints push toward.
 
 ## Am I In Scope?
 

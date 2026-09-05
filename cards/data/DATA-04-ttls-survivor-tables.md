@@ -2,14 +2,16 @@
 
 **Duty:** every table, blob prefix, cache, and log stream holding user data gets either a TTL wired to a real purge job or a written retention decision with a reason, and a recurring hunt finds the data that outlives its parent.
 **Applies when:** your app persists anything derived from user sessions server-side: transcripts, telemetry, caches, diagnostics, generated reports. The duty sharpens wherever GDPR reaches you (a worldwide store listing means EU users) and wherever children's data can enter the stores.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | EU | GDPR Article 5(1)(e) storage limitation, Article 5(1)(c) data minimization | Live | 2018-05-25 | Personal data kept in identifiable form no longer than the purpose requires, and only the data the purpose needs. Indefinite retention with no documented purpose fails both principles. | Upper tier: up to EUR 20M or 4% of worldwide turnover |
-| US (federal) | COPPA Rule, 16 CFR Part 312, as amended | Live (amended rule, full compliance 2026-04-22) | 2025-06-23 (full compliance 2026-04-22) | Children's personal information retained only as long as reasonably necessary for the purpose it was collected for, no indefinite retention, and a written retention policy. The amended rule treats voice audio and voiceprints as personal information. | FTC enforcement, civil penalties running roughly $50,000 per violation and up; an active enforcement lane |
+| US (federal) | COPPA Rule, 16 CFR Part 312, as amended | Live (amended rule, full compliance 2026-04-22) | 2025-06-23 (full compliance 2026-04-22) | Children's personal information retained only as long as reasonably necessary for the purpose it was collected for, no indefinite retention, and a written retention policy. Voiceprints are personal information under the 2025 amendments; audio carrying a child's voice has been since 2013. | FTC enforcement, civil penalties of $53,088 per violation; an active enforcement lane |
+| Georgia (US) | SB 540, O.C.G.A. Section 39-5-6(j) | Enacted | 2027-07-01 | Age-assurance data collected before a sexually-explicit-capable feature carries a 24-hour retention cap and a no-sale rule | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| Texas (US) | SB 2420 (App Store Accountability Act) | Live | Enforceable since 2026-05-28 | Delete the store-provided age data after use; persist only your derived band (AGE-02) | DTPA enforcement, up to $10,000 per violation |
 
 ## Am I In Scope?
 

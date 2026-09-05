@@ -1,19 +1,22 @@
 # DISC-08: The Cumulative-Interaction Clock
 
 **Duty:** re-deliver the AI disclosure after a statutory amount of accumulated interaction in a day, on a clock that keeps counting across sessions.
-**Applies when:** your app is a companion-style chatbot available to New York users (an all-users duty, live) or to California users you know to be minors (live). Washington and Iowa add minor cadences in 2027. This card builds the clock and the delivery machinery; DISC-01 owns the disclosure policy itself.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your app is a companion-style chatbot available to New York users (an all-users duty, live) or to California users you know to be minors (live today, with a repeal bill on the Governor's desk; see the table). Georgia adds a 3-hour all-users cadence with an hourly minor cadence in 2027, and Washington, Oregon, Iowa and Connecticut add minor cadences the same year. This card builds the clock and the delivery machinery; DISC-01 owns the disclosure policy itself.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | New York (US) | GBL Article 47, Section 1702 | Live | 2025-11-05 | Re-disclosure of AI status at least every 3 hours of continuing interaction, for all users, adults included | AG enforcement, up to $15,000 per day |
-| California (US) | SB 243, Bus. & Prof. Code Section 22602(c) | Live | 2026-01-01 | For users the operator knows are minors: a break reminder plus an AI reminder at least every 3 hours of continuing interaction | Private right of action: greater of actual damages or $1,000 per violation, plus fees |
-| Washington (US) | HB 2225 | Enacted | 2027-01-01 | Hourly disclosure cadence for minors | Consumer Protection Act remedies, including treble damages |
-| Iowa (US) | SF 2417 | Enacted | 2027-07-01 (applicability date) | 3-hourly disclosure cadence for minors | Attorney General enforcement, civil penalties |
+| California (US) | SB 243, Bus. & Prof. Code Section 22602(c) | Live | 2026-01-01. **Repeal pending: SB 1119 passed both houses 2026-08-31 and deletes subdivision (c) outright; the Governor's deadline is 2026-09-30.** The deletion carries no delayed operative date, so on the default rule it takes effect 2027-01-01 | For users the operator knows are minors: a break reminder plus an AI reminder at least every 3 hours of continuing interaction. SB 1119 does not re-enact this cadence; its replacement duties live in a new Chapter 11.6 (see AGE-04) and the dated ones turn on 2027-07-01, six months after the deletion | Private right of action under Section 22605: greater of actual damages or $1,000 per violation, plus fees |
+| Georgia (US) | SB 540, O.C.G.A. Section 39-5-6(b) | Enacted | 2027-07-01 | Disclosure at the start of each session and at least every 3 hours for all users, dropping to every hour for known minors or chatbots directed or marketed to minors | AG civil action, up to $10,000 per knowing violation, each day a separate violation for each user affected; a discretionary 30-day cure for a first non-knowing violation; no private right of action |
+| Washington (US) | HB 2225 | Enacted | 2027-01-01 | Hourly disclosure cadence for minors (Section 4(2)), on top of a 3-hour all-users baseline (Section 3(2)(b)) | Consumer Protection Act remedies; treble damages are discretionary and capped at $25,000 |
+| Oregon (US) | SB 1546 Section 1(4)(b)(B) | Enacted | 2027-01-01 | A 3-hour break reminder for users the operator knows or has reason to believe are minors | Private right of action, $1,000 per violation |
+| Iowa (US) | SF 2417 | Live | In force 2026-07-01; duties apply from 2027-07-01 | 3-hourly disclosure cadence for minors. **Confidence: the 3-hour figure was not read from the chaptered text at the last pass** | Attorney General enforcement, civil penalties |
+| Connecticut (US) | PA 26-15 (SB 5) | Enacted | 2027-01-01 for the AI companion duties; the act staggers from 2026-10-01 | Disclosure either continuously visible or delivered at the start of the first interaction in any 24-hour period, then at least hourly for minors and every 3 hours for adults during continuous interaction. **Confidence: medium.** The legislature's host failed TLS verification on 2026-09-03, so the cadence rests on secondary sources | AG civil penalties plus a private action by a user or parent within three years (secondary) |
 
-Rhode Island's 2027 companion-chatbot law (6-63) adds another 3-hourly prescribed notice for all users. It reuses this same clock with the same parameter.
+Rhode Island's 2027 companion-chatbot law (6-63) adds another 3-hourly notice for all users. It reuses this same clock with the same parameter. Washington's all-users baseline and Georgia's do the same, so by mid-2027 the all-users 3-hour clock serves four statutes and the hourly minor setting serves three.
 
 ## Am I In Scope?
 
@@ -26,7 +29,7 @@ Rhode Island's 2027 companion-chatbot law (6-63) adds another 3-hourly prescribe
 
 - A server-side cumulative interaction clock per user per calendar day, summing the user's interaction time across every session that day. If your sessions table already timestamps start and end, the clock is a query over data you already store, and no new tracking is required.
 - At each threshold crossing (3 hours, then 6, then 9), the client fires an interstitial that restates AI status, and for known minors adds the break reminder. The check runs at session start (a user can arrive already over the threshold) and during live sessions (a user can cross mid-conversation).
-- The cadence is a configuration value per statute, with a documented resolution order: baseline 3 hours for all users; the minor flag (AGE-03) switches the parameter to the strictest cadence among the user's applicable jurisdictions, with a 1-hour setting ready for Washington. Adding a new statute becomes a config entry.
+- The cadence is a configuration value per statute, with a documented resolution order: baseline 3 hours for all users; the minor flag (AGE-03) switches the parameter to the strictest cadence among the user's applicable jurisdictions, with a 1-hour setting ready for Washington, Georgia and Connecticut. Adding a new statute becomes a config entry.
 - Every reminder delivery is logged as an auditable event: pseudonymous user id, timestamp, cumulative minutes at fire, the cadence parameter in effect, and the surface that showed it.
 - The daily reset boundary is defined once, in one timezone (UTC is the defensible default), and documented.
 

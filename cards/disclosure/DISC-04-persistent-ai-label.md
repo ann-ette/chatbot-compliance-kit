@@ -2,17 +2,17 @@
 
 **Duty:** a standing on-screen marker tells the user the character is an AI, from the first frame, on every conversation surface.
 **Applies when:** your app renders an AI character a user can converse with, especially live responsive video or voice of a real or realistic person, and it is installable in the EU, South Korea, or Utah. A worldwide store listing places you on the EU market.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| EU | AI Act Art 50(1) | Enacted | 2026-08-02 | Inform users they are interacting with an AI system unless that is obvious from context; a live conversational character of a real person is the non-obvious case | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower of the two) |
-| EU | AI Act Art 50(4), definition in Art 3(60) | Enacted | 2026-08-02 | Label generated content that resembles existing persons and would falsely appear authentic (deepfake labeling) | Same as above |
-| EU | AI Act Art 50(5) | Enacted | 2026-08-02 | The disclosure must be clear and distinguishable, delivered at the latest at first exposure | Same as above |
-| South Korea | AI Framework Act | Live | 2026-01-22 | Generative-AI notice plus labeling of AI-generated output; the UI form is flexible | Up to KRW 30M (about US$21,000) |
-| Utah | AI Policy Act (SB 149 / SB 226) | Live | In force | Truthful AI disclosure on a clear and unambiguous ask; persistent, conspicuous labeling is the safe-harbor posture | $2,500 per violation |
+| EU | AI Act Art 50(1) | Live | 2026-08-02 | Inform users they are interacting with an AI system unless that is obvious from context; a live conversational character of a real person is the non-obvious case | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower of the two) |
+| EU | AI Act Art 50(4), definition in Art 3(60) | Live | 2026-08-02 | Label generated content that resembles existing persons and would falsely appear authentic (deepfake labeling). This paragraph binds the deployer. Where the content forms part of "an evidently artistic, creative, satirical, fictional or analogous work", the duty reduces to disclosing existence "in an appropriate manner that does not hamper the display or enjoyment of the work", which is the clause a persona product is most likely to be arguing about | Same as above |
+| EU | AI Act Art 50(5) | Live | 2026-08-02 | The disclosure must be clear and distinguishable, delivered at the latest at first exposure | Same as above |
+| South Korea | AI Framework Act (Act No. 20676) | Live | 2026-01-22; fines suspended for at least a year under an MSIT grace period | Generative-AI notice plus labeling of AI-generated output; at least one human-facing notice is required even where machine-readable marking is used, which this label supplies | Up to KRW 30M (about US$21,000), suspended during the grace period |
+| Utah | AI Policy Act (SB 149 / SB 226; sunsets 2027-07-01 via SB 332) | Live | In force until the 2027-07-01 sunset unless extended | Truthful AI disclosure on a clear and unambiguous ask; persistent, conspicuous labeling is the safe-harbor posture | $2,500 per violation |
 
 ## Am I In Scope?
 
@@ -30,7 +30,7 @@
 - Permission-dialog strings name the AI nature where you author them. Example, marked as an example: "AppName needs microphone access for voice conversations with AI characters." On Android the OS supplies the runtime-permission dialog text, so there is no equivalent developer-authored string to fix there.
 - An AI-nature line on the first-exposure surface, usually the first-run modal, so Art 50(5) has a home on the genuine first screen. Example, marked as an example: "Everyone you meet here is an AI."
 
-**Boundary: recorded and exported media.** A live UI overlay drawn by your app is not burned into recorded or exported video, and this card does not claim it is. Marking synthetic audio and video that leaves the app is machine-readable marking under EU Art 50(2): a C2PA-style manifest on egress and export paths, layered with other techniques because no single technique suffices, with a transitional window (to 2026-12-02 for systems on the market before 2026-08-02) that covers the build but not indefinitely. That is DISC-05. Do not let the on-screen label create the impression exported clips are covered.
+**Boundary: recorded and exported media.** A live UI overlay drawn by your app is not burned into recorded or exported video, and this card does not claim it is. Marking synthetic audio, image, video and text that leaves the app is machine-readable marking under EU Art 50(2): a C2PA-style manifest on egress and export paths, layered with other techniques on the widely held reading that no single technique suffices, with a transitional window (to 2026-12-02 for systems on the market before 2026-08-02, set by Regulation (EU) 2026/1744) that covers the build for a fixed time. That is DISC-05. Do not let the on-screen label create the impression exported clips are covered.
 
 ## Design Decisions
 
@@ -74,7 +74,7 @@ The marker's presence must not depend on anything that can fail: not the media v
 
 ## Operability
 
-This control inverts the usual off-switch rule: no remote flag, config value, or experiment arm may be able to remove the marker, because its absence is the non-compliant state. Tunables (size, opacity, position) move only within the legibility floor. Ship before 2026-08-02 for the EU deadline; Korea and Utah are already live, so treat the label as overdue rather than early in those markets.
+This control inverts the usual off-switch rule: no remote flag, config value, or experiment arm may be able to remove the marker, because its absence is the non-compliant state. Tunables (size, opacity, position) move only within the legibility floor. The EU deadline passed on 2026-08-02, so in the EU the label is overdue. Korea's duty has bound since 2026-01-22 with fines suspended for at least a year under the MSIT grace period, and Utah's is live until its 2027-07-01 sunset; treat the label as owed now in all three.
 
 ## Evidence To Keep
 

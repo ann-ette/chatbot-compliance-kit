@@ -2,15 +2,18 @@
 
 **Duty:** once you can tell a user is 13 to 17, stop non-essential processing of their data unless they gave informed consent, and keep your analytics and marketing language from silently expanding what the law thinks your product is.
 **Applies when:** teens can use your app (a worldwide store listing means they can), and you process anything beyond what the service strictly needs: engagement analytics, affect or telemetry retention, personalization. The website half applies whenever EU visitors can reach a page that loads analytics.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | New York (US) | Child Data Protection Act | Live | 2025-06-20 | No processing of 13-17s' personal data without informed consent, unless strictly necessary for the service | AG, $5,000 per violation |
-| Maryland (US) | MODPA plus the MD Kids Code | Live | Kids Code DPIAs due 2026-04-01 | Best-interests duty, data protection impact assessments, minimization, and a "should have known" standard for minor status | AG |
-| Connecticut (US) | SB 1295 CTDPA amendments | Live | 2026-07-01 | Minor-profiling impact assessments from 2026-08-01; sits beside the design-feature duties covered in MANIP-03 | AG under CUTPA |
+| Maryland (US) | MODPA. Applicability: 35,000 consumers, or 10,000 consumers and more than 20 percent of gross revenue from selling personal data | Live | In force; a 60-day cure applies only to violations on or before 2027-04-01 | The strictest minimization standard in any United States state privacy law, at Section 14-4707(b)(1)(i). The second applicability prong catches small, high-monetization companies | AG; Section 14-4713(b) preserves other remedies |
+| Maryland (US) | Kids Code | Live | DPIAs due 2026-04-01 for products offered on or before that date and still offered after 2026-07-01; products first offered after 2026-04-01 need a DPIA at launch | Best-interests duty, data protection impact assessments, and a "should have known" standard for minor status. Section 14-4810 says nothing in the subtitle requires age-gating. Under direct attack in NetChoice v. Brown (D. Md.): motion to dismiss denied 2025-11-24, a dormant Commerce Clause claim allowed 2026-07-07, and Count V challenges the DPIA mandate on First Amendment grounds. Nothing is enjoined | AG; a 90-day cure conditioned on completing the DPIA and adopting Division-approved measures; no private right of action |
+| Connecticut (US) | SB 1295 (PA 25-113) CTDPA amendments | Live | 2026-07-01 | Minor-profiling impact assessments from 2026-08-01; sits beside the design-feature duties covered in MANIP-01 and AGE-04 | AG exclusive enforcement under CUTPA, up to $5,000 per violation |
+| Washington (US) | My Health My Data Act | Live | In force | Consumer health data expressly reaches "past, present, or future physical or mental health status" and data "derived or extrapolated from nonhealth information (such as proxy, derivative, inferred, or emergent data by any means, including algorithms or machine learning)". A conversational product that infers mental-health state from chat content is squarely in scope. **Confidence: medium-high**; the enforcement section was not read | Consumer Protection Act |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 16 | Live | 2026-07-15 | No provision of interaction data to third parties without a legal basis or explicit consent; users get copy and delete options over chat history; separate consent before interaction data that constitutes sensitive personal information is used for model training | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 | EU | GDPR plus ePrivacy Directive Article 5(3) | Live | Long-standing | Consent before analytics cookies or equivalent identifiers are set for EU visitors | DPA fines; GDPR ceiling EUR 20M or 4% worldwide turnover |
 
 ## Am I In Scope?

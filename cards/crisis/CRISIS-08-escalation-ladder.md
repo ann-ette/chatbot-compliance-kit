@@ -2,18 +2,20 @@
 
 **Duty:** when one session keeps producing high-severity crisis flags, your app must escalate: stop repeating the per-turn safety reply, deliver one warm scripted close-out that names the crisis line, and end the session while the resource surface stays on screen.
 **Applies when:** your app runs a crisis detector (CRISIS-07) in open-ended conversation and a session can continue after a flag fires.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Oregon | SB 1546 Section 1(3) | Enacted | 2027-01-01 | Escalation consistent with clinical best practice as an express element of the crisis protocol; a detector that answers every flag with the identical line never escalates | Private right of action, $1,000 per violation |
-| New York | GBL Article 47 | Live | 2025-11-05 | Crisis detection and referral protocol as a condition of operating; the safeguard must be adequate, and injecting the same line twenty times is not adequacy | AG enforcement, up to $15,000 per day |
-| California | SB 243 | Live | 2026-01-01 | Maintain and publish a crisis protocol; if the published protocol describes escalation, the code must actually perform it | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| United States (tort) | Garcia v. Character Technologies; Raine v. OpenAI | Live | Now | A de facto duty to act on repeated ideation. Repeated crisis flags met with continued engagement and no escalation is the spine of the Raine complaint | Wrongful-death exposure; Section 230 and First Amendment defenses unavailable at the pleading stage |
+| Oregon | SB 1546 Section 1(3)(b)(B) | Enacted | 2027-01-01 | The protocol's escalation element requires "additional intervention" and says nothing about a scripted close-out or ending the session; those are this card's design, chosen because a detector that answers every flag with the identical line never escalates | Private right of action, $1,000 per violation |
+| New York | GBL Article 47 Section 1701 | Live | 2025-11-05 | A protocol taking "reasonable efforts" to detect and address suicidal ideation as a condition of operating; injecting the same line twenty times is a weak showing of reasonable efforts | AG enforcement, up to $15,000 per day |
+| California | SB 243 Section 22602(b) | Live | 2026-01-01 | Maintain and publish a crisis protocol; if the published protocol describes escalation, the code must actually perform it | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(f) | Enacted | 2027-07-01 | Escalation procedures are an express element of the mandatory all-operator crisis protocol | AG civil action, up to $10,000 per knowing violation; no private right of action |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 13 | Live | 2026-07-15 | Where a user clearly states an intent to self-harm, take necessary intervention measures and contact the user's guardian or emergency contact. That third-party contact is an escalation rung no United States statute in this deck requires | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
+| United States (tort) | Garcia v. Character Technologies (settled 2026-01-07); Raine v. OpenAI (live) | Live | Now | A de facto duty to act on repeated ideation. Repeated crisis flags met with continued engagement and no escalation is the spine of the Raine complaint | Wrongful-death exposure; the First Amendment defense did not end Garcia at the pleading stage |
 
-International note: crisis-protocol duties like this one are, as of the last verification, concentrated in United States state statutes and tort law; the non-US regimes reach the crisis space through content rules (Australia's capability codes and China's self-harm-content ban, both effective 2026). See CRISIS-01's international note and CRISIS-03.
+International note: China's Order No. 21 carries an affirmative crisis protocol with a guardian-contact rung, so escalation duties now exist outside United States statute and tort law. See CRISIS-01's international note and CRISIS-03.
 
 ## Am I In Scope?
 

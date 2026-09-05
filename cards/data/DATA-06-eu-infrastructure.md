@@ -2,16 +2,16 @@
 
 **Duty:** if EU residents can use your app, stand up the GDPR infrastructure set (a DPA with every processor, an appointed EU representative, a DPIA, a children's-consent gate, and a lawful transfer mechanism per vendor), or exit the EU market and record that decision.
 **Applies when:** your app appears on EU or EEA storefronts, or otherwise regularly serves EU residents, and your company is established outside the EU. Worldwide store distribution is the default on both Apple and Google, so most teams are in scope without ever having decided to be.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| EU / EEA | GDPR Article 28 | Live | 2018-05-25 | A signed data processing agreement with every processor that touches personal data on your behalf | GDPR fine ladder, up to EUR 20M or 4% of worldwide turnover at the top tier |
-| EU / EEA | GDPR Article 27 | Live | 2018-05-25 | A non-EU controller regularly processing EU residents' data appoints an EU representative, named on its privacy surfaces. A commodity service, roughly EUR 1-3K per year | Same ladder |
-| EU / EEA | GDPR Article 35 | Live | 2018-05-25 | A data protection impact assessment before high-risk processing. Minors plus voice data plus novel AI is a textbook mandatory-DPIA profile | Same ladder |
-| EU / EEA | GDPR Article 8 | Live | 2018-05-25 | Parental consent below the member-state digital-consent age. Member states set it between 13 and 16; 16 is the conservative single threshold | Same ladder |
+| EU / EEA | GDPR Article 28 | Live | 2018-05-25 | A signed data processing agreement with every processor that touches personal data on your behalf | Article 83(4) lower tier: up to EUR 10M or 2% of worldwide turnover |
+| EU / EEA | GDPR Article 27 | Live | 2018-05-25 | A non-EU controller regularly processing EU residents' data appoints an EU representative, named on its privacy surfaces. A commodity service, roughly EUR 1-3K per year | Same lower tier, EUR 10M or 2% |
+| EU / EEA | GDPR Article 35 | Live | 2018-05-25 | A data protection impact assessment before high-risk processing. Minors plus voice data plus novel AI is a textbook mandatory-DPIA profile | Same lower tier, EUR 10M or 2% |
+| EU / EEA | GDPR Article 8 | Live | 2018-05-25 | Parental consent below the member-state digital-consent age. Member states set it between 13 and 16; 16 is the conservative single threshold | Same lower tier, EUR 10M or 2% |
 | EU / EEA | GDPR Chapter V | Live | 2018-05-25 | A lawful transfer mechanism for each vendor receiving EU data outside the EU: a verified Data Privacy Framework registration or attached SCCs | Top-tier fines plus transfer suspension orders |
 
 ## Am I In Scope?

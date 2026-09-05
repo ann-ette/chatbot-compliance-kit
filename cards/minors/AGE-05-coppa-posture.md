@@ -2,13 +2,13 @@
 
 **Duty:** decide, in writing, whether children's privacy law reaches your app, and build the age screen, consent path, retention limits, and security program that decision requires.
 **Applies when:** your app is available to US users and collects any personal information, which under the amended rule now includes audio recordings of a user's voice and voiceprints derived from them. A microphone feature alone puts you in this card.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| United States (federal) | COPPA Rule, 16 CFR Part 312, as amended | Live | 2026-04-22 (full-compliance date) | Voiceprints and audio recordings are personal information. Mixed-audience services need a neutral age determination before collecting personal information. Verifiable parental consent for third-party disclosures must be obtained separately from the baseline consent. A written children's data security program is required. | FTC civil penalties, roughly $50,000+ per violation, and this lane is actively enforced: 2025 brought eight-figure settlements against consumer apps, including a $20 million order against Cognosphere and a $10 million order against Disney |
+| United States (federal) | COPPA Rule, 16 CFR Part 312, as amended | Live | 2026-04-22 (full-compliance date; three excepted Safe Harbor provisions bound from 2025-06-23) | Voiceprints are personal information as a biometric identifier (new in the 2025 amendments); audio files containing a child's image or voice have been personal information since the 2013 amendments. Mixed-audience services need a neutral age determination before collecting personal information, and the FTC's 2026-02-25 policy statement says it will not bring a COPPA action against general-audience or mixed-audience operators collecting data solely to determine age, subject to conditions. Verifiable parental consent for third-party disclosures must be obtained separately from the baseline consent, using one of the nine codified methods at 16 CFR 312.5(b)(2); two of them (email plus, and the newly created text plus) are unavailable to any operator disclosing to a model provider or voice vendor. A written children's data security program is required. | FTC civil penalties of $53,088 per violation (no 2026 inflation adjustment), and this lane is actively enforced: 2025 brought eight-figure settlements against consumer apps, including a $20 million order against Cognosphere and a $10 million order against Disney |
 
 ## Am I In Scope?
 

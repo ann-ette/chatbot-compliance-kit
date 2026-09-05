@@ -2,15 +2,15 @@
 
 **Duty:** an AI-nature disclosure sits on the surfaces every user crosses before their first conversation and before any purchase.
 **Applies when:** your app holds AI conversations with consumers and is available where a first-interaction or consumer-transaction disclosure duty runs: Maine, California, or the EU. A worldwide store listing means all three.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Maine (US) | LD 1727 | Live | 2025-09-16 | Clear and conspicuous AI disclosure in consumer transactions. A paid subscription or in-app purchase is squarely inside that lens. | Maine Unfair Trade Practices Act |
+| Maine (US) | LD 1727, 10 MRSA Section 1500-DD | Live | Late September 2025 (see DISC-01 on the date: the 2025-09-16 figure rests on an adjournment date the session overran, and 2025-09-24 is the likelier date at medium confidence) | Clear and conspicuous AI disclosure in consumer transactions where use may mislead a reasonable consumer into believing they are engaging with a human. A paid subscription or in-app purchase is squarely inside that lens. | Maine Unfair Trade Practices Act |
 | California (US) | SB 243, Bus. & Prof. Code Section 22602(a) | Live | 2026-01-01 | Disclosure wherever a reasonable person interacting with the chatbot could be misled into believing they are talking with a human. A continuous standard; the first-touch surfaces carry part of it. | Private right of action: greater of actual damages or $1,000 per violation, plus fees |
-| EU | AI Act, Article 50(1) and 50(5) | Enacted | 2026-08-02 | Users informed they are interacting with an AI system, provided clearly at the first interaction or exposure. Extraterritorial: a worldwide store listing places the system on the EU market. | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower of the two) |
+| EU | AI Act, Article 50(1) and 50(5) | Live | 2026-08-02 | Users informed they are interacting with an AI system, provided clearly at the first interaction or exposure. Extraterritorial: a worldwide store listing places the system on the EU market. | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower of the two) |
 
 ## Am I In Scope?
 

@@ -2,16 +2,16 @@
 
 **Duty:** consume the age signals Apple and Google now provide, merge them with your own age gate under more-restrictive-wins, and delete the raw age data once applied.
 **Applies when:** your app distributes through the Apple App Store or Google Play and is installable in Texas. A US-wide or worldwide listing means yes. Utah, Louisiana, and Alabama add the same duty in 2027, on the same build.
-**Statute layer last verified:** 2026-08-06. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| Texas | App Store Accountability Act (SB 2420) | Live | Enforced since 2026-06-04; the Supreme Court declined to block it 2026-07-06, appeal continues | Developer-side duties: verify the store-provided age category, confirm parental consent for minors, notify the store of significant changes, delete age data after use | DTPA enforcement, up to $10,000 per violation, plus private suits by parents |
-| Utah, Louisiana, Alabama | App Store Accountability Acts | Enacted | UT 2027-05-06; AL 2027-01-01; LA 2027-07-01 (HB 977 delayed it from 2026-07-01) | The same developer-side duties on the Texas model; one signal integration serves all four states | Verify per state; modeled on the Texas act |
-| Platform | Apple Declared Age Range + PermissionKit | Live | Now (Texas compliance path) | Consume the declared age category, define and handle significant changes, process parental consent revocation | App Review rejection plus the Texas statutory backstop |
-| Platform | Google Play Age Signals API + Data Safety | Live (API in beta) | Now | Consume age signals; restrict access in-app on parental denial, because Google will not disable the app for you | Blocked updates plus the statutory backstop |
+| Texas | App Store Accountability Act (SB 2420) | Live, under appeal | Statutory date 2026-01-01; enjoined 2025-12-23 before it took effect; enforceable since 2026-05-28 under a Fifth Circuit administrative stay, formalised 2026-06-04; the Supreme Court declined to vacate the stay on 2026-07-06 in dockets 25A1390 and 25A1389. The merits appeal is still pending and a ruling for CCIA would reinstate the injunction | Developer-side duties: verify the store-provided age category, confirm parental consent for minors, notify the store of significant changes, delete age data after use | DTPA enforcement, up to $10,000 per violation, plus private suits by parents |
+| Utah, Louisiana, Alabama | App Store Accountability Acts | Enacted | UT 2027-05-06; AL 2027-01-01 (2026-10-01 lookback for previously installed apps); LA 2027-07-01 (Act 185 repealed and re-enacted the 2025 act, which never took effect) | The same developer-side duties on the Texas model; one signal integration serves all four states. Alabama adds a developer good-faith safe harbor for reliance on app-store age data | Utah HB 498 leaves a private right of action only, for a minor or parent, at the greater of actual damages or $1,000 per violation; Alabama and Louisiana follow the Texas enforcement model. |
+| Platform | Apple Declared Age Range + PermissionKit | Live | Now (Texas compliance path; Apple's Texas cutover was 2026-06-04) | Consume the declared age category, define and handle significant changes, process parental consent revocation. The signal now carries assurance strength (method, parental-controls state, eligibility), which a boolean merge discards | App Review rejection plus the Texas statutory backstop |
+| Platform | Google Play Age Signals API + Data Safety | Live (API 0.0.4, July 2026) | Now; signals for Brazil from 2026-03-17 and for Texas users created after 2026-05-28 | Consume age signals and restrict access in-app on parental denial. Google's documentation says a user whose approval is revoked "will no longer be able to use your app", so the platform acts too; your in-app restriction is the duty you own. Revocations arrive as a downloadable CSV of install IDs in Play Console, retained 90 days, and a declined significant change returns `significantChangeStatus: DECLINED`. Version 0.0.4 is a breaking change: `requestAgeSignalsAccess()` is newly required, `userStatus` is deprecated, `mostRecentApprovalDate` renamed. `ageRangeSource` reports assurance tier TIER_A through TIER_D. From 2026-01-01 age-signal data may be used only to provide age-appropriate experiences and "may not" be used for advertising, marketing, profiling or analytics, on pain of API termination and app takedown | Blocked updates plus the statutory backstop |
 
 ## Am I In Scope?
 
@@ -26,7 +26,7 @@
 2. **Merge with the self-declared band (AGE-01) under more-restrictive-wins.** Effective band = signal present ? more restrictive of (declared band, store signal) : declared band. The merge runs server-side where the session is granted.
 3. **Use, apply, delete.** Read the store age category, compute the effective band, apply the restrictions, then delete the raw signal data. Persist only your derived band. The statute's deletion element is not optional hygiene; it is one of the enumerated duties.
 4. **Define your significant-change list and register it with both stores.** At minimum: a new AI vendor in the serving path, a new data flow off the device, and a change to your content rating. Each entry triggers re-notification and, where required, fresh parental consent.
-5. **Handle denial and revocation yourself.** A parental denial or a consent revocation restricts or ends the minor's access in-app, by your code, without waiting for either store to act.
+5. **Handle denial and revocation yourself.** A parental denial or a consent revocation restricts or ends the minor's access in-app, by your code. Both stores also act (Apple blocks launch, Google ends access for the revoked user), so this is redundancy you control rather than the only barrier.
 
 ## Design Decisions
 
@@ -35,7 +35,7 @@ Builder calls:
 - **More-restrictive-wins merge.** Rejected: signal-always-wins (an absent signal would then deny every adult on a device or region that reports nothing, and rollout is uneven); declaration-always-wins (defeats the statute's point, since a device actively reporting a minor must beat an adult claim typed into a form).
 - **Absence is not denial.** No signal means no information: fall back to the declared band. Rejected: absent-means-minor (locks out the large majority of users during the platform rollout years) and absent-means-adult (silently bypasses your own gate).
 - **Persist the derived band only.** The raw store payload is read, applied, and deleted in one pass. Rejected: retaining raw signal data for analytics or debugging, which converts a compliance input into a retention liability the statute explicitly forbids.
-- **Signal sources as a registry.** The merge takes N sources. California's AB 1043 adds an OS-level age-bracket signal on 2027-01-01, and it will not be the last; a new source should be one more entry in the merge list.
+- **Signal sources as a registry.** The merge takes N sources. California's AB 1043 adds an OS-level age-bracket signal on 2027-01-01, which the developer must affirmatively request at download and at launch, and it will not be the last; a new source should be one more entry in the merge list.
 
 Counsel calls:
 
@@ -48,7 +48,7 @@ A missing, malformed, or unreadable store signal resolves to the self-declared b
 
 ## Gotchas
 
-- **Google will not disable your app on parental denial.** This is explicit in the platform documentation: the developer restricts access in-app. Waiting for the platform to act is non-compliance with a paper trail showing you knew the signal existed.
+- **Both stores act on revocation, and neither discharges your duty.** Apple prevents the app from launching and sends `RESCIND_CONSENT`; Google's documentation says a revoked user "will no longer be able to use your app". Restrict access in-app regardless: platform behavior is theirs to change, the statutory duty is yours, and waiting for the platform leaves a paper trail showing you knew the signal existed.
 - **Absence is not a denial.** Most devices report no age signal today and will for years. Treating silence as a block breaks your adult user base; treating it as an adult pass breaks your gate. Silence means fall back to the declared band, nothing more.
 - **A present minor signal overrides an adult self-declaration.** Plain form: believe the typed birth year unless the device actively reports a minor. Builders routinely wire this backwards, letting the in-app declaration win because it was built first.
 - **Three age surfaces must agree.** Your store rating questionnaire answers, your in-app declared band and its thresholds, and your store signal handling describe the same app. A common failure: the rating answers say one capability level while the in-app gating quietly implies another. Regulators and reviewers read all three (see STORE-01).

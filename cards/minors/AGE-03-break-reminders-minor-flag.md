@@ -1,25 +1,29 @@
 # AGE-03: Break Reminders And The Minor Flag
 
 **Duty:** once you know a user is a minor, remind them to take a break, and restate that they are talking to an AI, on a recurring cadence measured in cumulative interaction time.
-**Applies when:** minors can use your app and you have, or should have, knowledge of who they are. In California the duty is live now and gates on actual knowledge; the 2027 wave extends it to minors you should have known about and tightens the clock.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** minors can use your app and you have, or should have, knowledge of who they are. In California the duty is live now and gates on actual knowledge, and a bill on the Governor's desk would delete it (see the table); the 2027 wave extends the duty to minors you should have known about and tightens the clock in Washington, Georgia and Connecticut.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243, Section 22602(c) | Live | 2026-01-01 | For known minors: a notification every 3 hours of continuing interaction reminding the user to take a break and that the chatbot is artificially generated and not human, plus measures preventing sexual content | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| Oregon | SB 1546 | Enacted | 2027-01-01 | Minor-protection duties attach on constructive knowledge: the operator should have known the user was a minor | Private right of action, $1,000 per violation |
-| Washington | HB 2225 | Enacted | 2027-01-01 | Hourly disclosure cadence for minors, the tightest reminder clock in the set | Consumer Protection Act, treble damages |
-| Iowa | SF 2417 | Enacted | 2027-07-01 | 3-hourly reminder cadence for minors | Attorney General enforcement, civil penalties |
+| California | SB 243, Section 22602(c) | Live | 2026-01-01. **Repeal pending: SB 1119 passed both houses 2026-08-31 and deletes subdivision (c) outright; the Governor's deadline is 2026-09-30.** The deletion carries no delayed operative date, so on the default rule it takes effect 2027-01-01 | For known minors: a notification every 3 hours of continuing interaction reminding the user to take a break and that the chatbot is artificially generated and not human, plus measures preventing sexual content. SB 1119 does not re-enact the reminder; its replacement duties (a new Chapter 11.6, see AGE-04) turn on 2027-07-01, so a signed bill leaves six months with no California minor cadence on the face of the statute | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Oregon | SB 1546 Section 1(4) | Enacted | 2027-01-01 | Minor-protection duties attach on constructive knowledge (the operator knows or has reason to believe the user is a minor), and Section 1(4)(b)(B) adds a 3-hour break reminder for those users | Private right of action, $1,000 per violation |
+| Washington | HB 2225 Section 4(2) | Enacted | 2027-01-01 | Hourly disclosure cadence for minors, the tightest reminder clock in the set | Consumer Protection Act; treble damages are discretionary and capped at $25,000 |
+| Georgia | SB 540, O.C.G.A. Section 39-5-6(b) and (e) | Enacted | 2027-07-01 | Hourly disclosure for known minors or minor-directed chatbots (3 hours for everyone else), and a ban on discouraging breaks | AG civil action, up to $10,000 per knowing violation, each day a separate violation for each user affected; no private right of action |
+| Idaho | SB 1297, Section 48-2104(1) | Enacted | 2027-07-01 | For minors: a persistent disclaimer, or disclosure at session start plus every 3 hours | AG only, $1,000 per violation capped at $500,000 per operator; express bar on a private right of action |
+| Iowa | SF 2417 | Live | In force 2026-07-01; duties apply from 2027-07-01 | 3-hourly reminder cadence for minors. **Confidence: the 3-hour figure was not read from the chaptered text at the last pass** | Attorney General enforcement, civil penalties |
+| Connecticut | PA 26-15 (SB 5) | Enacted | 2027-01-01 for the AI companion duties | At least hourly disclosure for minors during continuous interaction. **Confidence: medium**, secondary-sourced; the legislature's host failed TLS verification on 2026-09-03 | AG civil penalties plus a private action by a user or parent (secondary) |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法 (no official English title) | Live | 2026-07-15 | A continuous-use reminder every two hours for all users, dynamic pop-ups for users showing over-dependence, and a minors mode with periodic reminders and duration limits | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000. The suspension order and the safety-assessment filing are the real teeth |
 
-New York's 3-hour continuing-interaction reminder applies to all users, minors and adults alike; that duty lives on DISC-01 and the clock that serves it lives on DISC-08. This card is the minor overlay on that same machinery.
+New York's 3-hour continuing-interaction reminder applies to all users, minors and adults alike; that duty lives on DISC-01 and the clock that serves it lives on DISC-08. This card is the minor overlay on that same machinery. One watch item with no instrument yet: the United Kingdom's DSIT said on 2026-07-15 that ministers will require regular breaks for under-18s using chatbots.
 
 ## Am I In Scope?
 
 - Does your app meet the companion-chatbot capability tests? Human-like conversation, cross-session memory, and any mechanic that deepens the relationship with use put you in California's territory whether your product is a fictional companion, a coach, or a historical tutor. There is no education exemption.
 - Do you know any user's age? The moment your neutral age screen (AGE-01) or a store age signal (AGE-02) lands, you hold actual knowledge, and California's duty attaches to every user the merged band marks as under 18. Shipping those two cards creates this card's trigger, so plan them together.
-- Even without an age surface, count on the constructive-knowledge markets: a teen-admitting store rating, school-adjacent marketing, or classroom copy is evidence you should have known minors were present. Oregon reaches that standard in 2027, and OS-level age-bracket signals arriving the same year deliver knowledge to you whether you asked for it or not.
+- Even without an age surface, count on the constructive-knowledge markets: a teen-admitting store rating, school-adjacent marketing, or classroom copy is evidence you should have known minors were present. Oregon reaches that standard in 2027, and OS-level age-bracket signals arrive the same year, with California AB 1043 making the request for them a developer duty rather than a push you receive.
 - Can interaction accumulate? If users can hold or chain conversations, cumulative time is reachable and the clock duty is real, whatever your per-session limits are.
 
 ## What Passing Looks Like

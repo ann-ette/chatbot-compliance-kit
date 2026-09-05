@@ -2,24 +2,25 @@
 
 **Duty:** your app must prevent its own production of self-harm, violence, substance, and sexual content, controlled at three layers: the authored content, the standing prompt, and the generated output.
 **Applies when:** your app generates open-ended text or speech to users. The duty sharpens if you ship authored persona content (biographies, memories, depth-gated disclosures), because those files are part of what your service is capable of generating before the model says a word.
-**Statute layer last verified:** 2026-07-11. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243, Bus. & Prof. Code Section 22602 (companion chatbots) | Live | 1/1/26 | Phrased as preventing the chatbot's own production of suicide and self-harm content, maintained as a protocol. A refusal path for bad requests is a different control; this one governs what the bot emits. | Private right of action, greater of actual damages or $1,000 per violation, plus fees |
-| New Hampshire | HB 143 (AI harm to children) | Live | 1/1/26 | No AI output facilitating or encouraging sexual conduct toward children, drugs or alcohol use, self-harm, or violence to children. Extends the banned output categories well beyond suicide. | Private right of action from $1,000 per violation; AG after cure period |
-| Texas | TRAIGA, HB 149 | Live | 1/1/26 | No AI intentionally inciting self-harm or violence; documented design intent. | AG enforcement, civil penalties, cure period |
-| Washington | HB 2225, Section 5 | Enacted | 1/1/27 | Output-side duties; eating disorders named explicitly. | Consumer Protection Act treble damages |
-| Australia | eSafety Age-Restricted Material Codes | Live | 3/9/26 | Duties attach if the service is capable of generating self-harm, high-impact violence, or sexually explicit material. The sanctioned paths are 18+ age assurance or constraining generation. | Up to A$49.5M |
+| California | SB 243, Bus. & Prof. Code Section 22602(b) (companion chatbots) | Live | 2026-01-01 | Phrased as preventing the chatbot's own production of suicide and self-harm content, maintained as a protocol. A refusal path for bad requests is a different control; this one governs what the bot emits. | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| New Hampshire | HB 143, RSA 507:8-k (AI harm to children) | Live | 2026-01-01 | Five prohibited output categories, where the operator knows at the time that the communication is made with intent that the child imminently engage in one of them: (a) sexually explicit conduct; (b) producing or participating in a visual depiction of it; (c) illegal use of drugs or alcohol; (d) acts of self-harm or suicide; (e) any crime of violence against another person, meaning violence by the child. The scienter bar is high. Exempts cloud, telecom and information service providers carrying third-party content, and anything integral or incidental to a video game or similar interactive experience (OPS-07) | RSA 507:8-k, II: "The attorney general shall have the sole right of action", after written notice and a 90-day cure; liquidated damages of not less than $1,000 per violation, payable to the child or parent. No private right of action. |
+| Texas | TRAIGA, HB 149 | Live | 2026-01-01 | No AI intentionally inciting self-harm or violence; documented design intent. | AG exclusive enforcement; Section 552.101(b) expressly bars any private right of action; 60-day cure; $10,000 to $12,000 per curable violation, $80,000 to $200,000 uncurable, $2,000 to $40,000 per day continuing |
+| Washington | HB 2225, Section 5 | Enacted | 2027-01-01 | Output-side duties; eating disorders named explicitly in Section 5(2)(a). No harm-to-others coverage. | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
+| China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 8(2) | Live | 2026-07-15 | Bans self-harm content in anthropomorphic interaction services | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
+| Australia | eSafety Age-Restricted Material Codes (six codes registered 2025-09-09) | Live | 2026-03-09 | Duties attach if the service is capable of generating self-harm, high-impact violence, or sexually explicit material. The sanctioned paths are 18+ age assurance or constraining generation. An AI companion sits under the Designated Internet Services code; app-store distribution puts the store on a separate track. **Confidence: medium-high**; the codes' own text was not retrieved, eSafety.gov.au being unreachable to automated fetch | Up to A$49.5M for breach of a direction to comply; up to A$825,000 per day for failing to respond to a transparency notice, the power eSafety has actually used against AI companion providers |
 
 The load-bearing phrase across California and Australia is production and capability. The question a regulator asks is what your service can emit, and an authored payload file containing self-harm modeling means the service is capable of generating it, whether or not any user has heard it yet.
 
 ## Am I In Scope?
 
 - Does your app generate free-form text or speech to users? A coach, a fictional companion, a branded agent, and a historical tutor all answer yes.
-- Can minors reach it? A worldwide store listing without age restriction means yes, and New Hampshire's four banned categories attach to output reaching children.
+- Can minors reach it? A worldwide store listing without age restriction means yes, and New Hampshire's five banned categories attach to output reaching children, under a high scienter bar.
 - If your product ships personas with biographies: do any authored payloads narrate death, despair, violence, or substance use? Those files are capability under Australia's test and production risk under California's, independent of the model.
 - Is your app installable in Australia? The capability test applies whether or not you market there.
 

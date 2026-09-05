@@ -4,7 +4,7 @@ Every date that binds a chatbot in scope of this deck, in one place. This is the
 
 An effective date is a deadline your build plan inherits whether you wrote it down or not. Nothing fires on the day a duty goes live; the exposure accrues per violation, discovered later during a store review, a demand letter, or diligence. The point of the calendar is to not be surprised.
 
-**Statute layer last verified:** 2026-08-06. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter.
+**Statute layer last verified:** 2026-09-05, against a twelve-cluster primary-source pass compiled 2026-09-03. **Verify before relying:** where two sources disagreed on a date, this calendar carries the earlier one and flags the conflict; the chaptered statute text is the arbiter. A row marked (secondary) or (not read) rests on a source the pass could not reach.
 
 ## How Dates Are Classed
 
@@ -18,55 +18,130 @@ Five classes, from OPS-03. Each behaves differently, so each is tracked as its o
 
 ## Master Timeline
 
-Chronological. Status vocabulary: Live, Enacted (future effective date), Pending. Each row names the card it gates.
+Chronological. Status vocabulary: Live, Enacted (future effective date), Pending. Each row names the card it gates. Rows marked Pending are contingent on a signature and are dated to the day they would bite.
 
 | Date | Jurisdiction | Instrument | What The Date Does | Cards |
 |---|---|---|---|---|
 | 2018-05-25 | EU | GDPR | In force | DATA-01, DATA-02, DATA-03, DATA-04, DATA-05, DATA-06, DATA-08 |
-| 2021-05-29 | New York | Civil Rights Law Section 50-f | In force (post-mortem replica rights) | OPS-05 |
+| 2021-05-29 | New York | Civil Rights Law Section 50-f | In force (post-mortem replica rights). The date was not sourced at the last pass, and the section may have been amended 2025-12-19 | OPS-05 |
+| 2024-07-01 | Tennessee | ELVIS Act (Public Chapter 588) | In force (voice added to the Personal Rights Protection Act, 10-year post-mortem right) | OPS-05 |
+| 2025-01-01 | California | AB 1836 | In force (digital replicas of deceased personalities, $10,000 minimum) | OPS-05 |
+| 2025-03-31 | Singapore | Code of Practice for Online Safety: App Distribution Services | In force (store-layer age assurance; enforcement confirmed from end-March 2026) | OPS-04, STORE-01 |
 | 2025-06-20 | New York | Child Data Protection Act | In force | DATA-08 |
-| 2025-09-16 | Maine | LD 1727 | In force (consumer AI disclosure) | DISC-06 |
+| 2025-06-23 | United States | COPPA amended rule | Three excepted Safe Harbor provisions bind from this date, ahead of the full-compliance date below | AGE-05 |
+| 2025-07-01 | Nevada | AB 406 | In force (no AI system specifically programmed to provide mental or behavioral health care) | CRISIS-10 |
+| 2025-07-01 | Vermont | Act 63 (age-appropriate design code) | AG rulemaking authority live; the duties themselves start 2027-01-01 | AGE-04 |
+| 2025-07-14 | EU | DSA Article 28 guidelines on minors | Final; recommend removing persuasive design and safeguarding AI chatbots inside platforms | MANIP-01 |
+| 2025-08-01 | Illinois | WOPR (Public Act 104-0054) | In force (no AI therapy; IDFPR enforcement) | CRISIS-10 |
+| 2025-09-01 | China | CAC Labelling Measures with GB 45438-2025 | In force (explicit and implicit marking of AI-generated content; enforcement sweep 2025-11-25) | DISC-05 |
+| 2025-09-24 | Maine | LD 1727 (10 MRSA Section 1500-DD) | In force (consumer AI disclosure). The enrolled law has no effective date; 90 days from the 2025-06-25 sine die adjournment lands here at medium confidence. The 2025-09-16 date in circulation assumes an adjournment the session overran | DISC-01, DISC-06 |
 | 2025-10-10 | Italy | AI Law 132/2025 Art. 4(4) | In force (under-14 parental consent) | AGE-07 |
-| 2025-11 | Apple | Guideline 5.1.2(i) third-party-AI revision | In force | DATA-01, DATA-07 |
+| 2025-11 | Apple | Guideline 5.1.2(i) third-party-AI revision | In force; wording unchanged as of 2026-09-03 | DATA-01, DATA-07 |
+| 2025-11-03 | New Zealand | Biometric Processing Privacy Code | In force (covers estimating age from a face; legacy compliance by 2026-08-03) | AGE-01 |
 | 2025-11-05 | New York | GBL Article 47 | In force (disclosure cadence + crisis protocol) | CRISIS-01, DISC-01, DISC-08 |
-| 2026-01-01 | California | SB 243 | Effective | CRISIS-01 through CRISIS-12, DISC-01, DISC-02, DISC-03, AGE-03, AGE-04 |
+| 2025-12-10 | Australia | Online Safety Act Part 4A (Social Media Minimum Age) | Obligations begin; no AI companion service on eSafety's in-scope list | AGE-06, OPS-04 |
+| 2025-12-11 | United States | Executive Order 14365 | Signed (task force to challenge state AI laws, Commerce list, BEAD conditions, FCC and FTC proceedings); DOJ task force stood up 2026-01-09 | OPS-03, OPS-04 |
+| 2025-12-23 | Texas | SB 2420 (App Store Accountability Act) | Preliminary injunction entered before the law took effect | AGE-02, STORE-01 |
+| 2026-01-01 | California | SB 243 | Effective | CRISIS-01 through CRISIS-12, DISC-01, DISC-02, DISC-03, AGE-03, AGE-04, MANIP-04, OPS-07 |
+| 2026-01-01 | California | AB 489 | In force on the default rule (the bill states no date) | CRISIS-10 |
+| 2026-01-01 | California | AB 2013 | Training-data documentation posted on or before this date and before each later release | DATA-03 |
+| 2026-01-01 | California | CPPA ADMT, risk-assessment and cybersecurity regulations | Effective (ADMT compliance 2027-01-01; attestation 2028-04-01; audits phased 2028 to 2030) | DATA-03 |
 | 2026-01-01 | New Hampshire | HB 143 | Effective (AI harm to children) | CRISIS-03 |
 | 2026-01-01 | Texas | TRAIGA (HB 149) | Effective (no inciting self-harm/violence) | CRISIS-03 |
-| 2026-01-22 | South Korea | AI Framework Act | In force (generative notice + labeling) | DISC-04, DISC-05 |
-| 2026-01-31 | Apple | Age-rating questionnaire (13+/16+/18+) | Mandatory | STORE-01, AGE-08, CRISIS-09 |
-| 2026-03-09 | Australia | eSafety age-restricted material codes | In force (capability test) | CRISIS-03, CRISIS-09, AGE-06, AGE-08 |
-| 2026-03-17 | Brazil | Digital ECA (Lei 15.211) | Fully enforceable, no grace period | AGE-01, AGE-07, AGE-08 |
-| 2026-04-01 | Maryland | Kids Code | First DPIAs due | DATA-08 |
-| 2026-04-22 | United States | COPPA amended rule | Full-compliance date (voice/audio = personal information) | AGE-01, AGE-05, DATA-02, DATA-04 |
-| 2026-06-04 | Texas | SB 2420 (App Store Accountability Act) | Enforcement began | AGE-02, STORE-01 |
+| 2026-01-01 | Malaysia | Online Safety Act 2025 (Act 866) | Commenced; Part III binds only CMA licensees at 8M or more Malaysian users | OPS-04 |
+| 2026-01-01 | Vietnam | Personal Data Protection Law 91/2025 | In force | OPS-04 |
+| 2026-01-01 | Google | Play Age Signals purpose limitation | Age-signal data may be used only for age-appropriate experiences | AGE-02 |
+| 2026-01-14 | Taiwan | AI Basic Act | In force as a framework act binding government, with no penalties and no chatbot designation | OPS-04 |
+| 2026-01-22 | South Korea | AI Framework Act | In force (generative notice + labeling); MSIT grace period suspends fines for at least a year | DISC-04, DISC-05 |
+| 2026-01-31 | Apple | Age-rating questionnaire (five bands: 4+, 9+, 13+, 16+, 18+) | Mandatory | STORE-01, AGE-08, CRISIS-09 |
+| 2026-02-06 | Apple | Guideline 1.2 | Random or anonymous chat pulled | STORE-02 |
+| 2026-02-25 | United States | FTC COPPA age-verification policy statement | No COPPA action against general-audience or mixed-audience operators collecting data solely to determine age, subject to conditions | AGE-01, AGE-05 |
+| 2026-03-01 | Vietnam | Law on Artificial Intelligence (134/2025/QH15) | In force (AI-interaction notice, machine-readable marks) | DISC-01, DISC-05, OPS-04 |
+| 2026-03-09 | Australia | eSafety age-restricted material codes (six) | In force (capability test) | CRISIS-03, CRISIS-09, AGE-06, AGE-08 |
+| 2026-03-17 | Brazil | Digital ECA (Lei 15.211) | Fully enforceable, a hard statutory date; Play Age Signals begin for Brazil the same day | AGE-01, AGE-07, AGE-08, AGE-02 |
+| 2026-03-28 | Indonesia | PP 17/2025 (PP TUNAS) | Enforcement begins (age verification and parental consent for services likely accessed by children) | OPS-04 |
+| 2026-04-01 | Maryland | Kids Code | DPIAs due for products offered on or before this date and still offered after 2026-07-01 | DATA-08 |
+| 2026-04-22 | United States | COPPA amended rule | Full-compliance date (voiceprints personal information) | AGE-01, AGE-05, DATA-02, DATA-04 |
+| 2026-04-29 | United Kingdom | Crime and Policing Act 2026 (s. 248) and Children's Wellbeing and Schools Act 2026 (ss. 70 to 72) | In force at Royal Assent: Online Safety Act Section 216A power over AI services, Section 214A access powers, UK GDPR digital age of consent settable 13 to 16 | AGE-06, OPS-04 |
+| 2026-05-01 | Vietnam | Decree 142/2026 | Technical marking detail in force | DISC-05 |
+| 2026-05-12 | United Kingdom | ICO statutory AI code (SI 2026/425) | In force, with guidance on processing children's data | DATA-08 |
+| 2026-05-19 | United States | TAKE IT DOWN Act | FTC enforcement begins (48-hour removal of non-consensual intimate imagery, AI forgeries included) | DISC-05, STORE-02 |
+| 2026-05-28 | Texas | SB 2420 (App Store Accountability Act) | Enforceable: the Fifth Circuit's administrative stay lifted the injunction; Play Age Signals begin for Texas users created after this date | AGE-01, AGE-02, STORE-01 |
+| 2026-06-01 | Malaysia | Child Protection Code | In force (minimum age 16 with document verification, for CMA licensees) | OPS-04 |
+| 2026-06-02 | Connecticut | PA 26-15 (SB 5) | Signed; tranches below | CRISIS-07, DISC-08 |
+| 2026-06-04 | Texas | SB 2420 | Published stay pending appeal; Apple's Texas cutover | AGE-02, STORE-01 |
+| 2026-06-08 | Apple | Guideline 1.2 enforcement paragraph; social-media declaration announced | Enforcement now requires a removal plus a compliance plan | STORE-01, STORE-02 |
+| 2026-06-17 | Vermont | Act 156 (H.816) | In force on passage (mental health services including through AI; private right of action) | CRISIS-10 |
+| 2026-06-22 | Rhode Island | AI-therapy law (P.L. 2026 ch. 373 and 374, RIGL 40.1-5.5) | In force on passage | CRISIS-10 |
+| 2026-06-29 | Singapore | Online Safety (Relief and Accountability) Act 2025 | Commences | OPS-04 |
 | 2026-07-01 | Tennessee | SB 1580 | Effective (no mental-health-professional representation) | CRISIS-10 |
-| 2026-07-01 | Connecticut | CTDPA amendments (SB 1295) | Effective (minor design-feature ban) | MANIP-01, AGE-04 |
-| 2026-07-06 | United States | Texas SB 2420 (App Store Accountability Act) | Supreme Court declined to block enforcement; the law stays in force during the Fifth Circuit appeal | AGE-02, STORE-01 |
-| 2026-07-15 | China | Interim Measures for Anthropomorphic AI Interaction Services | Effective (companion-specific: minor bans, emotional-dependence and self-harm content bans, safety-assessment filing) | DISC-02, DISC-07, AGE-04, AGE-07, MANIP-01, MANIP-02, MANIP-03, MANIP-04, CRISIS-01, CRISIS-03, OPS-04 |
+| 2026-07-01 | Connecticut | CTDPA amendments (SB 1295, PA 25-113) | Effective (minor design-feature ban) | MANIP-01, AGE-04 |
+| 2026-07-01 | Iowa | SF 2417 | In force; duties apply from 2027-07-01 | DISC-08, AGE-03 |
+| 2026-07-01 | United States | FTC proposed policy statement on AI accuracy | Issued; comments closed 2026-07-31; still proposed | OPS-03 |
+| 2026-07-06 | United States | Texas SB 2420 | Supreme Court declined to vacate the stay in two dockets; the law stays in force during the Fifth Circuit appeal | AGE-02, STORE-01 |
+| 2026-07-15 | China | Order No. 21, 人工智能拟人化互动服务管理暂行办法 | Effective (disclosure, minors mode, affirmative crisis protocol, dependence and manipulation bans, data duties, safety-assessment filing) | DISC-02, DISC-07, AGE-03, AGE-04, AGE-07, MANIP-01, MANIP-02, MANIP-03, MANIP-04, CRISIS-01, CRISIS-02, CRISIS-03, CRISIS-04, CRISIS-06, CRISIS-08, DATA-01, DATA-02, DATA-05, DATA-08, OPS-04 |
+| 2026-07-15 | United Kingdom | DSIT announcement | Ministers will require regular breaks for under-18s using chatbots; no instrument yet | AGE-03, MANIP-03, CRISIS-10 |
 | 2026-07-20 | European Union | AI Act Article 50 | European Commission adopted the final transparency guidelines ahead of the 2026-08-02 application date | DISC-02 |
+| 2026-07-27 | European Union | Regulation (EU) 2026/1744 (Digital Omnibus on AI) | In force (Official Journal 2026-07-24); creates the Article 50(2) transition below and defers high-risk obligations to 2027-12-02 and 2028-08-02 | DISC-05 |
+| 2026-07-27 | European Union | Transparency code of practice | Cut-off for the published list of initial signatories; forms may still be submitted | DISC-05 |
+| 2026-07-29 | United States | FTC and states v. Hims and Hers | Filed; the live successor to BetterHelp | DATA-03 |
 | 2026-08-01 | Connecticut | SB 1295 | Minor-profiling impact assessments begin | DATA-08, MANIP-01 |
-| 2026-08-02 | EU | AI Act Article 50 | Begins to apply | DISC-01, DISC-04, DISC-05, DISC-06, OPS-06 |
-| 2026-12-02 | EU | AI Act Article 50(2) | Marking transition window closes (see below) | DISC-05 |
-| 2027-01-01 | Oregon | SB 1546 | Effective | CRISIS-01, CRISIS-04, CRISIS-08, CRISIS-11, CRISIS-12, DISC-07, MANIP-01, MANIP-02, AGE-03 |
-| 2027-01-01 | Washington | HB 2225 | Effective (broadest companion definition) | CRISIS-03, CRISIS-05, CRISIS-07, DISC-02, DISC-07, DISC-08, MANIP-02, AGE-03 |
-| 2027-01-01 | Connecticut | PA 26-15 | Effective (imminent-violence protocols) | CRISIS-07 |
-| 2027-01-01 | Colorado | HB 26-1263 | Effective (crisis-protocol AG reports) | CRISIS-05, STORE-02 |
-| 2027-01-01 | Alabama | App Store Accountability Act | Effective | AGE-02, STORE-01 |
-| 2027-01-01 | Vermont | Age-appropriate design code | Effective | AGE-04, DATA-08 |
-| 2027-01-01 | California | AB 1043 | Effective (OS-level age-bracket signals) | AGE-01, AGE-02 |
-| 2027-05-06 | Utah | App Store Accountability Act | Effective | AGE-02, STORE-01 |
-| 2027-07-01 | Georgia | SB 540 | Effective (sentience, farewell, isolation) | DISC-02, DISC-07, MANIP-02, MANIP-03 |
-| 2027-07-01 | Idaho | SB 1297 | Effective (sentience claims) | DISC-02, DISC-07 |
-| 2027-07-01 | Nebraska | LB 525 | Effective (dependence, reward schemes) | DISC-07, MANIP-01, MANIP-03 |
-| 2027-07-01 | Iowa | SF 2417 | Effective (minor cadence, applicability date) | DISC-08, AGE-03 |
-| 2027-07-01 | Louisiana | App Store Accountability Act (HB 977) | Effective (HB 977 delayed this from 2026-07-01) | AGE-02, STORE-01 |
+| 2026-08-02 | EU | AI Act Article 50 | Begins to apply | DISC-01, DISC-02, DISC-04, DISC-05, DISC-06, OPS-06 |
+| 2026-08-02 | California | SB 942, AI Transparency Act (as amended by AB 853) | Live (delayed from 2026-01-01); provenance duties for providers over 1,000,000 monthly users | DISC-05 |
+| 2026-08-11 | Colorado | AG rulemaking on HB 26-1263 and SB 26-189 | Draft rules filed; comment deadline 2026-09-04 | CRISIS-05, AGE-04 |
+| 2026-08-15 | Vietnam | Decision 33/2026 high-risk list | Effective; companion AI absent, so presumptively medium-risk | OPS-04 |
+| 2026-08-26 | Google | Child Safety Standards, Age-Restricted Content and Families policies extended to anonymous and random chat apps | In force | STORE-02 |
+| 2026-08-31 | EU | Digital Services Act | First AI chatbot service designated a Very Large Online Search Engine (compliance due January 2027); "no regulator has moved" no longer holds | STORE-02 |
+| 2026-08-31 | California | SB 1119, SB 867, SB 903 | Passed both houses; on the Governor's desk | DISC-08, AGE-03, AGE-04, MANIP-04, CRISIS-10 |
+| 2026-09 | Apple | Social-media capability declaration | Required to submit any new version or update from September 2026; minimum 13+ rating and a new content descriptor if declared | STORE-01, AGE-02 |
+| 2026-09-23 | Colorado | AG rulemaking on HB 26-1263 and SB 26-189 | Revised draft rules due; final comments 2026-10-26 | CRISIS-05, AGE-04 |
+| 2026-09-30 | California | SB 1119 (Adam's Law), SB 867, SB 903 | Governor's deadline for 2026 bills. SB 1119 deletes Section 22602(c) and adds Chapter 11.6; SB 867 amends the Section 22601 definitions; SB 903 covers mental health professionals and AI | DISC-08, AGE-03, AGE-04, MANIP-04, CRISIS-10, OPS-07 |
+| 2026-10-01 | Connecticut | PA 26-15 | First effective-date tranche (secondary) | CRISIS-07 |
+| 2026-10-01 | Alabama | App Store Accountability Act (HB 161) | Lookback boundary for previously installed apps | AGE-02, STORE-01 |
+| 2026-12-02 | EU | Regulation (EU) 2026/1744, Article 111 transition | Article 50(2) marking deadline for systems placed on the market before 2026-08-02 (see below) | DISC-05 |
+| 2026-12-31 | New York | S9051B / A10379C | Governor's deadline | AGE-04, MANIP-03, CRISIS-07 |
+| 2026-12-31 | United Kingdom | Crime and Policing Act 2026, Section 249 | Progress report due on Section 216A regulations extending Online Safety Act duties to AI services | AGE-06, OPS-04 |
+| 2027-01-01 | Oregon | SB 1546 | Effective (the enrolled bill carries no effective-date section; the date is the Legislative Counsel annotation) | CRISIS-01, CRISIS-04, CRISIS-08, CRISIS-11, CRISIS-12, DISC-07, DISC-08, MANIP-01, MANIP-02, AGE-03, AGE-04 |
+| 2027-01-01 | Washington | HB 2225 | Effective (broadest companion-specific definition; 3-hour all-users cadence, hourly minors) | CRISIS-03, CRISIS-05, CRISIS-07, DISC-01, DISC-02, DISC-07, DISC-08, MANIP-02, AGE-03 |
+| 2027-01-01 | Connecticut | PA 26-15 | AI companion obligations: imminent-violence protocols, hourly minor and 3-hour adult disclosure cadence, private action (cadence and remedy secondary) | CRISIS-07, DISC-08, AGE-03, OPS-07 |
+| 2027-01-01 | Colorado | HB 26-1263 | Effective (crisis-protocol AG reports, age estimation, minor rewards ban, professional-equivalence bar) | CRISIS-05, CRISIS-10, STORE-02, AGE-04, MANIP-01 |
+| 2027-01-01 | Colorado | SB 26-189 | Effective (repealed and re-enacted SB 24-205 as an automated-decision disclosure regime) | DATA-08 |
+| 2027-01-01 | Alabama | App Store Accountability Act (HB 161) | Effective | AGE-02, STORE-01 |
+| 2027-01-01 | Vermont | Act 63 (age-appropriate design code) | Effective; AG rulemaking due on or before this date. No DPIA duty | AGE-04, DATA-08 |
+| 2027-01-01 | California | AB 1043 | Effective (developer duty to request OS-level age-bracket signals) | AGE-01, AGE-02 |
+| 2027-01-01 | California | CPPA ADMT regulations | Compliance date | DATA-03 |
+| 2027-01-01 | California | SB 942 as amended by AB 853 | Large-online-platform provenance duties operative | DISC-05 |
+| 2027-01-01 | Rhode Island | 6-63 (AI Companion Models) | Effective (3-hourly all-users notice, crisis protocol) | DISC-01, DISC-08, CRISIS-01, CRISIS-04 |
+| 2027-01-01 | EU | Digital Services Act | Compliance due for the AI chatbot service designated 2026-08-31 | STORE-02 |
+| 2027-01-01 | California | SB 1119 Section 1 · Pending | If signed: Section 22602(c) deleted on the default rule, six months before the replacement duties | DISC-08, AGE-03, AGE-04 |
+| 2027-01-01 | New York | S9051B / A10379C · Pending | If signed: effective | AGE-04, MANIP-03 |
+| 2027-01-15 | Vermont | AI Advisory Council report | Due | AGE-04 |
+| 2027-03-01 | Vietnam | Law on Artificial Intelligence | Legacy systems must comply | DISC-01, DISC-05 |
+| 2027-04-01 | Maryland | MODPA | The 60-day cure period applies only to violations on or before this date | DATA-08 |
+| 2027-05-06 | Utah | App Store Accountability Act | Effective (private right of action only) | AGE-02, STORE-01 |
+| 2027-07-01 | Georgia | SB 540 | Effective (cadence, all-operator crisis protocol, therapy bar, minor engagement bans, age assurance) | DISC-01, DISC-02, DISC-07, DISC-08, AGE-03, AGE-04, CRISIS-01, CRISIS-04, CRISIS-05, CRISIS-08, CRISIS-10, MANIP-01, MANIP-02, MANIP-03, OPS-07 |
+| 2027-07-01 | Idaho | SB 1297 | Effective (sentience claims, all-users protocol, therapy bar, minor cadence, minor rewards ban) | DISC-02, DISC-07, AGE-03, AGE-04, CRISIS-01, CRISIS-10, MANIP-01, OPS-07 |
+| 2027-07-01 | Nebraska | LB 525 | Effective (dependence, reward schemes, all-users protocol, therapy bar) | DISC-07, MANIP-01, MANIP-03, AGE-04, CRISIS-01, CRISIS-10, OPS-07 |
+| 2027-07-01 | Iowa | SF 2417 | Applicability date (the act itself has been in force since 2026-07-01) | DISC-08, AGE-03, OPS-07 |
+| 2027-07-01 | Louisiana | App Store Accountability Act, Act 185 (HB 977) | Effective (the 2025 act was repealed and re-enacted; it never took effect) | AGE-02, STORE-01 |
 | 2027-07-01 | California | SB 243 | Annual referral reporting begins (see below) | CRISIS-05, STORE-02 |
+| 2027-07-01 | California | AB 1043 | Existing-device compliance deadline | AGE-01, AGE-02 |
+| 2027-07-01 | Utah | AI Policy Act (SB 149 / SB 226) | Sunsets via SB 332 unless extended | DISC-02, DISC-04 |
+| 2027-07-01 | Rhode Island | 6-63 | Annual AG reports begin | CRISIS-05 |
+| 2027-07-01 | California | SB 1119 Chapter 11.6, Sections 21812, 21812.5, 21813 · Pending | If signed: operative (risk assessments, child-safety policy, memory and push defaults, parental controls, reporting) | AGE-04 |
+| 2027-10-01 | Connecticut | PA 26-15 | Synthetic media and automated employment decision tranche (secondary) | OPS-03 |
+| 2028-01-01 | California | SB 942 as amended by AB 853 | Capture-device duties operative | DISC-05 |
+| 2028-04-01 | California | CPPA regulations | Risk-assessment attestation due; cybersecurity audits begin for the largest businesses | DATA-03 |
+| 2028-12-31 | Oregon | SB 1546 | First substantive annual report (a website posting for calendar 2027) | CRISIS-05 |
 
 ## Transitional Windows
 
 The duty is already live; the cheap compliance path expires. These drop off a naive "upcoming effective dates" view, so track the close date as a first-class deadline.
 
-- **EU AI Act Article 50(2), machine-readable marking.** Live 2026-08-02. For systems already on the market before that date, a transitional window stays open until **2026-12-02**. After it closes, synthetic audio and video must carry detectable, multi-layer marking. Card: DISC-05.
+- **EU AI Act Article 50(2), machine-readable marking.** Live 2026-08-02. For systems placed on the market before that date, Regulation (EU) 2026/1744 (Article 111) keeps a transitional window open until **2026-12-02**. After it closes, synthetic audio, image, video and text must carry detectable marking. Card: DISC-05.
+- **South Korea AI Framework Act.** The duties bind from 2026-01-22; MSIT's grace period suspends fines and fact-finding for at least a year, with investigation reserved for fatal accidents or serious human-rights harm, and a further extension left open. Cards: DISC-04, DISC-05.
+- **Maryland MODPA cure period.** A 60-day cure applies only to violations on or before **2027-04-01**. Card: DATA-08.
+- **Texas SB 2420.** Enjoined from 2025-12-23 until the Fifth Circuit's stay on 2026-05-28; a merits ruling for the challengers would reinstate the injunction. Cards: AGE-02, STORE-01.
 
 ## Recurring Reports
 
@@ -75,9 +150,13 @@ Each has two dates. The due date is when the gap becomes visible; the period-sta
 | Report | Period Starts | First Due | Card |
 |---|---|---|---|
 | California SB 243 crisis-referral counts to the Office of Suicide Prevention | before the due date (build the counter early) | 2027-07-01 | CRISIS-05, STORE-02 |
-| Washington, Oregon, Rhode Island annual crisis-referral reporting | before 2027 effective date | 2027+ | CRISIS-05, STORE-02 |
-| Colorado HB 26-1263 attorney-general protocol reports | 2027-01-01 | per AG rule | CRISIS-05 |
-| Maryland Kids Code DPIAs | 2026-04-01 | recurring review | DATA-08 |
+| Oregon annual report, posted on the operator's website | 2027-01-01 | 2028-12-31 (for calendar 2027) | CRISIS-05, CRISIS-04 |
+| Washington annual crisis-referral reporting | before the 2027-01-01 effective date | 2027+ | CRISIS-05, STORE-02 |
+| Rhode Island annual reports to the AG | 2027-01-01 | 2027-07-01 | CRISIS-05 |
+| Georgia annual publication of aggregate crisis-referral counts | 2027-07-01 | 2028 | CRISIS-05, STORE-02 |
+| Colorado HB 26-1263 attorney-general protocol reports | 2027-01-01 | per the rulemaking now open (draft 2026-08-11) | CRISIS-05 |
+| China algorithm filing | at launch (Article 26) | annual verification | OPS-04 |
+| Maryland Kids Code DPIAs | 2026-04-01 (or at launch for products first offered after that date) | recurring review | DATA-08 |
 | Connecticut minor-profiling impact assessments | 2026-08-01 | recurring | DATA-08, MANIP-01 |
 
 The lesson lives in CRISIS-05: build the identifier-free counting substrate before the effective date, not before the due date.
@@ -87,22 +166,38 @@ The lesson lives in CRISIS-05: build the identifier-free counting substrate befo
 The items that are not dates yet. Run it monthly by default, tighter in the run-up to a wave. Staleness threshold 40 days (OPS-03).
 
 **Bills passed but unsigned.** One signature from an effective date.
-- New York S9051B (Kids Chatbot Safety Act): passed both chambers, governor deadline 2026-12-31.
+- **California SB 1119 ("Adam's Law"): passed both houses 2026-08-31, Governor's deadline 2026-09-30.** Deletes Section 22602(c), the known-minor disclosure, 3-hour break reminder and sexual-content measures under DISC-08, AGE-03 and AGE-04, with no delayed operative date (2027-01-01 on the default rule), and adds a new Chapter 11.6 whose dated sections turn on 2027-07-01. A signature rewrites three cards and this calendar.
+- California SB 867 (amends the Section 22601 definitions every SB 243 scope test rests on) and SB 903 (mental health professionals and AI, the CRISIS-10 cluster): both passed both houses 2026-08-31, same deadline.
+- California SB 1000 and AB 2713 (both move the AI Transparency Act, SB 942): enrolled 2026-09-02.
+- New York S9051B / A10379C (Kids Chatbot Safety Act): passed both chambers, delivered to the Governor, deadline 2026-12-31. Would take effect 2027-01-01.
+- Hawaii SB 3001: passed, awaiting signature. Not yet read; no belief about its content should enter the deck.
 
 **Pending, earlier stage.**
-- United States GUARD Act, KIDS Act (SAFE Bots title): federal minor-protection duties.
-- United States NO FAKES Act: would federalize digital-replica rights (OPS-05).
-- United Kingdom: Online Safety Act extension to chatbots, expected within roughly a year, penalties up to 10% of worldwide revenue once in scope.
+- United States GUARD Act (S.3062, reported 2026-05-11, Senate Calendar No. 406) and KIDS Act (H.R.7757, House-passed 2026-06-29, SAFE Bots title, in Senate Commerce): federal minor-protection duties. Both carry savings clauses for state law.
+- United States NO FAKES Act (S.4591, reported 2026-06-24): would federalize digital-replica rights with affirmative preemption of state voice and likeness law (OPS-05).
+- United States federal App Store Accountability Act (S.1586 / H.R.3149): would preempt state provisions broadly.
+- United States federal preemption chain under Executive Order 14365: whether Commerce published the Section 4 list of "onerous" state laws, whether NTIA issued the BEAD notice, whether the FCC opened a docket. The FTC's AI-accuracy policy statement is still proposed. A companion-chatbot statute named on the Commerce list changes its rows immediately.
+- United Kingdom: Section 216A regulations extending Online Safety Act duties to AI services, to be laid before end 2026 and in force spring 2027; progress report due 2026-12-31.
+- European Union Digital Fairness Act (indicative Q4 2026, not tabled) and the data half of the Digital Omnibus (COM(2025) 837, tabled, no adoption, so GDPR is unchanged).
+- New Zealand Online Safety (Minimum Age and Child Safety Risk Assessment) Bill, introduced 2026-08-24; names companion apps by product.
+- Thailand ETDA draft AI Act, consultation closed 2026-08-14, not before Parliament.
+- Rulemaking dockets: Colorado AG (HB 26-1263 and SB 26-189, revised rules 2026-09-23, final comments 2026-10-26); Alabama AG (HB 161); Vermont AG (Act 63, two rule sets due on or before 2027-01-01); China's 2026 清朗 campaigns and the Internet Information Services Measures revision (second consultation closed 2026-08-02).
 
 **Contested enforcement and rulemaking.** Stays, injunctions, and remands turn live duties off and back on; an enjoined statute can revive with its original date. Enabling acts delegate operative detail to regulators; the rulemaking docket says when the real requirements arrive. Route the litigation-reading questions through the single counsel engagement (OPS-01).
+- Texas SB 2420: Fifth Circuit merits appeal pending (CCIA v. Paxton); a ruling for the challengers reinstates the injunction.
+- Maryland Kids Code: NetChoice v. Brown (D. Md.), motion to dismiss denied 2025-11-24, Commerce Clause claim added 2026-07-07, Count V attacks the DPIA mandate; nothing enjoined.
+- Vermont: NetChoice v. Vermont could not be verified at the last pass (both primary routes returned 403); do not record "no injunction" for Vermont.
+- Colorado: xAI v. Weiser (D. Colo.) enjoined CAIA enforcement 2026-04-27 with DOJ intervening; SB 26-189 replaced the act.
+- Connecticut AG: active investigations into children's safety across chat bots disclosed 2026-02-05; 2026-07-02 release names platforms.
+- Ofcom: open investigations into an AI character-companion service on age assurance and into a large platform over sexual deepfakes (secondary).
 
-**Louisiana date, resolved.** Louisiana's app-store act circulated with both 2026 and 2027 dates in trackers; the enacted HB 977 settled it at 2027-07-01, deliberately delaying the original 2026-07-01 effective date.
+**Louisiana date, resolved.** Louisiana's app-store act circulated with both 2026 and 2027 dates in trackers; Act 185 (HB 977, signed 2026-05-15) repealed and re-enacted the 2025 act, which never took effect, and settled the date at 2027-07-01.
 
 ## How The Calendar Orders Your Queue
 
 Three sequencing rules fall out of the dates (OPS-03):
 
-1. **Live private-right-of-action duties first.** California SB 243, New Hampshire HB 143, and the tort exposure carry per-violation damages that scale with your install base from day one.
+1. **Live private-right-of-action duties first.** California SB 243 and the tort exposure carry per-violation damages that scale with your install base from day one. New Hampshire HB 143 is live on the same timeline, but RSA 507:8-k, II gives the attorney general the sole right of action after a 90-day cure period, so it sequences by regulator risk instead.
 2. **Cheapest live duties next.** A page of copy that closes a live duty outranks a quarter-long build against a 2027 date. Cost-to-close divided by liveness beats severity alone.
 3. **One build, many statutes.** When several statutes regulate the same behavior at different strictness, build the strictest version once and parameterize the difference (the disclosure cadence, the usage threshold, the age cutoff). The clustered dates show you the group.
 
