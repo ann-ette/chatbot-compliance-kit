@@ -1,8 +1,8 @@
 # DISC-06: Onboarding And Purchase-Flow Disclosure
 
 **Duty:** an AI-nature disclosure sits on the surfaces every user crosses before their first conversation and before any purchase.
-**Applies when:** your app holds AI conversations with consumers and is available where a first-interaction or consumer-transaction disclosure duty runs: Maine, California, or the EU. A worldwide store listing means all three.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your app holds AI conversations with consumers and is available where a first-interaction or consumer-transaction disclosure duty runs: Maine, California, or the EU, and from 2026-10-01 Connecticut for a paid AI subscription. A worldwide store listing means the first three.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -11,6 +11,7 @@
 | Maine (US) | LD 1727, 10 MRSA Section 1500-DD | Live | Late September 2025 (see DISC-01 on the date: the 2025-09-16 figure rests on an adjournment date the session overran, and 2025-09-24 is the likelier date at medium confidence) | Clear and conspicuous AI disclosure in consumer transactions where use may mislead a reasonable consumer into believing they are engaging with a human. A paid subscription or in-app purchase is squarely inside that lens. | Maine Unfair Trade Practices Act |
 | California (US) | SB 243, Bus. & Prof. Code Section 22602(a) | Live | 2026-01-01 | Disclosure wherever a reasonable person interacting with the chatbot could be misled into believing they are talking with a human. A continuous standard; the first-touch surfaces carry part of it. | Private right of action: greater of actual damages or $1,000 per violation, plus fees |
 | EU | AI Act, Article 50(1) and 50(5) | Live | 2026-08-02 | Users informed they are interacting with an AI system, provided clearly at the first interaction or exposure. Extraterritorial: a worldwide store listing places the system on the EU market. | Up to EUR 15M or 3% of worldwide turnover (SMEs: the lower of the two) |
+| Connecticut (US) | PA 26-15 (Substitute SB 5), Section 1 | Enacted | 2026-10-01 | A subscription-based provider of AI technology to a Connecticut resident may not enter into or renew a subscription, or collect any fee for one, until it has given a written notice of the key terms and the consumer has given written notice of acceptance. The notice covers any quantitative or qualitative limits the provider may impose, including in response to the consumer's conduct, and whether it may limit, eliminate or reduce functionality; at renewal, any new or modified limits or discretion | Unfair or deceptive trade practice, enforced solely by the Attorney General; Section 42-110g disapplied; no private right of action |
 
 ## Am I In Scope?
 
@@ -18,6 +19,7 @@
 - Could a reasonable person interacting with your app believe a human is on the other side? The more finished the persona, the stronger the yes: a named coach with a warm voice, a fictional companion with a face, a branded agent that says "I", a historical tutor rendered on video. Section 22602(a) turns on what that person could believe, and it reads the whole experience, including the screens before the first message.
 - Can EU users install your app? Article 50(1) wants users informed at the first interaction; Article 50(5) wants that information clear at first exposure. Both point at the earliest surface a user sees, which is onboarding.
 - The duty follows the transaction wherever it happens: an in-app purchase sheet, a web checkout you deep-link to, a promo or gift redemption flow. If money moves, Maine's lens is on the flow that moves it.
+- Do you sell a paid AI subscription to Connecticut residents? From 2026-10-01 the purchase flow also carries a key-terms notice and a written acceptance, before the first charge and again at each renewal.
 - If you contest companion-chatbot scope under the California statute, this duty still deserves attention: it costs two sentences and no state, which makes it one of the cheapest live duties to close while the scope question stays open.
 
 ## What Passing Looks Like
@@ -82,7 +84,7 @@ Rollback is trivial by design: the build is additive display copy plus tests. Re
 - Byte-consistency and walkthrough results per release.
 - The wording decision: what was chosen, who made the call, when, and the counsel input if there was any.
 - The existing-user coverage decision, written down as deliberate.
-- A surface ledger across the three statutes: which surface satisfies which duty, which are live, which remain owed. Never report the duty closed on a partial.
+- A surface ledger across the four statutes: which surface satisfies which duty, which are live, which remain owed. Never report the duty closed on a partial.
 
 ## Related Cards
 

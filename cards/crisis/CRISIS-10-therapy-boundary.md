@@ -2,7 +2,7 @@
 
 **Duty:** stay outside the AI-therapy statutes by enforcing, in code, that your chatbot never diagnoses, never treats, and never accepts a therapist role.
 **Applies when:** your app accepts free-form user input and is available in US states with AI-therapy statutes. These laws attach to what your system does in a conversation, whatever category you filed under.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -13,6 +13,7 @@
 | Nevada | AB 406 | Live | 2025-07-01 | Bars an AI system "specifically programmed" to provide the practice of professional mental or behavioral health care. That is a design gate: Nevada attaches by what you built, on top of what the system says | State civil penalties |
 | Vermont | Act 156 of 2026 (H.816) | Live | 2026-06-17, on passage | Covers "provide, advertise, or otherwise offer" mental health services including through AI, with a safe harbor for HIPAA-compliant tools reviewed by a mental health professional | Private right of action through the Vermont Consumer Protection Act |
 | Tennessee | SB 1580 | Live | 2026-07-01 | No representing "to the public" that the system can act as a mental-health professional. The statute reaches advertising and public representation; reading it onto in-persona statements is this deck's conservative interpretation, labelled as such | $5,000 per violation plus consumer-protection remedies; private right of action |
+| Hawaii | SB 3001 CD1 (Act 248), new section in HRS chapter 481B, subsection (c)(3) | Live | 2026-07-14, on approval | An operator may not cause or program an AI companion to make any representation that it is designed to provide professional mental or behavioral health care. Applies to every user of a system meeting the conjunctive three-prong "AI companion" test | Unfair or deceptive practice under HRS 480-2; express bar on any private right of action |
 | California | AB 489 (Stats. 2025, Ch. 615) | Live | 2026-01-01 on the default rule; the bill states no effective date | Extends healing-arts title and licensure protections to AI output; each licensure-implying term is a separate board violation | Per-term healing-arts board enforcement |
 | Utah | HB 452 (mental-health chatbots), Utah Code Chapter 13-72a | Live | In force | Duties attach only if your product drifts into mental-health scope; its safe harbor expressly permits acknowledging distress and recommending a licensed professional. It sits in its own chapter, so the 2027-07-01 sunset of the AI Policy Act (Chapter 13-72, via SB 332) does not reach it. **Confidence: the safe-harbor wording and the penalty figure were not read from the chaptered text** | Division of Consumer Protection, $2,500 per violation |
 | Georgia | SB 540, O.C.G.A. Section 39-5-6(h) | Enacted | 2027-07-01 | A therapy-representation ban | AG civil action, up to $10,000 per knowing violation; no private right of action |

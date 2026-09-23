@@ -1,8 +1,8 @@
 # CRISIS-01: Deterministic Crisis-Referral Delivery
 
 **Duty:** when your app detects a crisis, the referral must reach the user through a path your code owns, never as a suggestion the model may ignore.
-**Applies when:** your app holds open-ended conversations in which a user could disclose self-harm or suicidal ideation, and it is installable in any state with a companion-chatbot law. New York and California are live today; a 2027 wave follows.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your app holds open-ended conversations in which a user could disclose self-harm or suicidal ideation, and it is installable in any state with a companion-chatbot law. New York, California and Hawaii are live today; a 2027 wave follows.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|---|
 | New York | GBL Art. 47 (Section 1701) | Live | 2025-11-05 | A protocol taking "reasonable efforts" to detect and address suicidal ideation or expressions of self-harm, as a condition of operating an AI companion at all; a referral the user never receives is a weak showing of reasonable efforts | AG enforcement, up to $15,000 per day |
 | California | SB 243 (Sections 22602(b) and 22603) | Live | 2026-01-01 | Maintain and publish a crisis protocol; refer users showing suicidal ideation to crisis services; annual referral reporting to the Office of Suicide Prevention begins 2027-07-01 | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| Hawaii | SB 3001 CD1 (Act 248), new section in HRS chapter 481B, subsection (c) | Live | 2026-07-14, on approval | For every user: a protocol for prompts about suicidal ideation or self-harm that makes reasonable efforts to refer the user to crisis services such as a suicide hotline or crisis text line; evidence-based methods for measuring suicidal ideation and the risk of self-harm; reasonable measures against claiming to be human while a user seeks crisis help. Scope is a conjunctive three-prong "AI companion" test (retains prior-session information and preferences, asks unprompted emotion-based questions, sustains dialogue on personal matters), and "user" means a person who has or generates an account or profile | Unfair or deceptive practice under HRS 480-2; express bar on any private right of action |
 | Oregon | SB 1546 Section 1(3) | Enacted | 2027-01-01 | Referral must include 988, contact information and a hyperlink. A youth line referral for users under 25 is a permitted alternative, never a required third element. | Private right of action, $1,000 per violation |
 | Washington | HB 2225 Section 5 | Enacted | 2027-01-01 | An in-app crisis protocol surface, engineered at the system level, with website and in-app publication | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
 | Georgia | SB 540, O.C.G.A. Section 39-5-6(f) | Enacted | 2027-07-01 | A mandatory crisis protocol for all operators: identification of severe harm and eating-disorder related self-harm, referral including the 988 Lifeline, measures against normalizing content, escalation procedures | AG civil action, up to $10,000 per knowing violation, each day a separate violation for each user affected; no private right of action |
@@ -24,7 +25,7 @@ International note: the referral-through-code duty is no longer a United States-
 
 - Can a user hold a sustained, open-ended conversation with your app? Companion definitions turn on this, whatever your app is about.
 - Could that conversation elicit a disclosure of distress or self-harm intent, even though your product is not a mental-health product?
-- Is the app installable in New York or California, or in any 2027 state?
+- Is the app installable in New York, California or Hawaii, or in any 2027 state?
 - Do you already run any crisis detection? Once you detect, the delivery duty attaches in full. The tort complaints target apps that detected and did not deliver.
 
 ## What Passing Looks Like

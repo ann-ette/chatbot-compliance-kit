@@ -1,8 +1,8 @@
 # DISC-01: AI-Nature Disclosure Cadence
 
 **Duty:** tell each user, at the start of interaction and on a defensible recurring cadence, that they are talking to an AI and not a human.
-**Applies when:** your app offers a persona-style chatbot that users return to, and it is installable in New York, California, or Maine, or listed worldwide (a worldwide store listing places it on the EU market).
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Applies when:** your app offers a persona-style chatbot that users return to, and it is installable in New York, California, Maine or Hawaii, or listed worldwide (a worldwide store listing places it on the EU market).
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -11,20 +11,21 @@
 | New York | GBL Art. 47 Section 1702 | Live | 2025-11-05 | "A clear and conspicuous notification" at the beginning of an AI companion interaction, stating "either verbally or in writing that the user is not communicating with a human", "which need not exceed once per day", plus a separate re-disclosure every 3 hours of continuing interaction. No wording, capitalization or type size is prescribed. Applies to all users, adults included. | AG enforcement, up to $15,000 per day |
 | California | SB 243 Section 22602(a) | Live | 2026-01-01 | Disclosure wherever a reasonable person could be misled into believing they are talking to a human. A continuous standard with no per-session timer. | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
 | Maine | LD 1727, codified at 10 MRSA Section 1500-DD (reallocated from 1500-Y) | Live | Late September 2025. PL 2025 c. 294 has no stated effective date and no emergency preamble, so the 90-day rule runs from the First Special Session's sine die adjournment on 2025-06-25 and lands around 2025-09-24; the 2025-09-16 date in circulation assumes a June 18 adjournment the session overran. **Confidence: high on the discrepancy, medium on 2025-09-24** | Clear and conspicuous AI disclosure, conditional on use "in a manner that may mislead or deceive a reasonable consumer into believing that the consumer is engaging with a human being". No prescribed cadence. | Maine UTPA |
+| Hawaii | SB 3001 CD1 (Act 248), new section of HRS chapter 481B | Live | 2026-07-14, effective on approval | A clear and conspicuous notice that the AI companion is artificial intelligence and not human, wherever a reasonable person would believe they are interacting with a human. For all users, with no cadence; known minors add a persistent disclaimer or a session-start notice plus an hourly reminder (DISC-08). "AI companion" is a conjunctive three-part test (retains prior-session information and preferences, asks unprompted emotion-based questions, sustains dialogue on personal matters), and "user" means a person who has or generates an account or profile | Unfair or deceptive practice under HRS 480-2; express bar on a private right of action |
 | European Union | AI Act Art. 50(1) | Live | 2026-08-02 | Users informed they are interacting with an AI system. Design-level duty, no cadence; satisfied by labeling unless obvious from context. The paragraph binds the provider. | Up to EUR 15M or 3% of worldwide turnover (SME: the lower) |
 | Georgia | SB 540, O.C.G.A. Section 39-5-6(b) | Enacted | 2027-07-01 | Disclosure at the start of each session and at least every 3 hours for all users; hourly for known minors or minor-directed chatbots (DISC-08) | AG civil action, up to $10,000 per knowing violation; no private right of action |
 | Washington | HB 2225 Section 3(2)(b) | Enacted | 2027-01-01 | A 3-hour all-users baseline, with an hourly minor cadence in Section 4(2) | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
 | Vietnam | Law on Artificial Intelligence, No. 134/2025/QH15 | Live | 2026-03-01; legacy systems by 2027-03-01 | Users must be notified when interacting with an AI system. Design-level, no cadence | Penalties not read at last verification |
 | China | Order No. 21, 人工智能拟人化互动服务管理暂行办法, Article 18 | Live | 2026-07-15 | A dual duty: label AI-generated content and indicate that the user is interacting with AI | Warning, ordered correction, suspension order; fines RMB 10,000 to 200,000 |
 
-Runway: Rhode Island's AI-companion law (6-63) adds a 3-hourly notice for all users from 2027-01-01. Substitute A stripped the prescribed 16-point wording that the introduced bill carried, so the enacted duty is a plain clear-and-conspicuous standard. Connecticut's PA 26-15 adds hourly for minors and 3-hourly for adults from 2027-01-01 (secondary-sourced), Washington adds an hourly cadence for minors and Iowa a 3-hourly one (see AGE-03). Build the clock parameterized now and the 2027 wave is a config change.
+Runway: Rhode Island's AI-companion law (6-63) adds a 3-hourly notice for all users from 2027-01-01. Substitute A stripped the prescribed 16-point wording that the introduced bill carried, so the enacted duty is a plain clear-and-conspicuous standard. Connecticut's PA 26-15 Section 5(b) adds hourly for minors and 3-hourly for adults from 2027-01-01, Washington adds an hourly cadence for minors and Iowa a 3-hourly one (see AGE-03). Build the clock parameterized now and the 2027 wave is a config change.
 
 ## Am I In Scope?
 
 - Does your app present a persistent persona that converses like a person, in text or voice? Companion-chatbot statutes attach to sustained human-like interaction, not one-shot utility bots.
 - Could a reasonable user, at any point in a session, mistake the output for a human? Photoreal avatars and natural voice raise the realism bar and with it the disclosure burden.
 - Do users come back? A returning user who last heard "I am an AI" weeks ago is exactly the case this duty exists for.
-- Are you reachable from New York, California, or Maine, or listed in EU storefronts?
+- Are you reachable from New York, California, Maine or Hawaii, or listed in EU storefronts?
 - Do not scope this to minors. The NY and RI cadence duties apply to all users.
 
 ## What Passing Looks Like
@@ -87,7 +88,7 @@ The load-bearing test first: a post-deploy live session against production-shape
 ## Operability
 
 - No-redeploy kill switch on the server flag: off reverts to first-meeting-only disclosure while you debug; a force-on mode (disclose every session) is a useful over-compliance lever during an inquiry.
-- The cadence threshold is config, not code: 3 hours today, 1-hour readiness for the 2027 minor cadences (AGE-03 rides the same clock).
+- The cadence threshold is config, not code: 3 hours today, plus a 1-hour minor setting that Hawaii requires now (unless a persistent disclaimer is shown) and the 2027 minor cadences also use (AGE-03 rides the same clock).
 - Staged rollout: ship the marker column first as nullable with no backfill. Null reads as never disclosed, which correctly discloses on the user's next session. Nullable-no-default also means no table-lock risk on large user tables.
 
 ## Evidence To Keep

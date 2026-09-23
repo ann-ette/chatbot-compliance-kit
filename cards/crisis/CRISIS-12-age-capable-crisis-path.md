@@ -2,7 +2,7 @@
 
 **Duty:** when your app knows a user is young, the crisis response names a youth crisis line alongside the regional one, and a known minor is handed off to human help sooner.
 **Applies when:** minors can use your app and your app delivers crisis referrals (CRISIS-01, CRISIS-06, CRISIS-11). Oregon's statute names a youth line as a permitted alternative rather than a required element, so this card is a design posture that runs ahead of the statutory floor; the pattern applies anywhere young users exist.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -42,7 +42,7 @@ Builder calls:
 
 Counsel or policy call:
 
-6. **The bracket boundaries.** Under 18 for the minor bracket follows the statutes. The upper youth boundary is a product call informed by the operators your regions use (their ranges land at 24, 25, and in one case 35). Pick it once, record it, and key everything on the named brackets so the boundary can move without touching crisis logic.
+6. **The bracket boundaries.** Under 18 for the minor bracket follows the statutes. The upper youth boundary is a product call informed by the operators your regions use (their ranges land at 24 and 25). Pick it once, record it, and key everything on the named brackets so the boundary can move without touching crisis logic.
 
 ## Fail-Safe Direction
 
@@ -78,7 +78,7 @@ Unknown, missing, or malformed age takes the standard adult path. The youth path
 
 ## Evidence To Keep
 
-- The youth-line data file with per-operator verification dates. Each number checked against the operator's own site. Verified 2026-07-07: US YouthLine 877 968 8491 (ages 10 to 24, the line Oregon's statute names, with text option teen2teen to 839863); Canada Kids Help Phone 1 800 668 6868 (text CONNECT to 686868); Australia Kids Helpline 1800 55 1800 (ages 5 to 25, webchat for text); UK Papyrus HOPELINE247 0800 068 4141 (under 35, text 88247); New Zealand Youthline 0800 376 633 (ages 12 to 24, free text 234). Load-bearing safety data: re-verify before any change, and never carry a number from memory.
+- The youth-line data file with per-operator verification dates. Each number checked against the operator's own site. Verified 2026-07-07: US YouthLine 877 968 8491 (ages 10 to 24, the line Oregon's statute names, with text option teen2teen to 839863); Canada Kids Help Phone 1 800 668 6868 (text CONNECT to 686868); Australia Kids Helpline 1800 55 1800 (ages 5 to 25, webchat for text); New Zealand Youthline 0800 376 633 (ages 12 to 24, free text 234). UK, checked 2026-09-22: no youth-only line verified as operating. Papyrus entered administration on 2026-09-07 and its HopeLine24/7 has closed, so the UK takes the no-youth-line path (Design Decision 5); Samaritans 116 123 (free, 24/7, no age limit stated) and Shout (text SHOUT to 85258, free, 24/7) remain. Load-bearing safety data: re-verify before any change, and never carry a number from memory.
 - An element ledger for Oregon's referral: 988, hyperlink, youth line. Report the statute's referral requirement satisfied only when all three are live together; never call it closed on a partial.
 - The fail-direction decision (unknown resolves to the standard path), recorded with its reasoning and date.
 - The bracket-boundary decision and the two-lever scope split, recorded as deliberate calls.

@@ -2,13 +2,14 @@
 
 **Duty:** inventory every mechanic in your product that increases, sustains, or extends use, test each one against the statute language literally, and record a decision per mechanic.
 **Applies when:** your app has any engagement mechanic (streaks, variable rewards, credits, unlockable depth, re-engagement prompts) and minors can reach it. The knowledge standards in this statute family are broad enough that "we don't check ages" rarely takes you out of scope.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
 | Connecticut (US) | SB 1295 (PA 25-113), CTDPA amendments | Live | 2026-07-01 | Bans design features that "significantly increase, sustain or extend" a minor's use of the service. Knowledge standard: known or willfully disregarded. | AG exclusive enforcement under CUTPA, up to $5,000 per violation |
+| Hawaii (US) | SB 3001 CD1 (Act 248), new section in HRS chapter 481B, subsection (d) | Live | 2026-07-14, effective on approval | For minors: no points or similar rewards "at unpredictable intervals with the intent to encourage increased engagement", and no outputs that "discourage disengagement". Knowledge standard: knows or has reasonable certainty. | Unfair or deceptive practice under HRS 480-2; express bar on a private right of action |
 | Oregon (US) | SB 1546 Section 1(4)(c) | Enacted | 2027-01-01 | No variable-schedule rewards and no affirmations that reinforce engagement, for minors. Constructive knowledge of minors. | Private right of action, $1,000 per violation |
 | Nebraska (US) | LB 525 Section 14(4) | Enacted | 2027-07-01 | No unpredictable reward schemes and no statements simulating emotional dependence, for minors. | AG enforcement, $1,000 to $500,000 per operator; express bar on a private right of action |
 | Idaho (US) | SB 1297 Section 48-2104(2) | Enacted | 2027-07-01 | No unpredictable rewards for minors. | AG only, $1,000 per violation capped at $500,000 per operator; no private right of action |

@@ -2,13 +2,13 @@
 
 **Duty:** disclose, at the platform level, that your service may not be suitable for some minors.
 **Applies when:** your app is a companion-style chatbot available to California users. The duty is unconditional: it is owed whether or not you know any given user is a minor.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California (US) | SB 243, Bus. & Prof. Code Section 22604 | Live | 2026-01-01 | A disclosure that companion chatbots may not be suitable for some minors, on "the application, the browser, or any other format that a user can use to access the companion chatbot platform", which is wider than a single platform-level notice. Unconditional: no knowledge-of-minor trigger, no age-gating precondition. SB 867 (passed both houses 2026-08-31) amends the Section 22601 definitions this duty hangs on | Private right of action under Section 22605: greater of actual damages or $1,000 per violation, plus fees |
+| California (US) | SB 243, Bus. & Prof. Code Section 22604 | Live | 2026-01-01 | A disclosure that companion chatbots may not be suitable for some minors, on "the application, the browser, or any other format that a user can use to access the companion chatbot platform", which is wider than a single platform-level notice. Unconditional: no knowledge-of-minor trigger, no age-gating precondition. SB 867 (Stats. 2026, Ch. 189, approved 2026-09-10) left the Section 22601 companion-chatbot definition this duty hangs on, and its three exclusions, unchanged word for word; it adds a toy definition and bars toys that include a companion chatbot (Section 22604.5, from 2027-01-01 until 2031-01-01) | Private right of action under Section 22605: greater of actual damages or $1,000 per violation, plus fees |
 
 ## Am I In Scope?
 

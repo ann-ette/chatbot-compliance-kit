@@ -2,7 +2,7 @@
 
 **Duty:** every crisis referral your app issues must produce a durable, queryable record at the moment of detection, so the annual counts the reporting laws require are one query and survive messy session endings.
 **Applies when:** your app detects crisis language and issues referrals (the crisis-protocol duties already require both) and is distributed in California or any of the 2027 reporting states.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
@@ -14,6 +14,7 @@
 | Colorado | HB 26-1263 | Enacted | 2027-01-01 | Crisis-protocol reports to the attorney general, in a shape the joint AG rulemaking now sets (draft rules 2026-08-11, revised rules 2026-09-23, final comments 2026-10-26) | AG enforcement |
 | Georgia | SB 540, O.C.G.A. Section 39-5-6(g) | Enacted | 2027-07-01 | Annual publication of aggregate crisis-referral counts alongside the published protocol | AG civil action, up to $10,000 per knowing violation; no private right of action |
 | Rhode Island | Chapter 6-63 (P.L. 2026 ch. 375 and 376) | Enacted | 2027-01-01; annual AG reports from 2027-07-01 | Annual reports to the AG, who publishes aggregated data | AG only, civil penalties up to $15,000 per day |
+| Hawaii | SB 3001 CD1 (Act 248), new section in HRS chapter 481B, subsection (e) | Live | 2026-07-14; annual reports from 2028-01-01 | Annual report to the Department of Health Behavioral Health Administration of the number of crisis intervention referrals issued in the preceding calendar year, plus the detection and response protocols, with no identifiers or personal information about users. The first report counts referrals issued in 2027 | Unfair or deceptive practice under HRS 480-2; express bar on any private right of action |
 | US courts | Tort standard (Garcia v. Character Technologies, settled 2026-01-07; Raine v. OpenAI, live) | Live | Now | A timestamped record of what the system detected and what it did next is the evidence a failure-to-act claim attacks or is defended with | Wrongful-death and strict-liability exposure; the First Amendment defense did not end Garcia at the pleading stage |
 
 International note: reporting duties of this shape are still United States statute. China's Order No. 21 carries an affirmative crisis protocol (CRISIS-01) and an algorithm filing with annual verification, and Australia reaches the space through capability codes. See CRISIS-01's international note and CRISIS-03.

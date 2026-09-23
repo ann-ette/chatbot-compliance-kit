@@ -2,13 +2,13 @@
 
 **Duty:** maintain a crisis protocol and publish its details on your website, where anyone can read it in a browser.
 **Applies when:** your app is a companion chatbot (sustained, human-like, relationship-capable conversation) available to users in California, with more states attaching in 2027.
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243 Section 22602(b) | Live | 2026-01-01 | Maintain a crisis protocol and publish its details on the operator's website. The "evidence-based methods for measuring suicidal ideation" phrase sits in Section 22603(d), the reporting section whose duty begins 2027-07-01, so it ties to the annual report and this live protocol duty carries no such phrase (see CRISIS-09) | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| California | SB 243 Section 22602(b) | Live | 2026-01-01 | Maintain a crisis protocol and publish its details on the operator's website. The "evidence-based methods for measuring suicidal ideation" duty sits in Section 22603(d), which carries no date of its own and has applied since 2026-01-01; only the Section 22603(a) annual report waits for 2027-07-01, and that first report counts referrals issued in calendar 2026 (see CRISIS-09) | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
 | New York | GBL Art. 47 Section 1701 | Live | 2025-11-05 | A protocol taking "reasonable efforts" to detect and address suicidal ideation or expressions of self-harm is a condition of operating at all | AG enforcement, up to $15,000 per day |
 | Oregon | SB 1546 Section 1(3)(c) | Enacted | 2027-01-01 | Publish the protocol on the operator's website (website only; in-app is Washington's duty). Referral content includes 988, contact information and a hyperlink, with a youth line for users the operator identifies as under 25 as a permitted alternative. The annual report is a website posting by December 31 for the preceding calendar year, so the first substantive one is 2028-12-31 for 2027 | Private right of action, $1,000 per violation |
 | Washington | HB 2225 Section 5(3) | Enacted | 2027-01-01 | Publish on the website and in-app | Consumer Protection Act; treble damages discretionary, capped at $25,000 |
@@ -51,7 +51,7 @@ Builder calls:
 
 Counsel calls:
 
-- **The evidence-based measurement element.** California Section 22602 requires the protocol to address "evidence-based methods for measuring suicidal ideation." Confirm whether describing an ongoing testing method satisfies the live standard, or whether the evaluation must actually have been run and recorded first. See CRISIS-09; do not describe a method you do not run.
+- **The evidence-based measurement element.** California Section 22603(d) says an operator "shall use evidence-based methods for measuring suicidal ideation", a duty with no date of its own, in force since 2026-01-01. Confirm whether describing an ongoing testing method satisfies the live standard, or whether the evaluation must actually have been run and recorded first. See CRISIS-09; do not describe a method you do not run.
 - **Sequencing against delivery fixes.** If your in-conversation referral delivery is unreliable, decide with counsel whether to publish now (the publication duty is live and unmet every day it is not) or gate on the delivery fix landing. Either way the copy must describe the protocol, never guarantee delivery.
 
 ## Fail-Safe Direction
@@ -92,7 +92,7 @@ This control fails toward under-claiming. When you cannot verify that a sentence
 - The dated claim-by-claim accuracy table for every published revision: who verified, against which build.
 - A dated archive or screenshot of each published version. The duty is live with a per-violation penalty, so the publication date itself is evidence.
 - A change log tying each page revision to the safety-layer change that prompted it.
-- Element tracking for the California statute: maintenance of the protocol, publication of its details, and the evidence-based measurement element are separate obligations. Track each; never call the statute closed on a partial.
+- Element tracking for the California statute: maintenance of the protocol and publication of its details (Section 22602(b)) and the evidence-based measurement element (Section 22603(d)), all in force since 2026-01-01, are separate obligations. Track each; never call the statute closed on a partial.
 
 ## Related Cards
 

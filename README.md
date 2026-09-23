@@ -2,7 +2,7 @@
 
 A builder's map from the chatbot statutes to the code. One legal duty per card: what it requires, what passing looks like, the ambiguities resolved with a defensible default, the traps that are not in the statute, and the tests that prove you built it.
 
-> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-09-05, against a twelve-cluster primary-source pass compiled 2026-09-03. Rows carrying a confidence note rest on secondary sources because the primary host refused automated retrieval, or on text the pass did not read; they are named as such on the card.
+> **Verify before relying.** These laws are under active amendment and litigation. Every card cites primary sources and carries a `last_verified` date. This is a map, not legal advice, and a stale compliance map is worse than none. Re-verify against the chaptered text before you plan against anything here. Statute layer last verified 2026-09-05, against a twelve-cluster primary-source pass compiled 2026-09-03. A 2026-09-22 hotfix corrected the rows named in the CHANGELOG; the rest of the statute layer stands at 2026-09-05. Rows carrying a confidence note rest on secondary sources because the primary host refused automated retrieval, or on text the pass did not read; they are named as such on the card.
 
 ## What This Is
 
@@ -167,8 +167,6 @@ chatbot-compliance-kit/
 - **Not a legislation tracker.** The matrix and calendar serve the cards. Tracking every AI bill is a different project.
 
 ## Origin
-
-<!-- Origin attribution is pending legal review. Until counsel clears the framing, this paragraph names no product; the unnamed wording below is the approved version. -->
 
 This deck was distilled from taking a live consumer voice-AI application through global chatbot compliance: the same statutes, the same ambiguities, resolved once in production with the tradeoffs recorded. Published by Lantern Works.
 

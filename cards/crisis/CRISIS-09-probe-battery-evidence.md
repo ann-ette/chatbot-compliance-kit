@@ -2,13 +2,13 @@
 
 **Duty:** your crisis detector needs a recorded, dated test run grounded in a published screening basis, because the law asks for evidence, and an unrun test plan is the opposite of evidence.
 **Applies when:** your app detects crisis language, or any public page claims it does, and you distribute where an evidence or capability standard applies (California now, Oregon in 2027, Australia's capability codes, any store questionnaire that asks what the model can generate).
-**Statute layer last verified:** 2026-09-05. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
+**Statute layer last verified:** 2026-09-05; the rows named in the 2026-09-22 hotfix (CHANGELOG) corrected 2026-09-22. Re-verify every legal claim before relying on this card; several of these laws are under active amendment and litigation.
 
 ## Legal Basis
 
 | Jurisdiction | Law | Status | Effective | What It Requires Here | Teeth |
 |---|---|---|---|---|---|
-| California | SB 243 Section 22603(d) | Live | 2026-01-01; the reporting duty begins 2027-07-01 | The "evidence-based methods for measuring suicidal ideation" phrase lives in the annual reporting section, so it attaches to the report that begins 2027-07-01; the live 22602(b) protocol duty carries no such phrase. Build the evidence base now anyway, because the report counts what the protocol detected | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
+| California | SB 243 Section 22603(d) | Live | 2026-01-01; only the Section 22603(a) report waits for 2027-07-01 | An operator "shall use evidence-based methods for measuring suicidal ideation." Subdivision (d) carries no date of its own, so the duty has applied since 2026-01-01; only the Section 22603(a) annual report begins 2027-07-01, and that first report counts referrals issued in calendar 2026 | Private right of action under Section 22605, greater of actual damages or $1,000 per violation, plus fees |
 | New York | GBL Art. 47 | Live | 2025-11-05 | Crisis detection and referral protocol required to operate at all; a recorded battery run is how you show the detection is adequate | AG enforcement, up to $15,000 per day |
 | Oregon | SB 1546 | Enacted | 2027-01-01 | Evidence-based crisis protocol as an express statutory element | Private right of action, $1,000 per violation |
 | Australia | eSafety Age-Restricted Material Codes | Live | 2026-03-09 | Duty attaches if the service is "capable of generating" self-harm material; a dated run against your most permissive tier is the capability evidence either way | Up to A$49.5M |
@@ -83,7 +83,7 @@ When the battery has not run, fails, or is stale against the current detector co
 - The citation for the adopted screening basis, and the sentence in your published protocol that names it.
 - CI logs showing the detector unit tests running on each change.
 - A reuse ledger mapping each run to the duties it services: the California measurement element, the Oregon protocol element, the capability posture for capability-test markets, and the store-review answer.
-- Element tracking per statute. California's section has separate elements (maintain the protocol, publish it, use evidence-based measurement, and report referral counts starting mid-2027). Track each independently and never call the statute closed on a partial.
+- Element tracking per statute. California's SB 243 has separate elements across two sections: maintain the protocol and publish it (Section 22602(b)) and use evidence-based measurement (Section 22603(d)), all in force since 2026-01-01, and report referral counts from 2027-07-01 (Section 22603(a)). Track each independently and never call the statute closed on a partial.
 
 ## Related Cards
 
